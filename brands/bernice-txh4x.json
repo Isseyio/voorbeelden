@@ -17,7 +17,7 @@
 "stats":[{"getal":"25–35%","label":"van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},{"getal":"15+","label":"advertenties heeft Looniquesieraden nu tegelijk live"},{"getal":"18–28%","label":"van de online omzet komt bij sieradenmerken vaak uit e-mail"}],
 "bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
 "nieuwsbrieven":[
-{"ref":"RE07","type":"Welkomstmail","onderwerp":"Bienvenue, hier is je 10%","kop":"Welkom bij BerNice","tekst":"Voor iedereen die zich inschrijft voor de 10%: wie BerNice is, de korting goed zichtbaar en drie draagfoto's als inspiratie. Nu staat er wel een inschrijfveld met 10%, maar geen welkomstflow die de korting levert.","punten":["10% op je eerste bestelling","Handgemaakt in Amsterdam, geïnspireerd door Parijs","Gratis verzending in Nederland vanaf €100"]},
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Bienvenue, hier is je 10%","kop":"Welkom bij BerNice","tekst":"Voor iedereen die zich inschrijft voor de 10%: wie BerNice is, de korting goed zichtbaar en drie draagfoto's als inspiratie. Het inschrijfveld met 10% staat er al; deze mail levert die korting meteen af.","punten":["10% op je eerste bestelling","Handgemaakt in Amsterdam, geïnspireerd door Parijs","Gratis verzending in Nederland vanaf €100"]},
 {"ref":"NE-cadeaugids","type":"Cadeaugids","onderwerp":"Voor wie houdt van kleur","kop":"Voor wie houdt van kleur","tekst":"Vier handgemaakte oorbellen met hun echte prijzen, plus de cadeaubon voor wie twijfelt. Precies op tijd voor de feestdagen.","punten":["Caterina en Silvana, €89,95","Elira €99,95 en Noéline €139,95","Cadeaubon: dan kiest zij zelf"]}
 ],
 "ai_sfeer":false,"gemaakt":"2026-12-02"}
