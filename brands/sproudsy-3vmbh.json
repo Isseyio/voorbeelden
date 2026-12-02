@@ -1,0 +1,26 @@
+{"v":7,"slug":"sproudsy-3vmbh","merk":"Sproudsy","domein":"sproudsy.com","lead_id":"2026-12-02-sproudsy.com","accent":"#2F6A66",
+"kop":"Vijf manieren om een baby serviesset te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Sproudsy, een bord als berenpootje en een kom met oortjes is precies het soort product dat ouders tijdens het scrollen ontdekken. In de advertentiebibliotheek van Meta zag ik op dit moment geen actieve advertenties van jullie. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, elk met een andere invalshoek. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde serviesset",
+"product":{"naam":"Baby serviesset 6-delig – Teddy Bear","tekst":"Dezelfde serviesset, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,5],
+"funnel_obs":"Wat ik zag: jullie laatste advertenties zijn van half augustus (de Space-collectie). Sindsdien staat er niets live, terwijl december de drukste maand is voor kraamcadeaus.",
+"advertenties":[
+{"fase":"TOF","ref":"N02","titel":"Eerste hapjes en zelf leren eten","invalshoek":"het gevoel","vraag":"Hoe maak ik van eten geven iets leuks?","waarom":"Ouders kopen geen bord, ze kopen dat moment waarop hun kindje zelf iets in de mond stopt. Twee van jullie eigen foto's en jullie slogan 'Bij elke hap een glimlach' laten dat gevoel zien zonder uitleg."},
+{"fase":"TOF","ref":"N-kraamcadeau","titel":"Het kraamcadeau dat elke dag op tafel staat","invalshoek":"seizoen/cadeau","vraag":"Wat geef ik op kraamvisite dat ze echt gebruiken?","waarom":"Veel mensen zoeken een kraamcadeau dat niet in een la verdwijnt. Jullie eigen foto van alle series op tafel, de echte prijzen en het feit dat jullie direct naar de ouders sturen, nemen die twijfel weg."},
+{"fase":"MOF","ref":"N14","titel":"Gemaakt voor kleine handjes","invalshoek":"hoe het werkt","vraag":"Wat maakt dit beter dan een gewoon plastic bordje?","waarom":"Wie twijfelt, wil weten wat het verschil is. Drie dingen van jullie eigen site (zuignap, anti-stik bestek, meegroeiend slabbetje) naast de echte set maken het verschil in één oogopslag duidelijk."},
+{"fase":"MOF","ref":"N-faq","titel":"Drie vragen die ouders vaak stellen","invalshoek":"zekerheid","vraag":"Is mijn kindje er al aan toe, en kan het in de vaatwasser?","waarom":"Twijfel zit vaak in kleine praktische vragen. De antwoorden staan al op jullie site; in een advertentie beantwoord je ze voordat iemand afhaakt."},
+{"fase":"BOF","ref":"N16","titel":"Los €79,44, als set €44,99","invalshoek":"een goede deal","vraag":"Is de hele set het geld waard?","waarom":"Op jullie productpagina zie je de besparing niet, terwijl de zes losse onderdelen samen €79,44 kosten. Die rekensom, plus gratis verzending vanaf €40, is het laatste duwtje."}
+],
+"waarom":{"niche":"kids & baby","kop":"Zo groeien babymerken op Instagram.",
+"tekst":"Jonge ouders zoeken niet op Google naar een bord met zuignap; ze ontdekken het tijdens het scrollen, vaak 's avonds of tijdens een voeding. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe ouders en mensen die een kraamcadeau zoeken. Een welkomstmail achter jullie 'Spruitjes in je inbox!' zorgt dat die bezoekers ook echt een eerste set kiezen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij kids- en babymerken vaak via Instagram en Facebook"},
+{"getal":"8","label":"advertenties heeft Mimimeal nu tegelijk live, BabyPommi 2"},
+{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Welkom bij de spruitjes","kop":"Fijn dat je er bent. Zullen we etenstijd leuker maken?","tekst":"Een welkomstmail voor iedereen die zich inschrijft via 'Spruitjes in je inbox!': wie Sproudsy is, de series om uit te kiezen en de drie redenen om te kopen.","punten":["Jullie eigen productfoto's van de Teddy Bear-set in vier kleuren","Kraamcadeau direct naar de nieuwe ouders, kleine sets vanaf €15,99","BPA-vrij siliconen, helpt bij zelf leren eten, gratis verzending vanaf €40"]},
+{"ref":"RE01","type":"Merkverhaal","onderwerp":"Het begon met één babybordje","kop":"Het begon met één babybordje.","tekst":"Een merkverhaal: twee oud-collega's die etenstijd leuker wilden maken, het eerste bordje in 2020 en de officiële start in maart 2024, met daarna de details die het verschil maken.","punten":["Jullie eigen foto van alle series op tafel","De belofte van jullie Over ons-pagina","Zuignap, anti-stik bestek, beker met drie deksels, vaatwasserbestendig"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
