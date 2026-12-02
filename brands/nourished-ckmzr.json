@@ -1,0 +1,23 @@
+{"v":7,"slug":"nourished-ckmzr","merk":"Nourished Daily","domein":"nourished-daily.com","lead_id":"2026-12-02-nourished-daily.com","accent":"#9EB9DD",
+"kop":"Vijf manieren om één douchegel te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Nourished Daily, jullie foto's van klanten met de tubes in de hand laten precies zien wat 'for every body' betekent. Ik heb vijf advertenties en twee nieuwsbrieven voor Nourished Daily gemaakt, met die foto's en jullie eigen reviews. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde douchegel",
+"product":{"naam":"Daily Body Wash","tekst":"Dezelfde douchegel, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,5],
+"funnel_obs":"Wat ik zag: via Nourished.nl staan nu zo'n 20 advertenties live, en bijna allemaal vertellen ze hetzelfde verhaal: natuurlijke deo en droogshampoo, met uitleg en een welkomstkorting. Daarom heb ik invalshoeken gekozen die daar nog niet in zitten: unisex voor het hele huis, het verhaal van Erin en Floor, een checklist, jullie reviews en de echte sale op de douchegel.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Eén douchegel, voor jullie allebei","invalshoek":"iemand zoals ik","vraag":"Is dit niet weer zo'n merk alleen voor vrouwen?","waarom":"Jullie eigen foto van een stel met de tubes laat zien dat het unisex is. Stellen en gezinnen herkennen zichzelf meteen, en dat is precies jullie 'for every body, every day'."},
+{"fase":"TOF","ref":"N-oprichters","titel":"We vonden het niet, dus maakten we het zelf","invalshoek":"het verhaal","vraag":"Wie zit hier eigenlijk achter?","waarom":"Twee oprichters die zelf geen goed dagelijks merk konden vinden: dat verhaal staat al op jullie site. Met jullie foto van Erin en Floor wordt een onbekend merk meteen twee mensen."},
+{"fase":"MOF","ref":"N14","titel":"Alles wat je zoekt, in één douchegel","invalshoek":"kenmerken-checklist","vraag":"Is het wel geschikt voor mijn gevoelige huid?","waarom":"Wie twijfelt, wil snel zien of het klopt. Drie vinkjes met wat jullie zelf zeggen (pH voor zelfs de meest gevoelige huid, vegan en cruelty free, unisex) naast de echte tube."},
+{"fase":"MOF","ref":"N-reviewmuur","titel":"Wat anderen ervan zeggen","invalshoek":"bewijs","vraag":"Is het echt fijn, of klinkt het alleen goed?","waarom":"Drie echte reviews van jullie productpagina (Lisan, Els en Simone) en de 87 reviews op de site, onder een foto van een klant met de tube. Andere kopers overtuigen beter dan het merk zelf."},
+{"fase":"BOF","ref":"N18","titel":"Nu € 11,40 in plaats van € 22,00","invalshoek":"een goede deal","vraag":"Waarom zou ik hem nu bestellen?","waarom":"Er loopt een echte sale op de Daily Body Wash, plus 1 + 1 gratis op zonnebrand. Het grote bedrag met de kenmerken eronder is het laatste duwtje voor wie al twijfelde."}
+],
+"waarom":{"niche":"verzorging","kop":"Zo groeien verzorgingsmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram. Merken die daar elke week nieuwe varianten testen, betalen vaak 20 tot 30 procent minder per aankoop. En bij verzorging, waar mensen steeds opnieuw kopen, doet een goede welkomstmail veel van het werk.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij verzorgingsmerken vaak via Instagram en Facebook"},{"getal":"20–30%","label":"lagere kosten per aankoop bij merken die elke week nieuwe varianten testen"},{"getal":"25–35%","label":"van de online omzet komt bij verzorgingsmerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Nourished Daily","kop":"Welkom bij Nourished Daily.","tekst":"Voor wie zich aanmeldt via het formulier onderaan de site. De mail zegt in drie punten waar het merk voor staat en vertelt waarom Erin en Floor begonnen.","punten":["Vegan, cruelty free en unisex in drie blokjes","Waarom Erin en Floor begonnen","Gratis verzending vanaf € 69"]},
+{"ref":"RE04","type":"Assortimentsmail","onderwerp":"Eén merk voor de hele badkamer","kop":"Eén merk voor de hele badkamer.","tekst":"Een mail die laat zien wat er nog meer is, van douchegel tot shampoo, met echte prijzen en een echte review van Lisan.","punten":["Vier producten met prijs en knop","Echte sale-prijzen waar ze er zijn","Review van een klant met foto"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
