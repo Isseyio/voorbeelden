@@ -1,0 +1,25 @@
+{"v":7,"slug":"kywie-r43dv","merk":"KYWIE","domein":"kywie.com","lead_id":"2026-12-02-kywie.com","accent":"#A5774A",
+"kop":"Vijf manieren om een koeler van schapenvacht te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team KYWIE, een koeler van Nederlands schapenvacht die zonder stroom of ijs een fles op temperatuur houdt, is precies het soort cadeau dat mensen tijdens het scrollen ontdekken. In de advertentiebibliotheek van Meta zag ik nog geen advertenties van jullie zelf. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, elk met een andere invalshoek. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde koeler",
+"product":{"naam":"kywie champagne camel napa","tekst":"Dezelfde koeler, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,4,5],
+"advertenties":[
+{"fase":"TOF","ref":"N-kerstcadeau","titel":"Voor wie al een goede fles heeft","invalshoek":"seizoen/cadeau","vraag":"Wat geef ik iemand die al alles heeft?","waarom":"In december zoekt iedereen een cadeau voor de wijnliefhebber. Jullie eigen foto van een gedekte kersttafel met een kywie erop maakt meteen duidelijk waar hij thuishoort, en gratis verzending in Nederland en België haalt een drempel weg."},
+{"fase":"TOF","ref":"N-wei","titel":"Van de Hollandse wei naar je tafel","invalshoek":"het verhaal","vraag":"Waar komt dat schapenvacht eigenlijk vandaan?","waarom":"Een koeler van schapenvacht roept vragen op. Jullie eigen foto van schapen bij een molen beantwoordt ze in één beeld: een restproduct van de voedingsindustrie, lokale rassen zoals het Texelse schaap, met de hand gemaakt."},
+{"fase":"MOF","ref":"N15","titel":"Hoe blijft hij koel zonder ijs?","invalshoek":"hoe het werkt","vraag":"Werkt dit echt, zonder stroom of ijsblokjes?","waarom":"Wie twijfelt, wil snappen hoe het werkt. Drie korte stappen van jullie eigen site (eerst koelen, erin schuiven, koord aantrekken) en de lucht tussen de krullen van de wol maken het geloofwaardig."},
+{"fase":"MOF","ref":"N12","titel":"17 graden tot het laatste glas","invalshoek":"bewijs","vraag":"Wie zegt dat het werkt?","waarom":"Een wijnjournalist die het zelf aan tafel testte, zegt meer dan elke belofte. Jullie eigen foto van Harold Hamersma en zijn citaat over 17 graden tot het laatste glas, plus een restaurant dat hem het hele jaar gebruikt."},
+{"fase":"BOF","ref":"N16","titel":"Gratis strandtas boven €129","invalshoek":"een goede deal","vraag":"Is er een reden om nu te bestellen?","waarom":"Jullie geven echt een strandtas cadeau bij bestellingen boven €129. Met vier koelers op een rij en hun echte prijzen wordt het logisch om er twee te nemen: één voor jezelf en één om weg te geven."}
+],
+"waarom":{"niche":"wonen & keuken","kop":"Zo groeien woon- en keukenmerken op Instagram.",
+"tekst":"Niemand zoekt op Google naar een koeler van schapenvacht, want je weet niet dat hij bestaat. Mensen ontdekken zo'n product tijdens het scrollen, zeker als ze een cadeau zoeken. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail zorgt dat bezoekers van de webshop ook echt een eerste koeler kiezen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij woon- en keukenmerken vaak via Instagram en Facebook"},
+{"getal":"50+","label":"advertenties heeft Lindner & Co nu tegelijk live, Kelvino 6"},
+{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij kywie (en 10% op je eerste bestelling)","kop":"Welkom bij kywie","tekst":"Een welkomstmail voor nieuwe accounts: wat kywie is, drie redenen in één oogopslag en de echte welkomstkorting van 10% op de eerste online bestelling.","punten":["Jullie eigen foto van de kywie champagne in twee maten","Handgemaakt, ongeveer 4 uur koel, gratis verzending in NL en BE","10% welkomstkorting bij het aanmaken van een account"]},
+{"ref":"NE-cadeaugids","type":"Cadeaugids","onderwerp":"Voor wie koop je dit jaar?","kop":"Voor wie koop je dit jaar?","tekst":"Een cadeaugids voor de feestdagen, gebaseerd op jullie eigen gift guide: per type ontvanger één kywie, met echte prijzen en een quote van een tevreden zakelijke klant.","punten":["De wijnliefhebber, de jetsetter en de gastvrouw","kywie champagne camel napa €99 en wine natural curly €79","Quote van Peter Tourné over het beste relatiegeschenk"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
