@@ -1,0 +1,23 @@
+{"v":7,"slug":"bricknic-gz47e","merk":"Bricknic","domein":"bricknic.nl","lead_id":"2026-12-02-bricknic.nl","accent":"#E9724B",
+"kop":"Vijf manieren om één kookpot van klei te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Bricknic, een kookpot van Duitse klei die van de keukenoven zo het open vuur op kan, en dan ook nog met jullie foto's van vlammen en volle tafels: dat verkoopt zichzelf bijna. In de advertentiebibliotheek van Meta zag ik wel dealers die met Bricknic adverteren, maar geen advertenties van jullie zelf. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde kookpot van klei",
+"product":{"naam":"Bricknic Cooking Brick Original Black","tekst":"Dezelfde kookpot van klei, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,5],
+"funnel_obs":"Wat ik zag: in de advertentiebibliotheek van Meta adverteren alleen dealers (zoals BBQ-winkels) met Bricknic, en dan vooral met prijzen en deals. Van Bricknic zelf staan er geen advertenties live, dus het verhaal achter de steen en het samen koken vertelt nu niemand.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Die vriend met de baksteen","invalshoek":"iemand zoals ik","vraag":"Wat is dat voor ding dat hij op de BBQ zet?","waarom":"Iedereen kent die vriend die altijd met iets nieuws op de BBQ verschijnt. Jullie eigen foto van de deksel die boven de vlammen wordt opgetild maakt nieuwsgierig, en de payoff legt in één zin uit wat het is."},
+{"fase":"TOF","ref":"N02","titel":"Het vuur aan & de tafel vol","invalshoek":"het gevoel","vraag":"Hoe ziet een avond met zo'n ding eruit?","waarom":"Jullie merk draait om samen koken. Twee eigen foto's, het vuur in de tuin en een brioche uit de steen, laten dat gevoel zien zonder uitleg, precies zoals jullie het zelf zeggen: cooking tools for togetherness."},
+{"fase":"MOF","ref":"N-viervuren","titel":"Eén steen, vier vuren","invalshoek":"hoe het werkt","vraag":"Kan ik hem alleen op de BBQ gebruiken?","waarom":"Wie twijfelt, wil weten of het niet zomaar een zomerspeeltje is. Vier eigen foto's (open vuur, BBQ, keukenoven en hete kolen) en de 600°C van jullie site laten zien dat hij het hele jaar meegaat."},
+{"fase":"MOF","ref":"N12","titel":"Tien stuks voor een BBQ-school","invalshoek":"bewijs","vraag":"Werkt dat echt, of is het vooral mooi?","waarom":"Een klant die er tien koopt voor zijn BBQ-school is sterker bewijs dan elke belofte. De review van Régis staat op jullie eigen site, en de Red Dot en de German Design Award maken het af."},
+{"fase":"BOF","ref":"N16","titel":"Alle drie voor €199","invalshoek":"een goede deal","vraag":"Welke maat moet ik nemen?","waarom":"Jullie bundel met Original, Mini en Large kost €199, los is dat €212. Dat haalt de twijfel over de maat weg en past bij de cadeautijd, met 5 jaar garantie, 14 dagen retour en verzending binnen 2 werkdagen als vangnet."}
+],
+"waarom":{"niche":"koken en BBQ","kop":"Zo groeien keukenmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram, vaak door een filmpje of foto van iemand die aan het koken is. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail met recepten zorgt dat nieuwe inschrijvers ook echt bestellen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij keukenmerken vaak via Instagram en Facebook"},{"getal":"30+","label":"advertenties heeft OFYR nu tegelijk live"},{"getal":"15–25%","label":"van de online omzet komt bij keukenmerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom aan tafel","kop":"Fijn dat je erbij bent","tekst":"Voor iedereen die zich inschrijft via 'Stay updated': wat de Bricknic is, hoe hij werkt in drie stappen en een knop naar de recepten. Nu krijgen nieuwe inschrijvers geen mail.","punten":["Natuurlijke klei uit Duitsland, gemaakt in Europa","Open, vul en kook: oven, BBQ of open vuur","Recepten en als eerste nieuws over nieuwe producten"]},
+{"ref":"NE-receptgids","type":"Receptengids","onderwerp":"Drie keer koken uit één steen","kop":"Drie keer koken uit één steen","tekst":"Drie recepten uit jullie eigen receptenbank, elk met jullie eigen foto, zodat abonnees de steen het hele jaar blijven gebruiken.","punten":["Mosselen met kruidenboter op de BBQ","Brioche uit de steen","Duitse aardappelgratin in de keukenoven"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
