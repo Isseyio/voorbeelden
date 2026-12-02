@@ -1,0 +1,23 @@
+{"v":7,"slug":"marcelvermeulen-unpv3","merk":"Marcel Vermeulen Fine Jewelry","domein":"marcelvermeulen.com","lead_id":"2026-12-02-marcelvermeulen.com","accent":"#58686F",
+"kop":"Vijf manieren om één verlovingsring te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Marcel Vermeulen, jullie schetsen met de ring ernaast laten precies zien wat een goudsmid anders doet. In de advertentiebibliotheek van Meta zag ik sinds mei geen nieuwe advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde verlovingsring",
+"product":{"naam":"Verlovingsring uit eigen atelier","tekst":"Dezelfde verlovingsring, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,4],
+"funnel_obs":"Wat ik zag: de laatste eigen advertentie startte in mei en er staat nu niets live. Juist voor de feestdagen en het aanzoekseizoen kan een vaste set advertenties per fase veel doen.",
+"advertenties":[
+{"fase":"TOF","ref":"N02","titel":"Het moment & de ring","invalshoek":"het gevoel","vraag":"Hoe voelt het als ik haar die ring geef?","waarom":"Een verlovingsring koop je voor een moment. Jullie eigen foto van de proost met de ring, naast de ring in het doosje, laat dat gevoel zien voordat er één woord over karaat valt."},
+{"fase":"TOF","ref":"N-goudsmid","titel":"Hij kiest de steen","invalshoek":"het verhaal","vraag":"Wie maakt mijn ring eigenlijk?","waarom":"Mensen kopen een dure ring liever van een persoon dan van een webshop. De foto van Marcel met een edelsteen in het pincet en zijn opleiding in Schoonhoven en Antwerpen maken van het merk een gezicht."},
+{"fase":"MOF","ref":"N15","titel":"Zo wordt jouw ring gemaakt","invalshoek":"hoe het werkt","vraag":"Hoe gaat maatwerk in zijn werk, en hoe lang duurt het?","waarom":"Maatwerk voelt spannend als je niet weet wat er gebeurt. De vier stappen van jullie eigen maatwerkpagina (idee, voorstel, ontwerp in 3D, ophalen na ongeveer 6 weken) op jullie schets nemen die onzekerheid weg."},
+{"fase":"MOF","ref":"N14","titel":"Waarom een goudsmid?","invalshoek":"vergelijken","vraag":"Waarom niet gewoon een ring bij een grote juwelier?","waarom":"Wie twijfelt, vergelijkt. Drie redenen (gemaakt in eigen atelier, de edelsteen samen met Marcel kiezen, ook daarna graveren, onderhoud en reparatie) laten het verschil zien met jullie foto van de schets en de ring."},
+{"fase":"BOF","ref":"N-afspraak","titel":"Kom langs in het atelier","invalshoek":"zekerheid","vraag":"Kan ik de ring eerst zien voordat ik zo'n bedrag uitgeef?","waarom":"Bij een ring van ruim duizend euro is een afspraak het laatste duwtje. Adres, openingstijden, solitairs vanaf €1.685 en maatwerk in ongeveer 6 weken: alles wat iemand nodig heeft om een afspraak te maken, zonder korting."}
+],
+"waarom":{"niche":"sieraden","kop":"Zo groeien sieradenmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw sieradenmerk niet via Google, maar tijdens het scrollen op Instagram. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een vaste nieuwsbrief zorgt dat die kopers terugkomen, bijvoorbeeld voor trouwringen.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},{"getal":"60+","label":"advertenties heeft Diamondsbyme nu tegelijk live, Rosy Barker meer dan 10"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"NE-edelsteengids","type":"Welkomstmail","onderwerp":"Welke steen past bij jou?","kop":"Welke steen past bij jou?","tekst":"Voor wie zich inschrijft via het formulier onderaan de site. De mail stelt het atelier voor en laat drie edelstenen uit jullie collectie zien, met een uitnodiging om langs te komen.","punten":["Saffier, toermalijn en diamant uit jullie eigen collecties","Knop naar de edelstenen","Adres en openingstijden van het atelier"]},
+{"ref":"RE02","type":"Productspotlight","onderwerp":"Ja zeggen, met de juiste steen","kop":"Ja zeggen, met de juiste steen.","tekst":"Een mail over verlovingsringen: solitairs uit de vaste collectie vanaf €1.685, of maatwerk met een eigen edelsteen.","punten":["Jullie foto van de ring in het doosje","Solitairs in 18 karaat vanaf €1.685","Maatwerk in vier stappen, ongeveer 6 weken"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
