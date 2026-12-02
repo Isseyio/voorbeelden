@@ -1,0 +1,24 @@
+{"v":7,"slug":"dooiemus-d5mpr","merk":"Dooie Mus","domein":"dooiemus.nl","lead_id":"2026-12-02-dooiemus.nl","accent":"#6E72B8",
+"kop":"Vijf manieren om iemand blij te maken met een Dooie Mus.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Dooie Mus, een kado dat de spot drijft met het spreekwoord en tegelijk gewoon mooi is, past perfect bij hoe mensen op Instagram scrollen. Ik zag dat er nu één advertentie van jullie live staat, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, elk met een andere invalshoek. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde Dooie Mus",
+"product":{"naam":"Dé Dooie Mus","tekst":"Dezelfde Dooie Mus, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,5],
+"funnel_obs":"Wat ik zag: de advertentie die nu live staat vraagt 'Wie maak jij blij met een Dooie Mus?'. Dat werkt vooral bij mensen die het merk al kennen. Daarom begint deze set bij mensen die jullie nog nooit zagen (de collega die alles al heeft, een excuusbrief), legt hij daarna uit waarom het een goed kado is, en eindigt hij bij jullie echte korting vanaf vijf stuks.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"De collega die alles al heeft","invalshoek":"iemand zoals ik","vraag":"Wat geef ik iemand die echt alles al heeft?","waarom":"Iedereen kent zo iemand. Jullie eigen foto met de ketting op oranje maakt er in één beeld een persoon van, en de payoff 'Hij krijgt een Dooie Mus' geeft meteen het antwoord."},
+{"fase":"TOF","ref":"N04","titel":"Een excuusbrief","invalshoek":"humor","vraag":"Hij zei dat ik niks hoefde te kopen, maar ik wil toch iets geven.","waarom":"Jullie merk is grappig, dus de advertentie mag dat ook zijn. Een nep-excuusbrief laat mensen glimlachen en stoppen met scrollen, en de rij met vier kado's en echte prijzen laat meteen zien wat er te koop is."},
+{"fase":"MOF","ref":"N13","titel":"Bos bloemen of een Dooie Mus?","invalshoek":"vergelijken","vraag":"Is dit nou een echt kado, of alleen een grap?","waarom":"Twee cirkels zetten de Dooie Mus naast het kado dat iedereen kent. Een bos bloemen is na een week verwelkt, deze mus is al dood en blijft staan. Zo wordt de grap meteen een reden om hem te kopen."},
+{"fase":"MOF","ref":"N-doodskistje","titel":"Het doosje alleen al","invalshoek":"het uitpakmoment","vraag":"Hoe komt het aan, en ziet het er als kado goed uit?","waarom":"Wie twijfelt over een kado, denkt aan het moment van uitpakken. Jullie eigen foto van de ketting in het kleine doodskistje beantwoordt dat, met de feiten erbij: gerecycled messing, verstelbare ketting, €39,95."},
+{"fase":"BOF","ref":"N16","titel":"10% vanaf vijf Dooie Mussen","invalshoek":"een goede deal","vraag":"Ik heb nog vier collega's, kan dat goedkoper?","waarom":"Jullie hebben echt 10% korting vanaf 5 Dooie Mussen, speciaal voor de grootverbruiker. Rond de feestdagen is dat precies het laatste duwtje, samen met verzending binnen 3 dagen en 14 dagen retour."}
+],
+"waarom":{"niche":"cadeaus & design","kop":"Zo groeien cadeaumerken op Instagram.",
+"tekst":"Niemand zoekt op Google naar een dooie mus van rest-MDF, want je weet niet dat hij bestaat. Mensen ontdekken zo'n kado tijdens het scrollen, vooral rond Sinterklaas, kerst en verjaardagen. Merken die daar steeds nieuwe advertenties testen, vinden elk seizoen nieuwe kopers. Een welkomstmail zorgt dat wie zich aanmeldt ook echt een eerste kado kiest.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij cadeaumerken vaak via Instagram en Facebook"},{"getal":"50+","label":"advertenties heeft Vertellis nu tegelijk live, Puzzelbaron meer dan 20"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"NE-welkom","type":"Welkomstmail","onderwerp":"Welkom bij Dooie Mus","kop":"Welkom. Fijn dat je er bent.","tekst":"Een welkomstmail voor wie zich aanmeldt via 'Altijd op de hoogte'. Tjalle en Daniël stellen zich voor, drie kado's laten zien wat er te koop is, en een blokje legt verzending, retour en de korting vanaf vijf stuks uit.","punten":["Jullie eigen foto met Dé Dooie Mus op de hand","Drie kado's: Dé Dooie Mus, Kip zonder Kop en de Tegel, met prijs","Binnen 3 dagen verzonden, 14 dagen retour, 10% vanaf 5 Dooie Mussen"]},
+{"ref":"RE04","type":"Cadeaugids","onderwerp":"Voor wie heb je nog niks?","kop":"Voor wie heb je nog niks?","tekst":"Een cadeaugids voor de feestdagen: vier kado's voor vier soorten mensen, elk met een eigen knop, en onderaan de echte Instagram-review die op jullie site staat.","punten":["Voor wie alles al heeft, je lief, de koukleum en de spreekwoordfan","Echte prijzen van €12,95 tot €39,95","Review: 'Echt beste cadeau ever!'"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
