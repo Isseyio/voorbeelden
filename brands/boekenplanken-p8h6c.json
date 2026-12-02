@@ -1,0 +1,23 @@
+{"v":7,"slug":"boekenplanken-p8h6c","merk":"Boekenplankenopmaat.nl","domein":"boekenplankenopmaat.nl","lead_id":"2026-12-02-boekenplankenopmaat.nl","accent":"#80BD44",
+"kop":"Vijf manieren om één zwevende plank te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Boekenplankenopmaat.nl, de foto's van jullie planken bij klanten thuis, van de nis naast de open haard tot de leeshoek, vind ik sterk. Ik zag dat jullie al adverteren en heb vijf advertenties met nieuwe invalshoeken en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde zwevende plank",
+"product":{"naam":"Zwevende plank op maat","tekst":"Dezelfde zwevende plank, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[2,4,5],
+"funnel_obs":"Wat ik zag: de vier advertenties die nu live staan vertellen twee verhalen, 'Maatwerk zonder zaagwerk' en 'Een bureaublad dat wél blijft liggen'. Daarom heb ik vooral invalshoeken gekozen die jullie nog niet gebruiken: de zoekvraag van de klant, foto's van klanten thuis, het materiaal, jullie reviews en de gratis bezorging.",
+"advertenties":[
+{"fase":"TOF","ref":"N05","titel":"De zoekvraag, en jullie antwoord","invalshoek":"zoekvraag → antwoord","vraag":"Waar vind ik een plank die precies in mijn nis past?","waarom":"Mensen met een lastige nis zoeken letterlijk naar een oplossing. De zoekbalk laat zien dat jullie die vraag begrijpen, en jullie eigen foto van de planken naast de open haard geeft meteen het antwoord."},
+{"fase":"TOF","ref":"N-kamers","titel":"Eén plank, elke kamer","invalshoek":"iemand zoals ik","vraag":"Past zoiets ook bij mij thuis?","waarom":"Zes echte foto's van klanten (keuken, badkamer, werkplek, leeshoek, woonkamer en winkel) laten zien dat de plank overal werkt. Iedereen herkent wel een kamer uit zijn eigen huis."},
+{"fase":"MOF","ref":"N09","titel":"Waar is jouw plank van gemaakt?","invalshoek":"transparantie","vraag":"Is het wel stevig en mooi genoeg?","waarom":"Wie twijfelt, wil weten wat hij koopt. 38 mm dik, 30 kg per meter, tot 275 cm lang en ruim 20 kleuren eikenfineer en folie: de feiten van jullie eigen productpagina met jullie materiaalfoto."},
+{"fase":"MOF","ref":"N12","titel":"Een 9,6 uit 508 reviews","invalshoek":"bewijs","vraag":"Gaat dat wel goed als ik op afstand op maat bestel?","waarom":"Op maat bestellen voelt spannend. Jullie 9,6, de 508 reviews en een echte klantreview ('exact op maat geleverd') nemen die twijfel weg, met de foto van de hoekplanken erboven."},
+{"fase":"BOF","ref":"N-bezorgbus","titel":"Gratis bij je thuis bezorgd","invalshoek":"zekerheid","vraag":"Krijg ik hem zelf wel goed aan de muur?","waarom":"Het laatste duwtje zonder korting: jullie eigen bus voor de deur, gratis bezorging in Nederland en België, boormal en bevestigingsmateriaal mee en op maat sinds 2013."}
+],
+"waarom":{"niche":"wonen en interieur","kop":"Zo groeien woon- en interieurmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram, vaak via een foto van een mooi interieur. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een welkomstmail helpt wie zich aanmeldt om echt te bestellen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij woon- en interieurmerken vaak via Instagram en Facebook"},{"getal":"10+","label":"advertenties heeft Houtloadz nu tegelijk live"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"NE-meetgids","type":"Welkomstmail","onderwerp":"Welkom, zo meet je jouw plank op","kop":"Welkom. Zo meet je jouw plank op.","tekst":"Voor wie zich aanmeldt via het formulier onderaan de site. De mail stelt de werkplaats voor en helpt in drie stappen met opmeten, kleur kiezen en ophangen.","punten":["Drie stappen: meten, kleur kiezen, zelf ophangen","Maximale maten en ruim 20 kleuren","9,6 van klanten, gratis bezorgd, op maat sinds 2013"]},
+{"ref":"RE04","type":"Assortimentsmail","onderwerp":"Niet alleen voor boeken","kop":"Niet alleen voor boeken.","tekst":"Een mail die laat zien wat jullie nog meer maken, met jullie eigen foto's van klanten en een echte review.","punten":["Wandplanken, bureaubladen, hoekplanken en keukenplanken","Elk met eigen foto en knop","Echte review van een klant"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
