@@ -1,0 +1,23 @@
+{"v":7,"slug":"bernice-txh4x","merk":"BerNice by Parisienne","domein":"bernicebyparisienne.nl","lead_id":"2026-12-02-bernicebyparisienne.nl","accent":"#A40000",
+"kop":"Vijf manieren om één paar oorbellen te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team BerNice, sieraden die niet verdwijnen in de massa, gemaakt in jullie atelier en verkocht vanuit de winkel in de Berenstraat: daar zit een mooi verhaal in. In de advertentiebibliotheek van Meta zag ik één advertentie van jullie, voor de Holiday Collection. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde oorbellen",
+"product":{"naam":"Silvana oorbellen","tekst":"Dezelfde oorbellen, vijf verschillende redenen om ze te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,5],
+"funnel_obs":"Wat ik zag: in de advertentiebibliotheek van Meta staat nu één advertentie van BerNice, voor The Holiday Collection. Dat is een advertentie voor mensen die jullie al kennen. Het verhaal van het atelier en de winkel sinds 2002, en de 10% voor nieuwe inschrijvers, komen nog niet in beeld.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Die vriendin met de oorbellen","invalshoek":"iemand zoals ik","vraag":"Waar heeft zij die oorbellen vandaan?","waarom":"Statement-oorbellen worden gezien, en iedereen kent die ene vriendin bij wie het gesprek altijd over haar oorbellen begint. Jullie eigen shoot met de Anaëlle maakt dat meteen zichtbaar."},
+{"fase":"TOF","ref":"N-sinds2002","titel":"Uit de winkel in de 9 Straatjes","invalshoek":"het verhaal","vraag":"Is dit weer zo'n webshop, of zit er een echt merk achter?","waarom":"Een winkel die er sinds 2002 zit en een eigen atelier: dat onderscheidt jullie van de vele online sieradenmerken. Jullie foto van de winkel met de kroonluchters vertelt dat zonder uitleg."},
+{"fase":"MOF","ref":"N07","titel":"Welke ben jij vanavond?","invalshoek":"keuze","vraag":"Welke past bij mij?","waarom":"Wie twijfelt, wil kiezen. Drie echte paren naast elkaar met naam en prijs (Caterina en Silvana €89,95, Fiora €139,95) maken van twijfel een spelletje."},
+{"fase":"MOF","ref":"N09","titel":"Waar je oorbellen vandaan komen","invalshoek":"transparantie","vraag":"Waarom kost dit meer dan oorbellen bij een grote keten?","waarom":"Jullie foto uit het atelier en de feiten van jullie eigen site (met de hand gemaakt, onderdelen van familiebedrijven uit Europa) leggen de prijs uit zonder het te hoeven zeggen."},
+{"fase":"BOF","ref":"N18","titel":"10% op je eerste BerNice","invalshoek":"een goede deal","vraag":"Is er nog een reden om nu te bestellen?","waarom":"De 10% voor nieuwe inschrijvers bestaat al op jullie site, net als gratis verzending vanaf €100 en 14 dagen retour. Samen geven ze het laatste duwtje, zonder een nieuwe korting te verzinnen."}
+],
+"waarom":{"niche":"sieraden","kop":"Zo groeien sieradenmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw sieradenmerk niet via Google, maar tijdens het scrollen op Instagram. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail met de 10% zorgt dat nieuwe inschrijvers ook echt hun eerste paar bestellen.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},{"getal":"15+","label":"advertenties heeft Looniquesieraden nu tegelijk live"},{"getal":"18–28%","label":"van de online omzet komt bij sieradenmerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Bienvenue, hier is je 10%","kop":"Welkom bij BerNice","tekst":"Voor iedereen die zich inschrijft voor de 10%: wie BerNice is, de korting goed zichtbaar en drie draagfoto's als inspiratie. Nu staat er wel een inschrijfveld met 10%, maar geen welkomstflow die de korting levert.","punten":["10% op je eerste bestelling","Handgemaakt in Amsterdam, geïnspireerd door Parijs","Gratis verzending in Nederland vanaf €100"]},
+{"ref":"NE-cadeaugids","type":"Cadeaugids","onderwerp":"Voor wie houdt van kleur","kop":"Voor wie houdt van kleur","tekst":"Vier handgemaakte oorbellen met hun echte prijzen, plus de cadeaubon voor wie twijfelt. Precies op tijd voor de feestdagen.","punten":["Caterina en Silvana, €89,95","Elira €99,95 en Noéline €139,95","Cadeaubon: dan kiest zij zelf"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
