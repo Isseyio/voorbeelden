@@ -1,0 +1,23 @@
+{"v":7,"slug":"vanilia-s9qry","merk":"Vanilia Cookies","domein":"vaniliacookies.nl","lead_id":"2026-12-02-vaniliacookies.nl","accent":"#7A1426",
+"kop":"Vijf manieren om één doos koekjes te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Vanilia Cookies, jullie video van een Dreamy Cookie die doormidden gaat laat meteen zien waarom mensen terugkomen. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, teksten en reviews. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde doos koekjes",
+"product":{"naam":"Dreamy Cookie en het Mix Pakket","tekst":"Dezelfde doos koekjes, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,5],
+"funnel_obs":"Wat ik zag: in de advertentiebibliotheek van Meta staan geen advertenties van Vanilia Cookies, terwijl de webshop koekjes door heel Nederland verstuurt. Er is dus nog geen enkele fase van de funnel ingevuld.",
+"advertenties":[
+{"fase":"TOF","ref":"N-breekmoment","titel":"Breek hem maar open","invalshoek":"het gevoel","vraag":"Oh, wat ziet dat eruit, wat is dat?","waarom":"Een koekje dat doormidden gaat, met de witte chocolade die eruit komt, laat zien wat je proeft voordat je iets leest. Jullie eigen videobeeld stopt het scrollen beter dan een strakke productfoto."},
+{"fase":"TOF","ref":"N-bruidsmode","titel":"Van bruidsmode naar koekjes","invalshoek":"het verhaal","vraag":"Wie zitten er eigenlijk achter dit merk?","waarom":"Mensen kopen eten graag van mensen. Jullie foto achter de vitrine en het verhaal van de bruidsmodezaak, de winkel aan de Papestraat en het idee van jullie dochter maken van een onbekende webshop twee gezichten."},
+{"fase":"MOF","ref":"N07","titel":"Vier smaken, welke is van jou?","invalshoek":"keuze","vraag":"Welke moet ik nemen, wat is het verschil?","waarom":"De vier uitgeknipte koekjes naast elkaar beantwoorden de keuzevraag in één blik, met de chocolade van Callebaut en Valrhona en de echte prijs van €11,50 voor vier stuks erbij."},
+{"fase":"MOF","ref":"N12","titel":"Den Haag kent ons al","invalshoek":"bewijs","vraag":"Is het echt zo lekker, of is het gewoon een mooie foto?","waarom":"Wie jullie nog niet kent, twijfelt. De 4,9 uit 214 Google-reviews, twee echte reviews (Laura F en F A over de pistache-ruby cookie) en jullie winkelpui aan de Papestraat laten zien dat het een echte zaak is waar mensen blij van worden."},
+{"fase":"BOF","ref":"N17","titel":"Koekjes als cadeau, met jouw bericht","invalshoek":"seizoen/cadeau","vraag":"Kan ik dit ook naar iemand anders sturen, en komt het op tijd?","waarom":"In december zoeken mensen een cadeau dat met de post kan. Jullie doos met 'you are the best!', het persoonlijke bericht bij de checkout en de echte levertijd (NL 1–3, BE 2–4 werkdagen) geven het laatste duwtje zonder een korting te verzinnen."}
+],
+"waarom":{"niche":"eten en drinken","kop":"Zo groeien foodmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram, vaak via een beeld van iets lekkers. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail en een cadeaumail zorgen dat wie jullie al kent (weer) bestelt.",
+"stats":[{"getal":"15–25%","label":"van de online omzet komt bij foodmerken vaak via Instagram en Facebook"},{"getal":"20","label":"advertenties heeft Brownies.nl nu tegelijk live"},{"getal":"20–30%","label":"van de online omzet komt bij foodmerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Vanilia","kop":"Welkom bij Vanilia.","tekst":"Voor wie zich aanmeldt (een aanmeldformulier staat nog niet op de site). Nazire en Mehmet stellen zich voor, daarna de vier koekjes met hun chocolade en het Mix Pakket als makkelijk begin.","punten":["Nazire en Mehmet stellen zich voor","De vier koekjes met Callebaut en Valrhona","Mix Pakket vanaf €11,50 voor 4 stuks"]},
+{"ref":"RE03","type":"Cadeaugids","onderwerp":"Koekjes per post, met jouw bericht","kop":"Koekjes per post, met jouw bericht.","tekst":"Een cadeaumail voor de feestdagen: het Mix Pakket met alle vier de smaken, in drie stappen besteld met een persoonlijk bericht en verstuurd binnen 1–3 werkdagen.","punten":["Mix Pakket met alle vier de smaken","Persoonlijk bericht bij de checkout","NL 1–3 werkdagen, BE 2–4"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
