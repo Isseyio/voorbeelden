@@ -1,0 +1,42 @@
+{
+ "v": 7,
+ "slug": "minimiles-grfaf",
+ "merk": "Mini Miles",
+ "domein": "milestoneposter.com",
+ "lead_id": "2026-12-02-milestoneposter.com",
+ "accent": "#2F7D5B",
+ "kop": "Vijf redenen om een krasposter te geven.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Mini Miles, een kraamcadeau waar ouders elke eerste keer openkrassen is iets wat mensen meteen snappen als ze het zien. In de advertentiebibliotheek van Meta vond ik geen advertenties van Mini Miles, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde krasposter",
+ "product": {
+  "naam": "Milestone Krasposter Jungle Green",
+  "tekst": "Dezelfde krasposter, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: Mini Miles heeft nu geen advertenties live in Nederland. Op de site staan wel sterke dingen die bijna niemand ziet als ze niet langskomen: echte reviews, verzending dezelfde dag en 'niet goed, geld terug'. Die gebruik ik in de advertenties.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N01", "titel": "Geen rompertje", "invalshoek": "iemand zoals ik", "vraag": "Wat geef ik eens wat anders dan een rompertje?", "waarom": "Iedereen kent die vriendin die altijd het leukste kraamcadeau meeneemt. Een echte foto van jullie poster met baby laat zien dat jij dat kunt zijn."},
+  {"fase": "TOF", "ref": "N-chat", "titel": "De kraamvisite-app", "invalshoek": "seizoen/cadeau", "vraag": "Wat nemen we mee naar de kraamvisite?", "waarom": "Bijna iedereen heeft zo'n groepsapp gehad. Het gesprek beantwoordt de echte vragen (wat geven we, is het op tijd) in de taal van de koper."},
+  {"fase": "MOF", "ref": "N-drie-stappen", "titel": "Kras, leg vast, herinner", "invalshoek": "hoe het werkt", "vraag": "Hoe werkt zo'n krasposter eigenlijk?", "waarom": "Wie het product niet kent, twijfelt. Jullie eigen drie stappen met echte foto's maken in vijf seconden duidelijk wat je koopt."},
+  {"fase": "MOF", "ref": "N12", "titel": "Ella houdt het wel bij", "invalshoek": "bewijs", "vraag": "Gebruiken ouders het ook echt?", "waarom": "Een echte review van jullie site over babydagboeken die blijven liggen, plus jullie 9,6 bij WebwinkelKeur, neemt de grootste twijfel weg."},
+  {"fase": "BOF", "ref": "N16", "titel": "Lijst erbij", "invalshoek": "een goede deal", "vraag": "Is het met lijst de moeite waard?", "waarom": "De lijst voor €27,95 in plaats van €42,95 is een echte deal van jullie site. Met verzending dezelfde dag en geld terug is er weinig reden om te wachten."}
+ ],
+ "waarom": {
+  "niche": "kids & baby",
+  "kop": "Zo groeien babymerken op Instagram.",
+  "tekst": "De meeste mensen zoeken niet naar een krasposter, want ze weten niet dat hij bestaat. Ze ontdekken hem tijdens het scrollen, vaak net als er een kraamvisite aankomt. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een nieuwsbrief brengt ze terug bij de volgende baby in hun omgeving.",
+  "stats": [
+   {"getal": "20–30%", "label": "van de online omzet komt bij kids- en babymerken vaak via Instagram en Facebook"},
+   {"getal": "10+", "label": "advertenties heeft Birth Lines nu tegelijk live"},
+   {"getal": "20–30%", "label": "lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."
+ },
+ "nieuwsbrieven": [
+  {"ref": "RE03", "type": "Cadeaugids", "onderwerp": "Jongen, meisje of nog een verrassing?", "kop": "Jongen, meisje of nog een verrassing?", "tekst": "Een cadeaugids voor iedereen die naar een kraamvisite gaat: alle zes ontwerpen naast elkaar en een vergelijking tussen de poster met en zonder lijst.", "punten": ["Hero met jullie foto van de Jungle Green in eiken lijst", "Zes ontwerpen in een raster", "Vergelijking zonder lijst (€28,95) en met lijst (€56,90)"]},
+  {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Eerste tandje? Kras maar open.", "kop": "Eerste tandje? Kras maar open.", "tekst": "Een mail die in één keer uitlegt hoe de krasposter werkt, met jullie foto van een hand die de datum invult.", "punten": ["Kop en uitleg in twee zinnen", "Foto met hand en een label '26 mijlpalen'", "Vier kenmerken: A2, gouden kraslaag, persoonlijk, cadeaukoker"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-02"
+}
