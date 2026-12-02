@@ -1,0 +1,22 @@
+{"v":7,"slug":"soups-7mjj5","merk":"Soups & Spices","domein":"soupsandspices.nl","lead_id":"2026-12-02-soupsandspices.nl","accent":"#8C6A43",
+"kop":"Vijf manieren om één zak soepmix te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Soups & Spices, jullie foto van Esther en Alex achter een tafel vol soepzakken vertelt meteen wie de soep maakt. Ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, teksten en reviews. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde zak soepmix",
+"product":{"naam":"Soepmix (Soepen XL)","tekst":"Dezelfde zak soepmix, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,5],
+"advertenties":[
+{"fase":"TOF","ref":"N02","titel":"Eén zak & een volle pan","invalshoek":"het gevoel","vraag":"Wat is dit eigenlijk, een zakje met bonen?","waarom":"Twee echte foto's met jullie eigen '&' ertussen: boven de zak, onder de dampende kom. Wie langs scrolt snapt in één tel wat het is en waarom het lekker is."},
+{"fase":"TOF","ref":"N-keukentafel","titel":"Hoi, wij zijn Esther en Alex","invalshoek":"het verhaal","vraag":"Wie maakt dit eigenlijk?","waarom":"Mensen kopen eten graag van mensen. Jullie foto en een handgeschreven briefje over hoe het begon, met soep voor vrienden en familie, maken van een onbekend merk meteen twee gezichten."},
+{"fase":"MOF","ref":"N15","titel":"1-2-3 Klaar!","invalshoek":"hoe het werkt","vraag":"Is dat niet veel werk?","waarom":"Jullie eigen drie stappen (soep kiezen, groente kiezen, koken) op de foto met verse groente laten zien dat een maaltijdsoep echt makkelijk is, ook met groente uit de diepvries."},
+{"fase":"MOF","ref":"N-rekensom","titel":"Reken even mee","invalshoek":"eerlijkheid","vraag":"Bijna een tientje voor een zak soep, is dat niet duur?","waarom":"De twijfel over de prijs benoemen werkt beter dan hem verstoppen. Een bonnetje (€ 9,95 voor zo'n 8 kommen, dus nog geen € 1,25 per kom) en de echte review van Sander, die precies dit dacht, nemen hem weg."},
+{"fase":"BOF","ref":"N16","titel":"Voor wie alles al heeft","invalshoek":"seizoen/cadeau","vraag":"Wat geef ik met kerst aan iemand die alles al heeft?","waarom":"In december zoeken mensen een cadeau. Jullie cadeaupakket, de echte gratis verzending vanaf € 55 en de review van Marcel, die nooit met lege handen aankomt, geven het laatste duwtje zonder korting te verzinnen."}
+],
+"waarom":{"niche":"eten en drinken","kop":"Zo groeien foodmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram, vaak via een foto van iets lekkers. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail en een mail rond de kerstmarkten helpen wie jullie al kent om (weer) te bestellen.",
+"stats":[{"getal":"15–25%","label":"van de online omzet komt bij foodmerken vaak via Instagram en Facebook"},{"getal":"50+","label":"advertenties heeft BARÚ nu tegelijk live"},{"getal":"20–30%","label":"van de online omzet komt bij foodmerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Welkom aan tafel","kop":"Welkom aan tafel.","tekst":"Voor wie zich aanmeldt via het formulier onderaan de site. Esther en Alex stellen zich voor, daarna drie soepen om mee te beginnen en het trio Hug in a Bowl.","punten":["Esther en Alex stellen zich voor","Drie soepen met echte prijzen","Trio Hug in a Bowl als makkelijk begin"]},
+{"ref":"NE-kerstmarkt","type":"Agendamail","onderwerp":"Kom proeven op de kerstmarkt","kop":"Kom proeven op de kerstmarkt.","tekst":"Een mail met jullie echte kerstmarktagenda van december, en voor wie niet in de buurt is de cadeaupakketten met de review van Chantal.","punten":["Alle zes markten met datum en tijd","Cadeaupakketten voor wie niet kan komen","Eerlijk over iets tragere verzending"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
