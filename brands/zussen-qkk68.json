@@ -1,0 +1,22 @@
+{"v":7,"slug":"zussen-qkk68","merk":"ZUSSEN","domein":"zussenkids.nl","lead_id":"2026-12-02-zussenkids.nl","accent":"#A6512A",
+"kop":"Vijf manieren om één paar sloffen te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team ZUSSEN, sloffen die zijn bedacht door een moeder van drie die zelf jarenlang zocht: dat verhaal en jullie warme foto's verdienen meer bereik. Ik zag in de advertentiebibliotheek van Meta nog geen advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Hetzelfde paar sloffen",
+"product":{"naam":"ZUSSEN Antislip Sloffen","tekst":"Hetzelfde paar sloffen, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,5],
+"advertenties":[
+{"fase":"TOF","ref":"N-moedervandrie","titel":"Gemaakt door een moeder van drie","invalshoek":"het verhaal","vraag":"Wie maakt deze sloffen eigenlijk?","waarom":"Ouders vertrouwen een andere ouder sneller dan een merk. Jullie eigen foto van twee kleine meisjes en het verhaal van de oprichtster die zelf de beste sloffen wilde maken, laten in één keer zien waarom ZUSSEN bestaat."},
+{"fase":"TOF","ref":"N07","titel":"Winterklaar in drie kleuren teddy","invalshoek":"seizoen en keuze","vraag":"Welke past bij mijn kleintje?","waarom":"Nu het koud wordt, zoeken ouders warme sloffen. Drie teddykleuren naast elkaar, met naam en prijs, maken het kiezen leuk en laten zien hoe zacht ze zijn."},
+{"fase":"MOF","ref":"N14","titel":"Wat zit er aan je kindervoet?","invalshoek":"transparantie","vraag":"Zijn ze echt veilig en fijn voor de voet?","waarom":"Ouders willen weten wat hun kind draagt. Vijf feiten van jullie eigen productpagina (antislip zool, OEKO-TEX katoen, flexibele zool, elastische opening, vegan) beantwoorden die vraag, met de antislip zool in beeld."},
+{"fase":"MOF","ref":"N-vijfplekken","titel":"Eén paar, vijf plekken","invalshoek":"hoe je het gebruikt","vraag":"Heb ik daar wel genoeg aan?","waarom":"Jullie productpagina noemt vijf plekken: kinderdagverblijf, thuis, binnenspeeltuin, kinderwagen of autostoel en de eerste stapjes. Als lijstje op jullie eigen foto wordt één paar sloffen ineens een slimme aankoop."},
+{"fase":"BOF","ref":"N16","titel":"Klaar om cadeau te geven","invalshoek":"seizoen/cadeau","vraag":"Kan ik dit makkelijk cadeau doen?","waarom":"Rond de feestdagen kopen veel mensen een cadeau voor een kleintje. Cadeauverpakking voor €2,99, een cadeaubon vanaf €10 en verzending binnen 1 tot 2 werkdagen nemen de laatste twijfel weg, zonder korting te geven."}
+],
+"waarom":{"niche":"kids en baby","kop":"Zo groeien kids- en babymerken op Instagram.","tekst":"Ouders ontdekken nieuwe merken vooral tijdens het scrollen op Instagram, vaak via een foto van een ander kind. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe ouders en houden hun kosten per aankoop laag. Een welkomstmail zorgt dat wie zich aanmeldt ook echt een eerste paar bestelt.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij kids- en babymerken vaak via Instagram en Facebook"},{"getal":"40+","label":"advertenties heeft Baby Natura nu tegelijk live, Konges Sløjd meer dan 30"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij ZUSSEN","kop":"Welkom, je bent nu ZUSSEN member.","tekst":"Jullie site heeft al een aanmelding 'Word een ZUSSEN member!', maar geen welkomstmail die je ziet. Deze mail vertelt het verhaal van de oprichtster, laat drie redenen zien en helpt meteen met de juiste maat.","punten":["Jullie eigen foto van twee kleine meisjes","Drie redenen met jullie productfoto's","Meetuitleg van hiel tot grote teen, maat 17 tot 24/25"]},
+{"ref":"RE01","type":"Cadeaugids","onderwerp":"Warme voetjes onder de boom","kop":"Warme voetjes onder de boom.","tekst":"Een cadeaumail voor de feestdagen met vier sloffen en hun echte prijzen, plus cadeauverpakking en cadeaubon.","punten":["Teddy en corduroy voor €24,95","Cadeauverpakking €2,99 of cadeaubon vanaf €10","Verzonden binnen 1 tot 2 werkdagen"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
