@@ -1,0 +1,23 @@
+{"v":7,"slug":"icon010-7t9z9","merk":"ICON010","domein":"icon010.nl","lead_id":"2026-12-02-icon010.nl","accent":"#2baba0",
+"kop":"Vijf redenen om Rotterdam cadeau te geven.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team ICON010, de Rotterdamse hotspots als strakke lijniconen op mokken, onderzetters en posters: dat herken je meteen. Ik zag geen eigen advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde onderzetters",
+"product":{"naam":"Rotterdamse Onderzetters | Set 01","tekst":"Dezelfde set onderzetters, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[2,5,1],
+"advertenties":[
+{"fase":"TOF","ref":"N02","titel":"Onderweg & thuis","invalshoek":"het gevoel","vraag":"Hoor ik eigenlijk ook bij die stad?","waarom":"Jullie eigen foto bij Centraal Station en de posters in een interieur laten zien wat ICON010 is: Rotterdam buiten de deur en binnen. Wie de stad liefheeft, voelt zich meteen aangesproken."},
+{"fase":"TOF","ref":"N-quiz","titel":"Welk icoon ben jij?","invalshoek":"humor","vraag":"Ben ik meer Euromast of meer Markthal?","waarom":"Een speelse vraag met de zes iconen van jullie onderzetters doet mensen stoppen, kiezen en hun keuze delen. Het antwoord is vanzelf: alle zes in één set."},
+{"fase":"MOF","ref":"N09","titel":"Wat zit er in de set?","invalshoek":"transparantie","vraag":"Is dit stevig genoeg, of is het een souvenirtje?","waarom":"Materiaal, print, maat en ontwerper op een rij nemen de twijfel weg dat het een goedkoop souvenir is. Dit is design uit Rotterdam."},
+{"fase":"MOF","ref":"N-verkooppunten","titel":"Bekend van de Euromast","invalshoek":"bewijs","vraag":"Kan ik dit merk wel vertrouwen?","waarom":"Jullie liggen bij de Euromast, de SS Rotterdam en Tourist Information Centraal. Dat is bewijs dat werkt zonder reviews: als die plekken je verkopen, is het goed."},
+{"fase":"BOF","ref":"N-bonnetje","titel":"Verzending €0","invalshoek":"een goede deal","vraag":"Moet ik nou verzendkosten betalen voor één cadeautje?","waarom":"Een bonnetje met vijf echte producten laat zien hoe snel je over €75 zit en dan niets betaalt voor verzending. Dat maakt van één cadeau een heel pakket."}
+],
+"waarom":{"niche":"cadeau","kop":"Zo groeien cadeaumerken op Instagram.",
+"tekst":"Een cadeau zoek je zelden op merknaam. Mensen ontdekken het tijdens het scrollen, vooral rond Sinterklaas, kerst en verjaardagen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail en een cadeaugids zorgen dat ze terugkomen voor het volgende cadeau.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij cadeaumerken vaak via Instagram en Facebook"},{"getal":"15+","label":"advertenties heeft Woodwidecities nu tegelijk live in Nederland"},{"getal":"20–30%","label":"lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"NE-welkom-ontwerper","type":"Welkomstmail","onderwerp":"Welkom bij ICON010","kop":"Welkom. Leuk dat je Rotterdam in huis haalt.","tekst":"Jullie footer heeft nu alleen het kopje 'Nieuwsbrief'. Deze welkomstmail stelt Rogier en zijn stijl voor, zodat nieuwe inschrijvers het verhaal achter de iconen kennen.","punten":["Hero met jullie kussenhoes Erasmusbrug","De zes iconen op een rij, van Erasmusbrug tot Centraal","Rogiers 'less = more' met de letterpress art print"]},
+{"ref":"RE04","type":"Cadeaugids","onderwerp":"Vier cadeaus voor wie Rotterdam in z'n hart heeft","kop":"Vier cadeaus voor wie Rotterdam in z'n hart heeft","tekst":"Een assortimentsmail voor het cadeauseizoen: vier producten onder de €25, elk met een korte tekst en een knop, en jullie verzendbelofte eronder.","punten":["Onderzetters, mok, art-poster en tas met prijs en knop","Jullie foto bij Centraal Station als hero","Binnen 3 werkdagen verzonden, gratis vanaf €75"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
