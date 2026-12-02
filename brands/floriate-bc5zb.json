@@ -1,0 +1,23 @@
+{"v":7,"slug":"floriate-bc5zb","merk":"Floriate","domein":"floriate.com","lead_id":"2026-12-02-floriate.com","accent":"#4f8e3a",
+"kop":"Vijf redenen om een Globee op te hangen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Floriate, één bloempot die op tafel staat, draait, aan de muur hangt of aan het plafond: dat snap je in één foto. Ik zag twee advertenties van jullie live staan, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde Globee",
+"product":{"naam":"Globee Sand","tekst":"Dezelfde Globee, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[2,5,3],
+"funnel_obs":"Wat ik zag: er staan nu twee advertenties van jullie live, waarvan één over de aanbieding van 3 potten voor €35. Wie de Globee nog niet kent, krijgt dan meteen een aanbieding te zien voordat hij weet wat het is.",
+"advertenties":[
+{"fase":"TOF","ref":"N03","titel":"Vensterbank vol?","invalshoek":"probleem → oplossing","vraag":"Waar laat ik al die planten nog?","waarom":"Iedereen met planten kent de volle vensterbank. De Globee hangt aan het plafond of de muur, en dat zie je in één beeld met jullie witte hangpot."},
+{"fase":"TOF","ref":"N07","titel":"Eén pot, acht kleuren","invalshoek":"varianten","vraag":"Past dit wel bij mijn interieur?","waarom":"Drie echte kleuren naast elkaar met een label laten zien dat er voor elk interieur een Globee is. Kleur kiezen is leuk, en dat houdt mensen vast."},
+{"fase":"MOF","ref":"N-4manieren","titel":"Vier manieren, één Globee","invalshoek":"hoe het werkt","vraag":"Hoe hang ik dat ding eigenlijk op?","waarom":"Vier van jullie eigen foto's: op tafel, aan het plafond, aan de muur en onder elkaar. Zo begrijpt iemand die twijfelt in een paar seconden wat de Globee anders maakt dan een gewone pot."},
+{"fase":"MOF","ref":"N12","titel":"4,4 van 5","invalshoek":"bewijs","vraag":"Is het niet gewoon dun plastic?","waarom":"Een klantfoto en twee echte reviews, waaronder 'steviger dan verwacht'. Dat beantwoordt precies de twijfel die mensen bij een pot van €11,95 hebben."},
+{"fase":"BOF","ref":"N-bundel","titel":"6 voor €60","invalshoek":"een goede deal","vraag":"Is één pot genoeg, of neem ik er meer?","waarom":"Jullie echte bundelprijzen met een foto van een heel rek vol Globees. Wie er één wil, ziet dat een hele wand maar €60 kost, met 30 dagen bedenktijd."}
+],
+"waarom":{"niche":"wonen","kop":"Zo groeien woonmerken op Instagram.",
+"tekst":"Een bloempot zoek je zelden op merknaam. Mensen ontdekken hem tijdens het scrollen, als ze een foto zien van een plant aan het plafond. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail en een mail die de keuze makkelijk maakt, zorgen dat ze terugkomen voor de volgende kleur.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij woonmerken vaak via Instagram en Facebook"},{"getal":"15–25%","label":"van de online omzet komt bij woonmerken vaak uit e-mail"},{"getal":"20–30%","label":"lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"}]},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Globee","kop":"Welkom bij Globee.","tekst":"Ik zag op de site geen inschrijving voor een nieuwsbrief. Deze welkomstmail laat in één oogopslag zien wat de Globee kan, met jullie eigen iconen en een foto van het ophangen aan de muur.","punten":["Herokaart met de Globee Sand en pothos","Jullie vier iconen: tafel, draaien, muur, plafond","In een paar tellen aan de muur, met het waterreservoir van 700 ml"]},
+{"ref":"RE03","type":"Vergelijking","onderwerp":"Met of zonder plant?","kop":"Met of zonder plant?","tekst":"Een mail die de keuze tussen de losse Globee (€11,95) en Pot + Plant (€34,95) makkelijk maakt, met een korte vergelijkingstabel en de acht kleuren als afsluiting.","punten":["Jullie tuinfoto met hangende Globees","Globee en Pot + Plant naast elkaar met prijs","Vergelijkingstabel: reservoir, ophangen, plant, bundelprijs"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
