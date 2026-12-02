@@ -1,0 +1,24 @@
+{"v":7,"slug":"nultien-78bqw","merk":"Nultien Kleding","domein":"nultienkleding.nl","lead_id":"2026-12-02-nultienkleding.nl","accent":"#0c0c0d",
+"kop":"Vijf redenen om 010 te dragen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Nultien, kleding met spreuken die je alleen in Rotterdam echt snapt, al sinds 2007: daar zit zoveel verhaal in. Ik zag geen advertenties van jullie live staan, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde hoodie",
+"product":{"naam":"Wapen van Rotterdam hoodie","tekst":"Dezelfde hoodie, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,4],
+"funnel_obs":"Wat ik zag: er staan nu geen advertenties van jullie live. Wie Nultien nog niet kent, komt jullie spreuken dus alleen tegen als iemand ze toevallig draagt.",
+"advertenties":[
+{"fase":"TOF","ref":"N02","titel":"Voor & door Rotterdammers","invalshoek":"het gevoel","vraag":"Is dit een merk voor mensen zoals ik?","waarom":"Twee van jullie eigen foto's, aan de Maas en met de Facta non verba-truien, laten in één beeld zien voor wie Nultien is. Rotterdammers herkennen zichzelf en stoppen met scrollen."},
+{"fase":"TOF","ref":"N05","titel":"Cadeau voor een Rotterdammer","invalshoek":"zoekvraag → antwoord","vraag":"Wat geef ik iemand die gek is op Rotterdam?","waarom":"Rond de feestdagen zoeken veel mensen precies dit. De zoekbalk met jullie Wapen van Rotterdam hoodie als antwoord maakt in twee seconden duidelijk waarom ze hier moeten zijn."},
+{"fase":"MOF","ref":"N-woordenboek","titel":"Rotterdams voor beginners","invalshoek":"humor","vraag":"Welke spreuk past bij mij, of bij hem?","waarom":"Vier van jullie spreuken met een knipoog uitgelegd. Wie twijfelt, ziet meteen welke trui bij wie hoort, en wie niet uit 010 komt, snapt ineens de grap."},
+{"fase":"MOF","ref":"N15","titel":"Een trui die je blijft dragen","invalshoek":"hoe het zit","vraag":"Is het wel goede kwaliteit, en welke maat neem ik?","waarom":"De vragen die mensen voor de koop hebben, beantwoord met wat op jullie productpagina staat: 100% katoen, regular fit unisex, S t/m 3XL, hoodie of sweater."},
+{"fase":"BOF","ref":"N17","titel":"Snel in huis, makkelijk terug","invalshoek":"zekerheid","vraag":"Is het op tijd binnen, en kan ik het terugsturen?","waarom":"Het laatste duwtje zonder korting te verzinnen: jullie eigen beloftes, 1-3 werkdagen bezorgd en makkelijk retourneren, met drie favorieten op een rij."}
+],
+"waarom":{"niche":"mode","kop":"Zo groeien modemerken op Instagram.",
+"tekst":"De meeste mensen ontdekken een nieuw kledingmerk niet via Google, maar tijdens het scrollen op Instagram. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een welkomstmail en een vaste nieuwsbrief zorgen dat die kopers terugkomen voor de volgende spreuk.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij modemerken vaak via Instagram en Facebook"},{"getal":"15+","label":"advertenties heeft Woodwidecities nu tegelijk live, ROFFA. vijf"},{"getal":"20–30%","label":"van de online omzet komt bij modemerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"NE-welkom-010","type":"Welkomstmail","onderwerp":"Welkom bij Nultien, Rotterdammer","kop":"Welkom bij Nultien, Rotterdammer.","tekst":"Ik zag op de site geen aanmelding voor een nieuwsbrief. Deze welkomstmail vertelt in een paar zinnen waar Nultien sinds 2007 voor staat en laat meteen drie favorieten zien.","punten":["Jullie familiefoto als opening","Drie favorieten met prijs: Wapen van Rotterdam, 010 isn't just a code, Geen woorden maar daden","Zwart blok met 1-3 werkdagen bezorgd en makkelijk retourneren"]},
+{"ref":"RE04","type":"Assortimentsmail","onderwerp":"Welke spreuk ben jij?","kop":"Welke spreuk ben jij?","tekst":"Een mail die vier spreuken uit de collectie naast elkaar zet, elk met één zin voor wie hij is. Zo kiest de lezer zelf welke bij hem past.","punten":["Jullie foto bij de Erasmusbrug als opening","Hoestie nou?!, Gers!, Hakkûh! en Niet lullen maar poetsen met prijs en knop","Afsluiting met de Facta non verba-foto"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
