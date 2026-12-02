@@ -1,0 +1,22 @@
+{"v":7,"slug":"northsheep-pmdns","merk":"Northsheep","domein":"noordschaap.nl","lead_id":"2026-12-02-noordschaap.nl","accent":"#8A5A3B",
+"kop":"Vijf manieren om een schapenvacht te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Northsheep, dat jullie elke vacht apart fotograferen en meten, is precies wat mensen online willen zien voordat ze een huid kopen. In de advertentiebibliotheek van Meta zag ik nog geen advertenties van jullie zelf. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, elk met een andere invalshoek. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde schapenvacht",
+"product":{"naam":"Meerkleurige Schapenvacht L","tekst":"Dezelfde schapenvacht, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[2,1,5],
+"advertenties":[
+{"fase":"TOF","ref":"N02","titel":"Kleine voetjes & de leesstoel","invalshoek":"het gevoel","vraag":"Hoe voelt dat eigenlijk, zo'n vacht in huis?","waarom":"Een schapenvacht koop je om het gevoel: warme voeten, een zachte stoel. Twee van jullie eigen foto's met een groot & ertussen laten in één beeld zien waar hij thuishoort, zonder dat je iets hoeft uit te leggen."},
+{"fase":"TOF","ref":"N07","titel":"Geen twee hetzelfde","invalshoek":"keuze","vraag":"Welke vacht past bij mijn huis?","waarom":"Elke vacht is anders, en dat is het leuke. Vier echte vachten uit jullie winkel, van bovenaf gefotografeerd met hun echte prijs, maken nieuwsgierig en nodigen uit om er zelf een uit te kiezen."},
+{"fase":"MOF","ref":"N-meetlat","titel":"Deze vacht. Precies deze.","invalshoek":"transparantie","vraag":"Krijg ik wel dezelfde vacht als op de foto?","waarom":"De grootste twijfel bij een vacht online is of je krijgt wat je ziet. Een echte vacht met meetlat, de drie dingen die jullie anders doen (eigen foto, eigen maten, direct ingekocht) en jullie foto uit het magazijn nemen die twijfel weg."},
+{"fase":"MOF","ref":"N12","titel":"9,7 uit 973 reviews","invalshoek":"bewijs","vraag":"Zijn andere kopers tevreden?","waarom":"Een 9,7 bij WebwinkelKeur uit 973 reviews is sterk bewijs dat nu nauwelijks zichtbaar is. Met twee echte reviews (\"Helemaal zoals op de afbeelding\") en jullie eigen sfeerfoto zegt het meer dan elke belofte."},
+{"fase":"BOF","ref":"N18","titel":"Gratis borstel bij je vacht","invalshoek":"een goede deal","vraag":"Waarom zou ik nu bestellen?","waarom":"Jullie geven echt een schapenvachtborstel cadeau bij een vacht, met gratis verzending vanaf €75, 30 dagen retour en 15% op accessoires. Drie vachten op een rij met die echte voordelen geven het laatste duwtje."}
+],
+"waarom":{"niche":"wonen & textiel","kop":"Zo groeien woon- en textielmerken op Instagram.","tekst":"Een schapenvacht is een impulsaankoop: mensen zien hem op een stoel of bank en willen hem ook. Dat gebeurt tijdens het scrollen, zeker in de winter. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail zorgt dat nieuwe inschrijvers ook echt hun eerste vacht kiezen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij woon- en textielmerken vaak via Instagram en Facebook"},{"getal":"9","label":"advertenties heeft Kooze nu tegelijk live, Schapenvel.nl 7"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Northsheep","kop":"Welkom bij Northsheep.","tekst":"Een welkomstmail voor nieuwe inschrijvers op de nieuwsbrief: wat Northsheep anders doet, wie jullie zijn en een echte review, zodat een inschrijving een eerste bestelling wordt.","punten":["Eigen foto, direct ingekocht en 30 dagen retour in drie blokken","Het familieverhaal van Leo, zijn vriendin en zijn zusje","Een echte review en de 9,7 uit 973 reviews"]},
+{"ref":"RE04","type":"Assortimentsmail","onderwerp":"Iets moois voor elke kamer","kop":"Warm de winter door, kamer voor kamer.","tekst":"Een assortimentsmail die per kamer één product laat zien: schapenvacht, koeienhuid, wollen deken en sloffen, met jullie eigen sfeerfoto's en de echte combikorting.","punten":["Vier producten met jullie eigen foto's","IJslandse schapenvacht wit voor €54,95","Combikorting: 15% op een vacht bij een koeienhuid of op accessoires bij een vacht"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
