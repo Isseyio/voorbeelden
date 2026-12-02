@@ -1,0 +1,112 @@
+{
+ "v": 7,
+ "slug": "aiwaka-bexsq",
+ "merk": "Ai Waka",
+ "domein": "aiwaka.nl",
+ "lead_id": "2026-12-02-aiwaka.nl",
+ "accent": "#377E3F",
+ "kop": "Vijf redenen om je roots te dragen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Ai Waka, een jersey waarin de vlag in de stof geweven zit, niet erop gedrukt, valt meteen op. In de advertentiebibliotheek van Meta zag ik dat er nu geen advertenties van Ai Waka live staan, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde jersey",
+ "product": {
+  "naam": "Suriname Geweven Jersey",
+  "tekst": "Dezelfde jersey, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  2,
+  1,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: Ai Waka had dit jaar één advertentie (maart) en nu staat er niets live. Er is ook nog geen aanmelding voor een nieuwsbrief op de site. Voor de jerseys is dus nog geen enkele fase van de funnel ingevuld.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N-welkevlag",
+   "titel": "Welke vlag draag jij?",
+   "invalshoek": "identiteit",
+   "vraag": "Hebben ze er ook een van mijn land?",
+   "waarom": "Zes landen naast elkaar laten in één oogopslag zien dat er ook een jersey voor jou is. Mensen zoeken hun eigen vlag en stoppen met scrollen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N08",
+   "titel": "Suriname, met trots",
+   "invalshoek": "het gevoel",
+   "vraag": "Zo'n jersey wil ik dragen.",
+   "waarom": "Een echte foto van iemand die de jersey draagt, met jullie eigen kop 'met trots', raakt het gevoel waarom mensen dit kopen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waar zit die €125 in?",
+   "invalshoek": "transparantie",
+   "vraag": "Waarom is hij duurder dan een gewoon shirt?",
+   "waarom": "Wie twijfelt over de prijs ziet hier precies wat hij krijgt: geweven katoen, een geborduurde vlag en 597 in de nek."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-thuiskomen",
+   "titel": "Thuiskomen",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit er achter dit merk?",
+   "waarom": "Het verhaal van de oprichter, in zijn eigen woorden van de site, maakt van een shirt iets met betekenis. Dat overtuigt meer dan een productfoto."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Twijfel je over je maat?",
+   "invalshoek": "zekerheid",
+   "vraag": "En als hij niet past?",
+   "waarom": "Er is geen korting nodig: gratis omruilen, gratis verzending vanaf €100 en snelle verzending nemen de laatste twijfel weg."
+  }
+ ],
+ "waarom": {
+  "niche": "mode",
+  "kop": "Zo groeien modemerken op Instagram.",
+  "tekst": "De meeste mensen ontdekken een nieuw kledingmerk niet via Google, maar tijdens het scrollen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een welkomstmail zorgt dat wie zich aanmeldt ook echt bestelt.",
+  "stats": [
+   {
+    "getal": "25–35%",
+    "label": "van de online omzet komt bij modemerken vaak via Instagram en Facebook"
+   },
+   {
+    "getal": "8",
+    "label": "advertenties heeft Daily Paper nu tegelijk live"
+   },
+   {
+    "getal": "20–30%",
+    "label": "lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"
+   }
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Ai Waka",
+   "kop": "Welkom bij Ai Waka.",
+   "tekst": "Op de site kun je je nu nog nergens aanmelden voor een nieuwsbrief. Deze welkomstmail is de eerste mail na aanmelding: hij vertelt waar Ai Waka voor staat en laat het geweven verschil zien.",
+   "punten": [
+    "Groene herokaart met de Suriname Geweven Jersey",
+    "Drie redenen: geweven, gratis verzending vanaf €100, gratis omruilen",
+    "Tweede kaart met jullie close-up van de stof in de hand"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Assortimentsmail",
+   "onderwerp": "Draag je roots",
+   "kop": "Draag je roots.",
+   "tekst": "Een mail die vier jerseys van verschillende landen naast elkaar zet, zodat iedereen zijn eigen vlag vindt.",
+   "punten": [
+    "Hero met jullie modelfoto in de Indonesia-jersey",
+    "Vier jerseys met prijs en knop",
+    "Afsluiter met verzending en omruilen"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-02"
+}
