@@ -1,0 +1,24 @@
+{"v":7,"slug":"babybirthbox-ewb76","merk":"Babybirthbox Original","domein":"babybirthbox-original.com","lead_id":"2026-12-02-babybirthbox-original.com","accent":"#8a7a55",
+"kop":"Vijf redenen voor een kist met hun naam.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Babybirthbox, jullie foto's van kinderen op hun eigen kist met naam vertellen het verhaal al bijna zonder tekst. Ik zag geen advertenties van jullie live staan, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde kist",
+"product":{"naam":"XXL Toybox","tekst":"Dezelfde kist, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,4],
+"funnel_obs":"Wat ik zag: er staan nu geen advertenties van jullie live. Jullie groeiden via Instagram en influencers; met advertenties bereik je ook de ouders die jullie nog niet volgen.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Die vriendin met de kist","invalshoek":"iemand zoals ik","vraag":"Hoe krijgen anderen hun kinderkamer zo opgeruimd?","waarom":"Een echte foto van een juichend kind op haar eigen kist, met een kop die klinkt als iets wat je over een vriendin zegt. Ouders zien zichzelf en stoppen met scrollen."},
+{"fase":"TOF","ref":"N-namen","titel":"Elke kist een eigen naam","invalshoek":"het gevoel","vraag":"Hoe zou de naam van mijn kind erop staan?","waarom":"Vier echte kisten met vier namen laten in één beeld zien wat jullie anders maakt. Wie kijkt, denkt meteen aan de naam van zijn eigen kind."},
+{"fase":"MOF","ref":"N13","titel":"Speelgoedbak of Babybirthbox?","invalshoek":"vergelijken","vraag":"Waarom niet gewoon een bak van een paar tientjes?","waarom":"Twee cirkels zetten het verschil naast elkaar: géén bouwpakket, naam in 3D-letters en hoogwaardig hout. Zo snapt iemand die twijfelt waar de prijs voor is."},
+{"fase":"MOF","ref":"N09","titel":"Zo stel je hem samen","invalshoek":"transparantie","vraag":"Wat kan ik allemaal kiezen, en wat kost dat?","waarom":"Alle opties van jullie productpagina met de echte meerprijzen op een rij. Geen verrassingen bij het afrekenen, en het samenstellen voelt al als een begin."},
+{"fase":"BOF","ref":"N16","titel":"1500+ gezinnen","invalshoek":"bewijs","vraag":"Doen andere ouders dit ook, en wat kost het?","waarom":"Jullie eigen getal van meer dan 1500 gezinnen met de twee kisten en hun prijs. Het laatste duwtje zonder korting te verzinnen."}
+],
+"waarom":{"niche":"kids & baby","kop":"Zo groeien kids- en babymerken op Instagram.",
+"tekst":"Ouders ontdekken een merk als Babybirthbox niet via Google, maar tijdens het scrollen, vaak al tijdens de zwangerschap. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe ouders en houden hun kosten per aankoop laag. Een welkomstmail zorgt dat wie nog twijfelt, later toch terugkomt.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij kids- en babymerken vaak via Instagram en Facebook"},{"getal":"15","label":"advertenties heeft KusTerug naamcadeaus nu tegelijk live, Studio Verdi Kindermeubels 8"},{"getal":"20–30%","label":"van de online omzet komt bij kids- en babymerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Welkom bij Babybirthbox","kop":"Welkom bij Babybirthbox","tekst":"Ik zag op de site geen aanmelding voor een nieuwsbrief. Deze welkomstmail laat in één keer zien wat jullie maken, met de twee kisten en hun prijs, en de Sample Set voor wie nog twijfelt.","punten":["Jullie foto van Owen als opening","CubeXL Toybox €114,95 en XXL Toybox €255,00","Blok met de Sample Set van €4,95"]},
+{"ref":"RE01","type":"Merkverhaal","onderwerp":"Bedacht door een moeder van drie","kop":"Bedacht door een moeder van drie","tekst":"Een mail over hoe Babybirthbox begon: Laura, moeder van drie, en het idee voor opbergkisten met een naam die ook mooi zijn in je interieur.","punten":["Herokaart over jullie foto met moeders en kinderen","Het verhaal van de over-ons-pagina in vier zinnen","Afsluiting met 'Create your own wonderland'"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
