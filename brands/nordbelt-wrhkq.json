@@ -1,0 +1,24 @@
+{"v":7,"slug":"nordbelt-wrhkq","merk":"Nordbelt","domein":"nordbelt.com","lead_id":"2026-12-02-nordbelt.com","accent":"#111214",
+"kop":"Vijf redenen om je hamstrings thuis te trainen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Nordbelt, een band die je onder de deur schuift zodat je de Nordic Hamstring Curl alleen kunt doen, bedacht door een arts na zijn eigen blessure: dat is een sterk verhaal. Jullie adverteren al, dus ik heb vijf advertenties met nieuwe invalshoeken en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde band",
+"product":{"naam":"Nordbelt","tekst":"Dezelfde band, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,5],
+"funnel_obs":"Wat ik zag: de 8 advertenties die nu live staan zijn allemaal in september gestart en vertellen bijna allemaal hetzelfde verhaal: sterkere hamstrings, zonder partner. Het verhaal achter Nordbelt (een arts die na zijn eigen blessure een oplossing bouwde), hoe het werkt en jullie 30 dagen retour komen nog niet aan bod.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Die teamgenoot in de gang","invalshoek":"iemand zoals ik","vraag":"Zou ik dat thuis ook gewoon kunnen doen?","waarom":"Een echte sporter in een gewone gang laat zien dat dit geen sportschooloefening hoeft te zijn. Wie zichzelf herkent, stopt met scrollen."},
+{"fase":"TOF","ref":"N-ontstaan","titel":"Ontstaan na een echte blessure","invalshoek":"het verhaal","vraag":"Wie heeft dit bedacht, en waarom?","waarom":"Een arts en sportwetenschapper die na zijn eigen hamstringblessure een oplossing bouwde, maakt Nordbelt geloofwaardig voordat iemand ook maar een product ziet."},
+{"fase":"MOF","ref":"N15","titel":"Zo werkt het","invalshoek":"hoe het werkt","vraag":"Blijft die band wel zitten, en is dat niet ingewikkeld?","waarom":"Drie echte foto's met jullie eigen drie stappen nemen de grootste twijfel weg: dat het gedoe is. Wie ziet dat het in een minuut klaar is, durft door te klikken."},
+{"fase":"MOF","ref":"N13","titel":"Dezelfde oefening, minder gedoe","invalshoek":"vergelijken","vraag":"Waarom niet gewoon de Nordic bench in de sportschool?","waarom":"Naast de bench in de sportschool zie je meteen het verschil: dezelfde oefening, maar onder elke stevige deur en mee in een tasje, voor €34,99."},
+{"fase":"BOF","ref":"N17","titel":"Probeer hem 30 dagen","invalshoek":"zekerheid","vraag":"Wat als het toch niets voor mij is?","waarom":"Jullie echte aanbod (€34,99 in plaats van €39,99), gratis verzending, dezelfde dag verzonden en 30 dagen retour, met een echte review van Jesse, haalt de laatste drempel weg."}
+],
+"waarom":{"niche":"sport","kop":"Zo groeien sportmerken op Instagram.",
+"tekst":"De meeste mensen zoeken niet naar een hamstringband, want ze weten niet dat hij bestaat. Ze ontdekken hem tijdens het scrollen, vaak pas als ze een blessure hebben gehad of willen voorkomen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail rond jullie gratis protocol zorgt dat wie nieuwsgierig is, ook terugkomt.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij sportmerken vaak via Instagram en Facebook"},{"getal":"50+","label":"advertenties heeft BLACKROLL nu tegelijk live in Nederland"},{"getal":"20–30%","label":"lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Hier is je 10-weken protocol","kop":"Welkom. Hier is je 10-weken protocol.","tekst":"Jullie bieden al een gratis 10-weken trainingsprotocol aan. Deze welkomstmail levert het af en laat wie nog geen Nordbelt heeft rustig zien hoe het werkt.","punten":["Lichtblauwe herokaart met de cover van jullie protocol","Drie cijfers: 3 stappen, binnen een minuut klaar, 10 weken","Tweede kaart met de klikfoto, gratis verzending en 30 dagen retour"]},
+{"ref":"NE-howto","type":"How-to na aankoop","onderwerp":"Je eerste set, zo pak je het aan","kop":"Je eerste set, zo pak je het aan.","tekst":"Een mail kort na de aankoop: de drie stappen uit jullie handleiding met jullie eigen foto's, zodat de eerste training lukt. Onderaan de sliders als aanvulling.","punten":["Jullie drie stappen: ankerpunt, vastklikken, rustig beginnen","Herinnering aan het gratis protocol om rustig op te bouwen","Sliders voor €9,99 als logische volgende aankoop"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
