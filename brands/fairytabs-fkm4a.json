@@ -1,0 +1,24 @@
+{"v":7,"slug":"fairytabs-fkm4a","merk":"Fairytabs","domein":"fairytabs.nl","lead_id":"2026-12-02-fairytabs.nl","accent":"#005670",
+"kop":"Vijf redenen om met een tablet te poetsen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Fairytabs, het verhaal van Peter, de vader die de poetsstrijd thuis oploste met een eigen tablet en een poetsliedje, is precies het soort verhaal dat op Instagram werkt. Ik zag geen advertenties van jullie live staan, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Hetzelfde tandpastatablet",
+"product":{"naam":"Fairytabs Starter Kit","tekst":"Hetzelfde tandpastatablet, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,2,5],
+"funnel_obs":"Wat ik zag: er staan nu geen advertenties van jullie live. Ouders die nog nooit van een tandpastatablet hebben gehoord, moeten eerst snappen wat het is. Daarom begint deze set met kennismaken en eindigt hij pas bij de aanbieding.",
+"advertenties":[
+{"fase":"TOF","ref":"N04","titel":"Sorry, tube","invalshoek":"humor","vraag":"Waarom zou ik iets anders willen dan gewone tandpasta?","waarom":"Een nep-afscheidsbrief aan de tube laat ouders lachen om iets wat ze elke avond zien: klodders op de wastafel. Wie lacht, scrollt niet door en leest wat het alternatief is."},
+{"fase":"TOF","ref":"N-vader-van-drie","titel":"Bedacht door een vader van drie","invalshoek":"iemand zoals ik","vraag":"Wie zit hierachter, en snapt hij mijn avondritueel?","waarom":"Jullie foto van Peter tussen de confetti met zijn eigen verhaal: een vader die de poetsstrijd kende. Ouders vertrouwen een andere ouder sneller dan een merk."},
+{"fase":"MOF","ref":"N10","titel":"Alles in één kit","invalshoek":"hoe het werkt","vraag":"Wat krijg ik eigenlijk, en heb ik nog iets anders nodig?","waarom":"Een hand met de opbergpot en een lijst van alles wat in de Starter Kit zit. Wie twijfelt, ziet in één keer dat hij meteen kan beginnen."},
+{"fase":"MOF","ref":"N-twee-smaken","titel":"Aardbei of mint?","invalshoek":"zoekvraag → antwoord","vraag":"Welke smaak neem ik, met of zonder fluoride?","waarom":"De vraag die ouders zich echt stellen, met het antwoord van jullie eigen site: Soft Mint met fluoride of Aardbei zonder. Een keuze maken voelt al als een stap richting kopen."},
+{"fase":"BOF","ref":"N18","titel":"Starter Kit voor €14,95","invalshoek":"een goede deal","vraag":"Is het de prijs waard, en wat vinden andere ouders?","waarom":"Jullie echte korting van €18,95 naar €14,95, de 4,5 sterren uit 85 reviews, de levering morgen en een echte review van Dorien. Het laatste duwtje met alleen echte argumenten."}
+],
+"waarom":{"niche":"kids & baby","kop":"Zo groeien kids- en babymerken op Instagram.",
+"tekst":"Ouders ontdekken een nieuw product als een tandpastatablet niet via Google, want ze weten nog niet dat het bestaat. Dat gebeurt tijdens het scrollen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe ouders en houden hun kosten per aankoop laag. Een welkomstmail zorgt dat wie nog twijfelt, later toch terugkomt.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij kids- en babymerken vaak via Instagram en Facebook"},{"getal":"50+","label":"advertenties heeft Smyle nu tegelijk live"},{"getal":"20–30%","label":"van de online omzet komt bij kids- en babymerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Fairytabs","kop":"Welkom bij Fairytabs","tekst":"Jullie aanmelding 'Meld je snel aan en laat je verrassen' heeft nu nog geen vervolg. Deze welkomstmail legt in drie stappen uit hoe een tandpastatablet werkt en eindigt bij de Starter Kit.","punten":["Starter Kit als opening in jullie eigen kleuren","Kauwen, poetsen op het liedje, vegan en zonder microplastics","Blok met de Starter Kit van €14,95"]},
+{"ref":"RE02","type":"Productspotlight","onderwerp":"Geen geknoei meer in de badkamer","kop":"Geen geknoei meer in de badkamer","tekst":"Een mail over één product: de Starter Kit. Jullie foto van een poetsend meisje, de 85 reviews als bewijs en de belangrijkste kenmerken rond het zakje tabletten.","punten":["4,5 uit 5 sterren uit 85 reviews bovenaan","Twee smaken, 62 tabletten, vegan, onbreekbare beker en pot","Echte review van Dorien over minder geknoei"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
