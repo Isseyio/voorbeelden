@@ -1,0 +1,42 @@
+{
+ "v": 7,
+ "slug": "vuigmakers-s46p5",
+ "merk": "Vuigmakers",
+ "domein": "vuigmakers.nl",
+ "lead_id": "2026-12-02-vuigmakers.nl",
+ "accent": "#B5402F",
+ "kop": "Vijf redenen om afval om je middel te dragen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Vuigmakers, een riem van een afgedankte brandweerslang, met de hand gemaakt in Gouda, is een verhaal dat zichzelf vertelt. In de advertentiebibliotheek van Meta vond ik geen advertenties van Vuigmakers, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde riem",
+ "product": {
+  "naam": "Fire Waste Belt - Red",
+  "tekst": "Dezelfde riem, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: Vuigmakers heeft nu geen advertenties live en op de site kun je je nog niet aanmelden voor een nieuwsbrief. Het verhaal (van afval naar riem, twee makers in Gouda) staat er wel, maar wie de site niet kent, ziet het nooit.",
+ "advertenties": [
+  {"fase": "TOF", "ref": "N-voor-na", "titel": "Was / is", "invalshoek": "voor en na", "vraag": "Wacht, is die riem van een brandweerslang?", "waarom": "Het verschil tussen een slang op straat en een strakke rode riem zie je in één seconde. Dat verrast, en verrassing laat mensen stoppen met scrollen."},
+  {"fase": "TOF", "ref": "N05", "titel": "De zoekopdracht", "invalshoek": "zoekvraag → antwoord", "vraag": "Bestaat er een vegan riem die niet kapotgaat?", "waarom": "Wie een stevige vegan riem zoekt, herkent zijn eigen vraag en krijgt meteen het antwoord: jullie Fire Waste Belt met prijs."},
+  {"fase": "MOF", "ref": "N-werkplaats", "titel": "Gewoon wij tweeën", "invalshoek": "het verhaal", "vraag": "Wie maakt dit eigenlijk?", "waarom": "Twee echte makers in een echte werkplaats maken van een riem iets persoonlijks. Dat overtuigt meer dan een productfoto, zeker bij een cadeau."},
+  {"fase": "MOF", "ref": "N14", "titel": "Een riem met een verleden", "invalshoek": "kenmerken", "vraag": "Is hij wel goed, en past hij wel?", "waarom": "Vier vinkjes beantwoorden de twijfels: handgemaakt, van fietsband of brandweerslang, op maat te knippen en onverwoestbaar."},
+  {"fase": "BOF", "ref": "N-cadeau", "titel": "Geef een vuilnisbelt cadeau", "invalshoek": "seizoen/cadeau", "vraag": "Is dit een goed cadeau, ook als ik de maat niet weet?", "waarom": "Jullie eigen feestdagenzin plus de oplossing voor de maat (uitleg zit erbij), gratis verzending vanaf €50 en gratis ophalen nemen de laatste twijfel weg."}
+ ],
+ "waarom": {
+  "niche": "accessoires",
+  "kop": "Zo groeien accessoiremerken op Instagram.",
+  "tekst": "De meeste mensen zoeken niet naar een riem van een fietsband, want ze weten niet dat hij bestaat. Ze ontdekken hem tijdens het scrollen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail zorgt dat wie nieuwsgierig is, ook terugkomt.",
+  "stats": [
+   {"getal": "25–35%", "label": "van de online omzet komt bij accessoiremerken vaak via Instagram en Facebook"},
+   {"getal": "9", "label": "advertenties heeft Remade Industry nu tegelijk live"},
+   {"getal": "20–30%", "label": "lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."
+ },
+ "nieuwsbrieven": [
+  {"ref": "RE07", "type": "Welkomstmail", "onderwerp": "Welkom bij de Vuigmakers", "kop": "Welkom bij de Vuigmakers.", "tekst": "Op de site kun je je nu nog niet aanmelden. Deze welkomstmail is de eerste mail na aanmelding: wie jullie zijn, wat jullie maken en waar de werkplaats is.", "punten": ["Hero met jullie foto van Feiko en Julie", "Latest trash: vier producten met prijs", "Blok over de upcycle-workshops op GOUDasfalt"]},
+  {"ref": "RE01", "type": "Merkverhaal", "onderwerp": "Vuig is het alternatief voor afval", "kop": "Vuig is het alternatief voor afval.", "tekst": "Een merkverhaal in jullie eigen woorden: afval bestaat niet, en zo wordt een brandweerslang een riem.", "punten": ["Hero met Feiko en een oude fietsband", "De Fire Waste Belt met drie labels", "Donkere afsluiter met 'Let's make trash count.'"]}
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-02"
+}
