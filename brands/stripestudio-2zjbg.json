@@ -1,0 +1,23 @@
+{"v":7,"slug":"stripestudio-2zjbg","merk":"Stripe Studio","domein":"stripestudio.nl","lead_id":"2026-12-02-stripestudio.nl","accent":"#B4705A",
+"kop":"Vijf manieren om een artwork te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi Nila, een kunstwerk van katoengaren dat ook nog de galm uit een kamer haalt: dat is een verhaal dat zich goed laat vertellen. In de advertentiebibliotheek van Meta zag ik dat jullie eerder hebben geadverteerd, maar dat er nu niets live staat. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, elk met een andere invalshoek. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Hetzelfde artwork",
+"product":{"naam":"Duo artwork","tekst":"Hetzelfde artwork, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,4,5],
+"funnel_obs":"Wat ik zag: jullie hebben eerder advertenties gedraaid (de laatste startte begin oktober), maar op dit moment staat er niets live. Bij een kunstwerk van €425 of meer denken mensen lang na. Een vaste set over de hele funnel zorgt dat ze jullie blijven zien tot ze kiezen.",
+"advertenties":[
+{"fase":"TOF","ref":"N08","titel":"Kunst die je ziet en hoort","invalshoek":"product in gebruik","vraag":"Hoe ziet dat eruit bij mij thuis?","waarom":"Een duo boven de bank, op jullie eigen foto, laat in één beeld zien wat een artwork met een kamer doet. De korte kop maakt nieuwsgierig naar het akoestische verhaal."},
+{"fase":"TOF","ref":"N03","titel":"Galmt je woonkamer?","invalshoek":"probleem → oplossing","vraag":"Waarom klinkt mijn kamer zo hol?","waarom":"Veel mensen met een strak interieur hebben last van galm, maar zoeken geen kunst. Deze advertentie begint bij dat probleem en laat de onzichtbare demping van gerecyclede kleding zien, met jullie eigen foto's."},
+{"fase":"MOF","ref":"N15","titel":"Zo maken we jouw artwork","invalshoek":"hoe het werkt","vraag":"Wat kan ik zelf kiezen, en hoe lang duurt het?","waarom":"Wie twijfelt, wil weten wat hij krijgt. Vijf stappen (patroon, kleur, lijst, grootte, demping) en een foto uit het atelier maken een groot bedrag overzichtelijk en persoonlijk."},
+{"fase":"MOF","ref":"N13","titel":"Hetzelfde effect, een ander gevoel","invalshoek":"vergelijken","vraag":"Waarom niet gewoon een geluidspaneel?","waarom":"Wie aan akoestiek denkt, denkt aan panelen. Twee cirkels laten in één oogopslag zien wat jullie artwork extra geeft: je eigen patroon, kleur en lijst, van katoengaren."},
+{"fase":"BOF","ref":"N16","titel":"Op maat, zonder gedoe","invalshoek":"zekerheid","vraag":"Is het veilig om dit online te bestellen?","waarom":"Bij €799 telt zekerheid. Gratis bezorging in Nederland en België, achteraf betalen met Klarna, 5,00 sterren uit 15 reviews en vtwonen en Libelle nemen de laatste twijfel weg, zonder korting te geven."}
+],
+"waarom":{"niche":"wonen & interieur","kop":"Zo groeien interieurmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram. Een kunstwerk boven de bank valt daar meteen op. Bij een aankoop van honderden euro's zien mensen een merk vaak meerdere keren voordat ze kopen, dus een vaste set advertenties voor elke stap werkt beter dan één losse advertentie. Een welkomstmail met advies helpt twijfelaars kiezen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij interieurmerken vaak via Instagram en Facebook"},{"getal":"100+","label":"advertenties hebben Topdoek.nl en Pieces of art nu elk tegelijk live"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Welkom bij Stripe Studio","kop":"Fijn dat je er bent. Ik ben Nila.","tekst":"Jullie site heeft nog geen nieuwsbriefformulier. Deze welkomstmail stelt Nila voor, laat het atelier en de geluidsdemping zien en stuurt twijfelaars naar jullie adviespagina en de samplekaart.","punten":["Nila aan het werk, op jullie eigen foto","Handgemaakt, minder galm en jouw kleur in drie blokken","Doorverwijzing naar advies en de samplekaart"]},
+{"ref":"RE02","type":"Productspotlight","onderwerp":"Twee artworks, één verhaal","kop":"Twee artworks, één verhaal.","tekst":"Een productspotlight voor de duo artworks: jullie eigen sfeerfoto, de keuzes in een overzicht en de echte prijs van €799.","punten":["Materiaal, lijst, demping en levertijd in één overzicht","Duo artwork voor €799","5,00 sterren uit 15 reviews en bekend van vtwonen en Libelle"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
