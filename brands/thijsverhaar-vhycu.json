@@ -1,0 +1,25 @@
+{"v":7,"slug":"thijsverhaar-vhycu","merk":"Thijs Verhaar","domein":"thijsverhaar.nl","lead_id":"2026-12-02-thijsverhaar.nl","accent":"#2457B0",
+"kop":"Vijf manieren om een grafische sjaal uit Almere te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Thijs Verhaar, sjaals die in jullie eigen studio in Almere ontworpen, geprogrammeerd en gebreid worden, zijn precies het soort verhaal dat op Instagram opvalt. In de advertentiebibliotheek van Meta zag ik nog geen advertenties van jullie, terwijl jullie webshop gloednieuw is. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's, elk met een andere invalshoek. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde sjaal",
+"product":{"naam":"Beta Scarf","tekst":"Dezelfde sjaal, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,4,5],
+"advertenties":[
+{"fase":"TOF","ref":"N-ontwerper","titel":"Thijs breit sinds 1975","invalshoek":"het verhaal","vraag":"Wie zit er eigenlijk achter deze sjaals?","waarom":"Mensen kopen graag van mensen. Jullie eigen foto van Thijs en Lyske tussen het breiwerk laat in één beeld zien dat hier echte makers achter zitten, en de jaartallen maken nieuwsgierig."},
+{"fase":"TOF","ref":"N05","titel":"Een lichte sjaal, niet saai","invalshoek":"zoekvraag → antwoord","vraag":"Ik zoek een warme sjaal die licht is en niet zo saai als de rest.","waarom":"De advertentie begint bij een zoekvraag die mensen echt hebben en geeft meteen het antwoord: de Beta, met de feiten van jullie eigen site eromheen (super fine merino, 17,5 micron, zijdezacht en licht)."},
+{"fase":"MOF","ref":"N09","titel":"Van tekening tot sjaal","invalshoek":"transparantie","vraag":"Waarom kost een sjaal €139?","waarom":"Wie twijfelt over de prijs, wil zien wat erin zit. Zes stappen uit jullie eigen studio, van ontwerp tot stomen, plus het feit dat er niets wordt weggeknipt, maken de prijs logisch."},
+{"fase":"MOF","ref":"N-welke-sjaal","titel":"Welke sjaal past bij jou?","invalshoek":"keuzehulp","vraag":"Er zijn zoveel patronen, welke kies ik?","waarom":"Meer dan zeventig sjaals is mooi, maar ook veel. Vier smaken (rustig, grafisch, vol kleur, warm) helpen twijfelaars kiezen, met jullie eigen productbeelden en echte prijzen."},
+{"fase":"BOF","ref":"N18","titel":"Gratis sokken bij elke sjaal","invalshoek":"een goede deal","vraag":"Is er een reden om nu te bestellen?","waarom":"Jullie geven echt een paar sokken cadeau bij elke sjaal, met de code SOCKS, om de nieuwe webshop te vieren. Dat is het laatste duwtje voor wie de sjaal al in gedachten had."}
+],
+"waarom":{"niche":"accessoires","kop":"Zo groeien accessoiremerken op Instagram.",
+"tekst":"Niemand zoekt op Google naar een grafische merinosjaal uit Almere, want je weet niet dat hij bestaat. Mensen ontdekken zo'n sjaal tijdens het scrollen, zeker in de koude maanden en rond de feestdagen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail zorgt dat nieuwe bezoekers van de webshop ook echt een eerste sjaal kiezen.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij accessoiremerken vaak via Instagram en Facebook"},
+{"getal":"60+","label":"advertenties heeft ZENGGI nu tegelijk live, Bonnies meer dan 15"},
+{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Welkom bij Thijs Verhaar (met een cadeautje)","kop":"Welkom bij Thijs Verhaar","tekst":"Een welkomstmail voor nieuwe bezoekers van de webshop: wie jullie zijn, de echte code SOCKS voor gratis sokken bij een sjaal, drie sjaals om mee te beginnen en het duo sjaal + sokken.","punten":["Jullie eigen foto van de sjaals op OBJECT Rotterdam","Code SOCKS: bij elke sjaal een paar sokken cadeau","Beta en Signal (€139) en Borealis (€169)"]},
+{"ref":"RE01","type":"Merkverhaal","onderwerp":"Van één breimachine naar onze eigen studio","kop":"Van één breimachine in 1982 naar onze eigen studio in Almere","tekst":"Een merkverhaal: Thijs en Lyske, hoe een ontwerp van idee via 3D-beeld en programma naar de machine gaat, en de Beta uitgelicht met de feiten van jullie productpagina.","punten":["Jullie eigen photobooth-foto van Thijs en Lyske","Breien, linken, stomen, strijken en inpakken in eigen huis","De Beta: nm 2/60 garen, 17,5 micron, €139"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
