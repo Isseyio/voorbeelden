@@ -34,7 +34,7 @@
   "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."
  },
  "nieuwsbrieven": [
-  {"ref": "RE03", "type": "Cadeaugids", "onderwerp": "Jongen, meisje of nog een verrassing?", "kop": "Jongen, meisje of nog een verrassing?", "tekst": "Een cadeaugids voor iedereen die naar een kraamvisite gaat: alle zes ontwerpen naast elkaar en een vergelijking tussen de poster met en zonder lijst.", "punten": ["Hero met jullie foto van de Jungle Green in eiken lijst", "Zes ontwerpen in een raster", "Vergelijking zonder lijst (€28,95) en met lijst (€56,90)"]},
+  {"ref": "RE03", "type": "Cadeaugids", "onderwerp": "Jongen, meisje of nog een verrassing?", "kop": "Jongen, meisje of nog een verrassing?", "tekst": "Een cadeaugids voor iedereen die naar een kraamvisite gaat: alle zes ontwerpen naast elkaar en een vergelijking tussen de poster met en zonder lijst.", "punten": ["Hero met jullie foto van de Jungle Green aan de muur", "Zes ontwerpen in een raster", "Vergelijking zonder lijst (€28,95) en met zwarte lijst (€56,90)"]},
   {"ref": "RE02", "type": "Productspotlight", "onderwerp": "Eerste tandje? Kras maar open.", "kop": "Eerste tandje? Kras maar open.", "tekst": "Een mail die in één keer uitlegt hoe de krasposter werkt, met jullie foto van een hand die de datum invult.", "punten": ["Kop en uitleg in twee zinnen", "Foto met hand en een label '26 mijlpalen'", "Vier kenmerken: A2, gouden kraslaag, persoonlijk, cadeaukoker"]}
  ],
  "ai_sfeer": false,
