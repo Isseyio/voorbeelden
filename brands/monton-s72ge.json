@@ -1,0 +1,23 @@
+{"v":7,"slug":"monton-s72ge","merk":"Studio Monton","domein":"studiomonton.com","lead_id":"2026-12-02-studiomonton.com","accent":"#7D5031",
+"kop":"Vijf manieren om één modulaire lamp te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Studio Monton, het Switch-systeem met de 3D-configurator en het stalenpakket met kapmodellen op schaal vond ik heel slim bedacht. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's en teksten. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde hanglamp",
+"product":{"naam":"Switch, de modulaire hanglamp","tekst":"Dezelfde hanglamp, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,3,5],
+"funnel_obs":"Wat ik zag: in de advertentiebibliotheek van Meta staan geen advertenties van Studio Monton, terwijl Switch in heel de EU gratis wordt verstuurd. Er is dus nog geen enkele fase van de funnel ingevuld.",
+"advertenties":[
+{"fase":"TOF","ref":"N05","titel":"De zoekopdracht en het antwoord","invalshoek":"zoekvraag → antwoord","vraag":"Ik zoek een lamp boven de eettafel die niet iedereen al heeft.","waarom":"Zo zoeken mensen echt, en jullie eigen foto van Switch Desert Dusk boven een eikenhouten tafel is meteen het antwoord, met de echte prijs van €614 erbij."},
+{"fase":"TOF","ref":"N-werkplaats","titel":"Pas gemaakt als jij bestelt","invalshoek":"het verhaal","vraag":"Wie maakt dit eigenlijk, en waar?","waarom":"Een designlamp van een onbekend merk voelt als een gok. Jullie werkplaats in Panningen, Chris als ontwerper en het feit dat elke lamp op bestelling met de hand wordt geassembleerd, maken er een merk met gezichten van."},
+{"fase":"MOF","ref":"N-bouwdoos","titel":"Drie keuzes maken hem van jou","invalshoek":"hoe het werkt","vraag":"Hoe werkt dat zelf ontwerpen, is dat niet ingewikkeld?","waarom":"Wie twijfelt, wil zien dat het makkelijk is. Frame, kappen en kleur in drie stappen, met jullie eigen beelden van de frames, de kappen op schaal en de elf kleuren, en de prijs die je meteen ziet in de configurator."},
+{"fase":"MOF","ref":"N13","titel":"Een gewone lamp of een Switch?","invalshoek":"vergelijken","vraag":"Waarom zou ik meer betalen dan voor een gewone hanglamp?","waarom":"Het verschil zit niet in de foto maar in later: een kap wisselen terwijl het frame blijft hangen, onderdelen die je levenslang kunt kopen en 5 jaar garantie. Twee cirkels naast elkaar maken dat in één blik duidelijk."},
+{"fase":"BOF","ref":"N-stalenpakket","titel":"Eerst de stalen naast je tafel","invalshoek":"zekerheid","vraag":"Wat als de kleur in het echt tegenvalt?","waarom":"Bij een lamp van een paar honderd euro is de kleur de grootste twijfel. Jullie gratis stalenpakket (alleen €5 verzending, binnen 1–5 werkdagen) haalt die weg, met gratis verzending in de EU, 30 dagen retour en 5 jaar garantie als vangnet, zonder een korting te verzinnen."}
+],
+"waarom":{"niche":"wonen en interieur","kop":"Zo groeien interieurmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw merk niet via Google, maar tijdens het scrollen op Instagram, vaak via een foto van een mooi interieur. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een mail na het stalenpakket helpt wie twijfelt om echt te bestellen.",
+"stats":[{"getal":"20–30%","label":"van de online omzet komt bij interieurmerken vaak via Instagram en Facebook"},{"getal":"35+","label":"advertenties heeft Lampgigant nu tegelijk live"},{"getal":"15–25%","label":"van de online omzet komt bij interieurmerken vaak uit e-mail"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"NE-stalenopvolg","type":"Opvolgmail stalenpakket","onderwerp":"Je stalen zijn onderweg","kop":"Leg ze naast je tafel. Zo kies je in drie stappen.","tekst":"Voor iedereen die het gratis stalenpakket aanvraagt: hoe je met de kleurstalen en de kapmodellen op schaal in drie stappen je eigen Switch kiest, met een knop naar de 3D-configurator.","punten":["Kies je frame (12 frames, 1 tot 10 lichtpunten)","Zet de kapmodellen op tafel","Leg de elf kleuren tegen je muur"]},
+{"ref":"RE04","type":"Productspotlight","onderwerp":"Geen zin om zelf te puzzelen?","kop":"Geen zin om zelf te puzzelen?","tekst":"Vier kant-en-klare Switch-ontwerpen met de echte prijzen, voor wie liever kiest dan ontwerpt. Binnen 2–3 weken verstuurd.","punten":["Desert Dusk €614 en Panda €733","Marshmallow €406 en Spiced Cinnamon €673","Later een kap anders? Het frame blijft hangen"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
