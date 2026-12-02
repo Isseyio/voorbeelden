@@ -1,0 +1,24 @@
+{"v":7,"slug":"moedersmooiste-3t8ax","merk":"Moedersmooiste Sieraden","domein":"moedersmooistesieraden.nl","lead_id":"2026-12-02-moedersmooistesieraden.nl","accent":"#8a6a3a",
+"kop":"Vijf redenen om je borstvoedingstijd bij je te dragen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Moedersmooiste Sieraden, een goudsmid die sinds 2013 met de hand moedermelkringen maakt, met een verhaal dat begon bij haar eigen derde kindje: dat raakt. Ik zag één advertentie van jullie live staan, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde moedermelkring",
+"product":{"naam":"Moedermelk ring Hartendief Goud Polish","tekst":"Dezelfde moedermelkring, vijf verschillende redenen om hem te laten maken. Elke reden wordt een eigen advertentie."},
+"fan":[2,5,1],
+"funnel_obs":"Wat ik zag: er staat nu één advertentie van jullie live, 'Laat iets moois voor jezelf maken'. Met één advertentie krijgt iedereen hetzelfde verhaal te zien, of ze jullie nu voor het eerst zien of al twijfelen tussen twee ringen.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Die vriendin","invalshoek":"iemand zoals ik","vraag":"Draagt iemand zoals ik zoiets echt?","waarom":"Een echte foto van een moedermelkring aan een hand, met een zin waarin moeders zichzelf of een vriendin herkennen. Zo voelt het niet als een bijzonder product, maar als iets voor jou."},
+{"fase":"TOF","ref":"N-founder-briefje","titel":"Hoe het begon","invalshoek":"het verhaal","vraag":"Wie maakt dit eigenlijk?","waarom":"Carolien met haar drie kinderen en haar eigen reden om te beginnen. Een moedermelksieraad koop je van iemand die het snapt, en dit briefje laat zien dat zij het zelf heeft meegemaakt."},
+{"fase":"MOF","ref":"N-faq","titel":"Je vraagt het je vast af","invalshoek":"bezwaar wegnemen","vraag":"Mijn melk ligt al maanden in de vriezer, kan dat nog wel?","waarom":"Drie vragen die bijna iedereen heeft, met de antwoorden van jullie eigen site. Wie twijfelt omdat ze denkt dat het te laat is of te ingewikkeld, ziet meteen dat het makkelijk kan."},
+{"fase":"MOF","ref":"N14","titel":"Een ring voor elke dag","invalshoek":"kenmerken","vraag":"Is dit een sieraad voor in een doosje, of draag ik het echt?","waarom":"Drie vinkjes en jullie Hartendief met een gravure: handwerk van een goudsmid, melk ín de ring en een naam aan de binnenkant. Zo zie je meteen dat dit een ring is om elke dag te dragen."},
+{"fase":"BOF","ref":"N16","titel":"Alles geregeld voor €21","invalshoek":"zekerheid","vraag":"Is het niet gedoe om mijn melk op te sturen?","waarom":"Voor €21 regelen jullie de melkset, de terugweg naar het atelier en het aangetekend en verzekerd versturen van de ring. Met een echte review van Ellen erbij is het laatste duwtje geen korting, maar zekerheid."}
+],
+"waarom":{"niche":"sieraden","kop":"Zo groeien sieradenmerken op Instagram.",
+"tekst":"Een moedermelksieraad zoek je meestal niet op merknaam. Moeders ontdekken het tijdens het scrollen, vaak in de maanden rond de borstvoeding. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers. Een welkomstmail en een mail over het verhaal achter de sieraden helpen twijfelaars om een afspraak te maken.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},{"getal":"40+","label":"advertenties heeft Milkies nu tegelijk live in Nederland"},{"getal":"20–30%","label":"lagere kosten per aankoop zie je vaak bij merken die elke week nieuwe varianten testen"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 02-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE07","type":"Welkomstmail","onderwerp":"Welkom bij Moedersmooiste Sieraden","kop":"Welkom. Fijn dat je er bent.","tekst":"Ik zag op de site geen inschrijving voor een nieuwsbrief. Deze welkomstmail stelt Carolien voor, laat drie ringen zien en nodigt uit voor een afspraak in het atelier of een videogesprek van tien minuten.","punten":["Carolien in beeld, met haar eigen woorden","Drie ringen om mee te beginnen, met prijs","Liever eerst passen? Afspraak in Schiedam"]},
+{"ref":"RE01","type":"Merkverhaal","onderwerp":"Ik zit in een vak dat je niet leert vanuit boeken","kop":"Het verhaal van Carolien","tekst":"Een mail over het vak en het verhaal: Schoonhoven, de kunstacademie en de eerste moedermelkring in 2013, met de Hartendief en zijn kenmerken, en een afsluiting die uitnodigt om langs te komen.","punten":["Jullie werkbank en schetsboek als sfeerbeeld","Het begin bij het derde kindje","Hartendief met labels: handwerk, melk ín de ring, gravure"]}
+],
+"ai_sfeer":false,"gemaakt":"2026-12-02"}
