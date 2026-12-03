@@ -1,0 +1,90 @@
+{
+ "v": 7,
+ "slug": "spriet-xtsb4",
+ "merk": "Spriet",
+ "domein": "hispriet.com",
+ "lead_id": "2026-12-03-hispriet.com",
+ "accent": "#006250",
+ "kop": "Vijf manieren om een natuurbox te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Spriet, wat me opviel: prachtige foto's van kinderen die echt buiten bezig zijn, een 9,7 uit 110 recensies en een box waar alles al in zit. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, terwijl december het moment is waarop ouders en opa's en oma's een cadeau zoeken. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde natuurbox",
+ "product": {
+  "naam": "Vroege winter Spriet-box",
+  "tekst": "Dezelfde natuurbox, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 1, 4],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat geen enkele advertentie van Spriet. Ouders die nog nooit van jullie hoorden, komen jullie dus niet tegen tijdens het scrollen, juist nu in de cadeautijd. Jullie sterkste punten (alles zit erin, de 9,7 uit 110 recensies en de 13% voordeel op het jaarabonnement) staan nog in geen enkele advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "Wat doe je buiten met kinderen in de winter?",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat kan ik in de winter buiten met de kinderen doen?",
+   "waarom": "Veel ouders zoeken precies deze vraag op als het koud en donker wordt. De advertentie geeft meteen het antwoord: de Vroege winter Spriet-box, met de vier echte activiteiten uit de box als labels op jullie eigen productfoto."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-kerstcadeau",
+   "titel": "De grootste cadeaus zitten niet in dozen",
+   "invalshoek": "seizoen en cadeau",
+   "vraag": "Wat geef ik eens dat geen speelgoed is voor in de kast?",
+   "waarom": "Jullie eigen zin van de homepage werkt sterk als cadeau-advertentie in december. Met een echte foto van een kind met een activiteitenkaart en de kerstverpakking wordt het een cadeau dat over samen tijd gaat."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-zogaathet",
+   "titel": "Zo werkt een Spriet-box",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Moet ik daar dan zelf nog veel voor regelen?",
+   "waarom": "Drukke ouders haken af als iets moeite lijkt te kosten. Drie simpele stappen (box ontvangen, alles zit erin, naar buiten) laten zien dat je zonder voorbereiding kunt beginnen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "9,7 uit 110 recensies",
+   "invalshoek": "bewijs",
+   "vraag": "Vinden kinderen dit echt leuk, of blijft het liggen?",
+   "waarom": "Andere ouders overtuigen beter dan het merk zelf. Jullie 9,7, een echte review van Anne en de meer dan 30.000 opgestuurde natuurervaringen geven twijfelaars het bewijs dat ze zoeken."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N18",
+   "titel": "Een jaar natuur voor €154",
+   "invalshoek": "een goede deal",
+   "vraag": "Is een abonnement de moeite waard?",
+   "waarom": "Wie al overtuigd is, kiest sneller met een echt voordeel. Het jaarabonnement kost €154 in plaats van €176, verzending zit erbij en je krijgt 10% korting op andere bestellingen. Dat is een duidelijke laatste duw, zonder verzonnen actie."
+  }
+ ],
+ "waarom": {
+  "niche": "kinderen",
+  "kop": "Zo groeien kindermerken op Instagram.",
+  "tekst": "Ouders ontdekken nieuwe merken voor hun kinderen vooral tijdens het scrollen, en zeker in de cadeautijd. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op het moment dat iemand een cadeau zoekt. Een vaste nieuwsbrief zorgt dat die ouders terugkomen voor de volgende seizoensbox.",
+  "stats": [
+   {"getal": "20–30%", "label": "van de online omzet komt bij kindermerken vaak via Instagram en Facebook"},
+   {"getal": "20–30%", "label": "van de online omzet komt bij kindermerken vaak uit e-mail"},
+   {"getal": "1× per week", "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"}
+  ]
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij Spriet",
+   "kop": "Welkom bij Spriet. De natuur wacht op je.",
+   "tekst": "Een welkomstmail voor wie zich inschrijft voor de 10% korting. Hij herhaalt de korting, legt in drie stappen uit hoe een box werkt en vertelt kort het verhaal van Willemien.",
+   "punten": ["10% korting op de eerste bestelling, zoals beloofd bij het inschrijven", "Drie stappen met jullie eigen iconen", "Het verhaal van Willemien en haar dochter, in Den Haag"]
+  },
+  {
+   "ref": "RE03",
+   "type": "Vergelijking",
+   "onderwerp": "Half jaar of heel jaar?",
+   "kop": "Elk seizoen een nieuwe box in de brievenbus",
+   "tekst": "Een mail die het halfjaar- en jaarabonnement naast elkaar zet, met de echte prijzen en het voordeel. Zo wordt een losse box sneller een abonnement.",
+   "punten": ["Halfjaar: 4 boxen voor €81 in plaats van €88", "Jaar: 8 boxen voor €154 in plaats van €176", "Bij beide 10% korting op andere bestellingen"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
