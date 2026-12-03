@@ -1,0 +1,91 @@
+{
+ "v": 7,
+ "slug": "hulabag-r6jfv",
+ "merk": "Hulabag",
+ "domein": "hulabag.eu",
+ "lead_id": "2026-11-16-hulabag.eu",
+ "accent": "#0D0D0D",
+ "kop": "Vijf manieren om een festivaltas te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Hulabag, wat me opviel: echte festivalfoto's, een product dat meteen een probleem oplost en een 4,6 uit 69 reviews. In de advertentiebibliotheek van Meta zag ik nu geen actieve advertenties van jullie, terwijl dit juist het moment is om festivalgangers te laten kennismaken, bijvoorbeeld met een cadeau. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde festivaltas",
+ "product": {
+  "naam": "Hulabag Sling Bag",
+  "tekst": "Dezelfde festivaltas, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 1, 3],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen actieve advertenties van Hulabag. Wie jullie nog niet kent, komt jullie dus niet tegen tijdens het scrollen. Jullie sterkste punten (de Festicap die je drankje dicht houdt, de keuze tussen heuptas en sling, de gerecyclede materialen en de 4,6 uit 69 reviews) verdienen elk een eigen advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Die vriendin die op elk festival haar handen vrij heeft",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Hoe doen anderen dat, dansen met een flesje en je telefoon?",
+   "waarom": "Mensen kopen wat ze bij vrienden zien. Een echte festivalfoto met de payoff 'Zij heeft een Hulabag' laat in één blik zien wat de tas doet en voor wie hij is."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-festicap",
+   "titel": "Open flesje op het festival?",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Hoe houd ik mijn drankje dicht als ik geen dop meer heb?",
+   "waarom": "Op festivals krijg je je flesje vaak zonder dop. De Festicap lost dat direct op, en dat herkent iedere festivalganger meteen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "Heuptas of sling?",
+   "invalshoek": "vergelijken",
+   "vraag": "Welke van de twee past bij mij?",
+   "waarom": "Wie twijfelt tussen twee tassen, koopt soms geen van beide. De Fanny Pack en de Sling Bag naast elkaar, met de echte verschillen en prijzen, maken de keuze makkelijk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waar je Hulabag van gemaakt is",
+   "invalshoek": "transparantie",
+   "vraag": "Is dit niet gewoon een goedkoop tasje?",
+   "waarom": "Gerecycled polyester, denim, een elastische flessenhouder en een Festicap van bioplastic: dat laten zien geeft vertrouwen en verklaart de prijs."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N-festivalcadeau",
+   "titel": "Voor wie nu al aftelt naar festivalseizoen",
+   "invalshoek": "seizoen en bewijs",
+   "vraag": "Is het een goed cadeau, en is hij het geld waard?",
+   "waarom": "In december zoeken mensen een cadeau voor de festivalganger in hun leven. De 4,6 uit 69 reviews, de echte prijzen en gratis verzending boven €50 geven het laatste duwtje, zonder verzonnen korting."
+  }
+ ],
+ "waarom": {
+  "niche": "tassen en accessoires",
+  "kop": "Zo groeien tassenmerken op Instagram.",
+  "tekst": "Een festivaltas koop je omdat je hem bij anderen ziet: mensen ontdekken zo'n product tijdens het scrollen. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er op het moment dat iemand zich klaarmaakt voor het volgende festival. Een vaste nieuwsbrief zorgt dat de community terugkomt voor de volgende tas of een cadeau.",
+  "stats": [
+   {"getal": "25–35%", "label": "van de online omzet komt bij tassen- en accessoiremerken vaak via Instagram en Facebook"},
+   {"getal": "18–28%", "label": "van de online omzet komt bij tassen- en accessoiremerken vaak uit e-mail"},
+   {"getal": "1× per week", "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE02",
+   "type": "Productspotlight",
+   "onderwerp": "Houd je handen vrij",
+   "kop": "Houd je handen vrij voor wat écht belangrijk is",
+   "tekst": "Een productmail over de Sling Bag in jullie fluorgeel, met de foto van het flesje in de houder en daaronder hoe hij werkt: flessenhouder, dubbele rits, twee vakken en een band tot 120 cm.",
+   "punten": ["Jullie eigen kop van de homepage", "Echte foto van het flesje in de houder", "Vier kenmerken in gewone woorden"]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Hoe Hulabag begon",
+   "kop": "Begonnen als studieproject. 200 tassen met de hand genaaid.",
+   "tekst": "Een mail met het verhaal van Julia en Shana voor nieuwe inschrijvers van de community. Daarna de Fanny Pack met labels per onderdeel en een afsluiter richting het volgende festival.",
+   "punten": ["Het verhaal van de eerste 200 handgenaaide tassen", "De Fanny Pack met vier labels", "4,6 uit 69 reviews en gratis verzending boven €50"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
