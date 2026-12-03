@@ -1,0 +1,99 @@
+{
+ "v": 7,
+ "slug": "redam-bkh3a",
+ "merk": "Redam Jewelry",
+ "domein": "redamjewelry.com",
+ "lead_id": "2026-12-03-redamjewelry.com",
+ "accent": "#262B5E",
+ "kop": "Vijf manieren om een gouden sieraad te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Redam Jewelry, wat me meteen opviel: jullie foto's, de blauwe doos met het certificaat en de mogelijkheid om samen een eigen stuk te ontwerpen. Dat zijn sterke verhalen voor Instagram. In de advertentiebibliotheek van Meta zag ik nu geen actieve advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde gouden sieraad",
+ "product": {
+  "naam": "18k Gold Geometric Necklace",
+  "tekst": "Hetzelfde gouden sieraad, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 2, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat op dit moment geen enkele actieve advertentie van Redam Jewelry. Wie jullie nog niet kent, komt jullie dus nu niet tegen tijdens het scrollen. Jullie sterkste verhalen (met de hand gemaakt, het certificaat in de blauwe envelop, zelf ontwerpen via Design with us en de gratis verzending) staan nog in geen enkele advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "Die vriendin met dat strikje om haar pols",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Waar heeft zij die armband vandaan?",
+   "waarom": "Mensen zien een sieraad eerst bij iemand anders. Jullie eigen foto van de Gold Bangle with Delicate Bow, met een kop over 'die vriendin', laat mensen stoppen met scrollen en geeft meteen het antwoord: zij draagt REDAM."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-jouwontwerp",
+   "titel": "Jouw idee. Ons atelier. Echt goud.",
+   "invalshoek": "het verhaal",
+   "vraag": "Kan ik ook iets laten maken dat echt van mij is?",
+   "waarom": "Weinig sieradenmerken laten je zelf meedenken. Met jullie eigen atelierbeeld en de drie stappen van Design with us (idee delen, samen uitwerken, met de hand maken, met gravure als je wilt) maak je nieuwsgierig naar meer dan alleen de collectie."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Wat er in de blauwe doos zit",
+   "invalshoek": "transparantie",
+   "vraag": "Is dit het geld echt waard?",
+   "waarom": "Bij een sieraad van duizenden euro's wil je precies weten wat je krijgt. Vier vakjes met jullie eigen beelden laten het zien: 18K goud, een certificaat van echtheid, een diamantcertificaat (GIA, HRD of IGI vanaf 0,50 ct) en de luxe doos met blauwe tas."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-drievormen",
+   "titel": "Eén ketting. Elke dag anders.",
+   "invalshoek": "hoe je het draagt",
+   "vraag": "Draag ik zo'n ketting wel vaak genoeg?",
+   "waarom": "Wie twijfelt over €7.500, wil weten dat het geen la-sieraad wordt. Jullie eigen tekst zegt dat de Geometric Necklace los of gelaagd kan, bij een casual of een chique outfit. Drie manieren op één beeld maken van een grote aankoop een slimme."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Geef goud. Zonder twijfel.",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het cadeau niet goed valt?",
+   "waarom": "De laatste drempel bij een duur cadeau is twijfel. Dertig dagen om te retourneren, gratis verzending, een certificaat van echtheid en betalen in drie termijnen met Klarna halen die weg, zonder dat er korting nodig is. Met de kleine lettertjes erbij voor gravure en maatwerk."
+  }
+ ],
+ "waarom": {
+  "niche": "sieraden",
+  "kop": "Zo groeien sieradenmerken op Instagram.",
+  "tekst": "De meeste mensen ontdekken een nieuw sieradenmerk niet via Google, maar tijdens het scrollen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een vaste nieuwsbrief zorgt dat die kopers terugkomen, bijvoorbeeld voor een cadeau of een eigen ontwerp.",
+  "stats": [
+   {"getal": "25–35%", "label": "van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},
+   {"getal": "35+", "label": "advertenties heeft Lucardi nu tegelijk live"},
+   {"getal": "1× per week", "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Fijn dat je er bent",
+   "kop": "Fijn dat je er bent.",
+   "tekst": "Een welkomstmail voor wie zich inschrijft via het veld onderaan jullie site. Die is er nu nog niet. Hij vertelt wie REDAM is, zet de drie zekerheden op een rij en wijst naar Design with us voor wie iets eigens wil.",
+   "punten": [
+    "Ontworpen in Nederland door Soukaina, met de hand gemaakt",
+    "Gratis verzending, certificaat van echtheid, 30 dagen retour",
+    "Design with us: samen een eigen stuk maken"
+   ]
+  },
+  {
+   "ref": "RE02",
+   "type": "Merkverhaal",
+   "onderwerp": "Van atelier tot huid",
+   "kop": "Van atelier tot huid.",
+   "tekst": "Een merkverhaal rond jullie eigen 'From Studio to Skin': hoe een stuk van ontwerp tot sieraad komt, met het citaat van Soukaina en drie stukken uit de collectie met hun echte prijzen.",
+   "punten": [
+    "Atelierbeeld en het citaat van Soukaina",
+    "Gold Bangle with Delicate Bow €4.800",
+    "Sapphire Circle Necklace €3.800 en Akoya Pearl-hanger €1.299"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
