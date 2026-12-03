@@ -1,0 +1,112 @@
+{
+ "v": 7,
+ "slug": "wormenboerderij-ve43n",
+ "merk": "Wormenboerderij",
+ "domein": "wormenboerderij.nl",
+ "lead_id": "2026-12-03-wormenboerderij.nl",
+ "accent": "#58621D",
+ "kop": "Vijf manieren om een wormenhotel te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Wormenboerderij, wat me opviel: een wormenhotel dat in Delft bij een leerwerkbedrijf wordt gemaakt van 100% gerecyclede materialen, met een 4,7 uit 78 reviews. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, terwijl het voorjaar straks het moment is waarop mensen met composteren beginnen. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Hetzelfde wormenhotel",
+ "product": {
+  "naam": "Wormenhotel van hout",
+  "tekst": "Hetzelfde wormenhotel, vijf verschillende redenen om het te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  4,
+  5
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen advertenties van de Wormenboerderij. Wie jullie nog niet kent, komt jullie dus niet tegen tijdens het scrollen. Jullie sterkste punten (gemaakt in Delft van gerecyclede materialen, compost uit je eigen GFT, alles in één doos en de 4,7 uit 78 reviews) verdienen elk een eigen advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N01",
+   "titel": "De buurvrouw met de rijkste plantenbakken",
+   "invalshoek": "iemand zoals ik",
+   "vraag": "Hoe krijgt zij haar planten zo mooi?",
+   "waarom": "Mensen kopen wat iemand zoals zij al heeft. Jullie eigen sfeerfoto met iemand op het wormenhotel maakt het meteen herkenbaar, zonder uitleg."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Je GFT-bak zit vol",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Wat doe ik met al dat groente- en fruitafval?",
+   "waarom": "Een herkenbaar probleem en een simpele oplossing in twee regels. Jullie eigen belofte dat het naar bosgrond ruikt, haalt de grootste twijfel meteen weg."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N09",
+   "titel": "Waar is het van gemaakt?",
+   "invalshoek": "transparantie",
+   "vraag": "Is dit echt duurzaam, of alleen een houten kist?",
+   "waarom": "Wie twijfelt, wil weten waar hij voor betaalt. Drie echte materialen met hun herkomst en het leerwerkbedrijf in Delft laten zien waarom dit hotel €149,99 kost."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N13",
+   "titel": "GFT-container of wormenhotel?",
+   "invalshoek": "vergelijken",
+   "vraag": "Waarom niet gewoon de groene container?",
+   "waarom": "Een vergelijking met wat mensen al hebben maakt het verschil zichtbaar: bij de container gaan je resten weg, in het hotel worden ze elk kwartaal je eigen compost."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N-startpakket",
+   "titel": "Alles in één doos",
+   "invalshoek": "een complete set",
+   "vraag": "Moet ik er nog van alles bij kopen?",
+   "waarom": "Wie bijna koopt, wil weten dat hij meteen kan beginnen. De echte inhoud van de doos, de prijs, de reviews en de levertijd van 1 tot 2 werkdagen nemen de laatste twijfel weg."
+  }
+ ],
+ "waarom": {
+  "niche": "tuin en duurzaam wonen",
+  "kop": "Zo groeien tuinmerken op Instagram.",
+  "tekst": "De meeste mensen ontdekken een nieuw tuinproduct niet via Google, maar tijdens het scrollen, vaak als ze aan het voorjaar denken. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op dat moment. Een vaste nieuwsbrief houdt kopers betrokken, van het e-book tot de eerste oogst compost.",
+  "stats": [
+   {
+    "getal": "20–30%",
+    "label": "van de online omzet komt bij woon- en tuinmerken vaak via Instagram en Facebook"
+   },
+   {
+    "getal": "30+",
+    "label": "advertenties heeft De Moestuinwinkel nu tegelijk live"
+   },
+   {
+    "getal": "1× per week",
+    "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"
+   }
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "NE-ebookwelkom",
+   "type": "Welkomstmail na het e-book",
+   "onderwerp": "Je e-book staat klaar",
+   "kop": "Composteren met wormen voor beginners",
+   "tekst": "Jullie geven een gratis e-book weg. Deze welkomstmail volgt direct op de aanmelding: hij brengt het e-book, legt in drie stappen uit hoe het werkt en stuurt door naar het wormenhotel.",
+   "punten": [
+    "Het e-book direct in de mail",
+    "Drie stappen in jullie eigen woorden",
+    "Het wormenhotel met reviews als volgende stap"
+   ]
+  },
+  {
+   "ref": "RE01",
+   "type": "Merkverhaal",
+   "onderwerp": "Begonnen na een podcast over composteren",
+   "kop": "Begonnen na een podcast over composteren",
+   "tekst": "Het verhaal van Emiel en Jasper en het maken in Delft bij Stichting Stunt. Mensen kopen graag van een merk met een verhaal, zeker bij een duurzaam product.",
+   "punten": [
+    "Jullie eigen startverhaal uit 2020",
+    "Drie echte materialen in beeld",
+    "Afsluiting met Stichting Stunt en een knop naar het hotel"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
