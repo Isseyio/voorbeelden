@@ -1,0 +1,91 @@
+{
+ "v": 7,
+ "slug": "bliss-zc5sj",
+ "merk": "BLISS Holten",
+ "domein": "bliss-holten.com",
+ "lead_id": "2026-12-03-bliss-holten.com",
+ "accent": "#C2652B",
+ "kop": "Vijf manieren om een kamado te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team BLISS, wat me opviel: drie duidelijke maten, alles compleet geleverd, 20 jaar garantie op het keramiek en een showroom in Holten. Dat zijn sterke verhalen voor Instagram. In de advertentiebibliotheek van Meta zag ik nu geen actieve advertenties van jullie, dus ik heb vijf advertenties en twee nieuwsbrieven gemaakt met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde kamado",
+ "product": {
+  "naam": "BLISS 23 inch Kamado",
+  "tekst": "Dezelfde kamado, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [1, 3, 5],
+ "funnel_obs": "Wat ik zag: jullie hebben eerder geadverteerd, maar op dit moment staat er in de advertentiebibliotheek van Meta geen enkele actieve advertentie van BLISS. Wie jullie nog niet kent, komt jullie nu dus niet tegen tijdens het scrollen. De drie maten, het complete pakket en de 20 jaar garantie op het keramiek staan nog in geen enkele lopende advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Eén avond buiten",
+   "invalshoek": "het gevoel",
+   "vraag": "Zo wil ik ook wel eens buiten eten.",
+   "waarom": "Niemand koopt een kamado om de kamado, maar om de avond eromheen. Twee echte foto's van jullie eigen site (garnalen op de plancha en hertenbiefstuk uit de kamado) laten dat gevoel zien voordat er één kenmerk wordt genoemd."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-uitholten",
+   "titel": "Een kamado met een adres in Holten",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit er eigenlijk achter dit merk?",
+   "waarom": "Bij een aankoop van rond de duizend euro wil je weten bij wie je koopt. Een eigen Nederlands merk met een showroom, persoonlijk advies en onderdelen na de aankoop onderscheidt jullie van de grote namen en van goedkope kamado's online."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-driematen",
+   "titel": "Met hoeveel mensen eet je?",
+   "invalshoek": "keuzehulp",
+   "vraag": "Welke maat heb ik eigenlijk nodig?",
+   "waarom": "Twijfel over de maat is een van de grootste redenen om een aankoop uit te stellen. De drie BLISS Kamado's naast elkaar, met roostermaat, aantal personen en prijs, maken de keuze in één blik duidelijk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N10",
+   "titel": "Uitpakken en aansteken",
+   "invalshoek": "alles-in-één",
+   "vraag": "Moet ik daarna nog van alles los bijkopen?",
+   "waarom": "Bij veel kamado's betaal je het onderstel, de zijtafels en het kooksysteem apart. Laten zien dat de BLISS 23 compleet komt (onderstel, bamboe zijtafels, kolenmand, aslade, Divide & Conquer en RVS rooster) neemt die twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N17",
+   "titel": "20 jaar garantie op het keramiek",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als er na een paar jaar iets kapotgaat?",
+   "waarom": "Wie bijna koopt, wil vooral zekerheid. De 20 jaar garantie op dome, base, vuurbox en vuurring, de 4,9 uit 24 reviews en de showroom in Holten geven het laatste duwtje zonder dat er korting nodig is."
+  }
+ ],
+ "waarom": {
+  "niche": "buitenkoken",
+  "kop": "Zo groeien buitenkookmerken op Instagram.",
+  "tekst": "Een kamado koop je niet in een opwelling. Mensen zien hem eerst een paar keer voorbijkomen tijdens het scrollen, vergelijken maten en wachten op het juiste moment. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op dat moment. Een nieuwsbrief houdt de twijfelaars warm tot ze kopen.",
+  "stats": [
+   {"getal": "20–30%", "label": "van de online omzet komt bij sport- en outdoormerken vaak via Instagram en Facebook"},
+   {"getal": "25+", "label": "advertenties heeft Big Green Egg Nederland nu tegelijk live"},
+   {"getal": "15+", "label": "advertenties heeft Primo Kamado nu tegelijk live"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE01",
+   "type": "Welkomstmail",
+   "onderwerp": "Fijn dat je er bent",
+   "kop": "Fijn dat je er bent. Het vuur kan aan.",
+   "tekst": "Een welkomstmail voor wie zich inschrijft via 'BLISS in je inbox'. Die is er nu nog niet. Hij vertelt wie BLISS is, laat de BLISS 23 zien met zijn kenmerken en zet de service na de aankoop op een rij.",
+   "punten": ["Uit Holten: kamado's, plancha's en pizzaovens", "BLISS 23 met thermometer, Lift Assist en bamboe zijtafels", "Persoonlijk advies, onderdelen en een showroom aan de Veenweg"]
+  },
+  {
+   "ref": "RE06",
+   "type": "Voorverkoop",
+   "onderwerp": "De BLISS Pizzaovens met €25 voordeel",
+   "kop": "De BLISS Pizzaovens. €25 voordeel.",
+   "tekst": "Jullie voorverkoop van de twee pizzaovens loopt tot en met 31 december. Deze mail zet die actie bij jullie inschrijvers in de inbox, met de echte prijzen en de eerlijke melding over de levering.",
+   "punten": ["BLISS 14 Pizzaoven Rotating: €399,99 in plaats van €424,99", "BLISS 16 Pizzaoven: €349,99 in plaats van €374,99", "Levering na de nieuwe zending, 2 jaar extra garantie"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
