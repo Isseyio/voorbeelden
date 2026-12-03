@@ -1,0 +1,91 @@
+{
+ "v": 7,
+ "slug": "cece-k68yh",
+ "merk": "CeCe Atelier",
+ "domein": "cece-atelier.nl",
+ "lead_id": "2026-12-03-cece-atelier.nl",
+ "accent": "#586256",
+ "kop": "Vijf manieren om een armband met edelsteentjes te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team CeCe Atelier, wat me opviel: prachtige eigen strandfoto's, sieraden die met de hand in Nederland worden gemaakt en jullie eigen belofte 'Limited Editions. No Restocks.' In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, terwijl december juist het moment is voor een klein cadeau met betekenis. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde armband",
+ "product": {
+  "naam": "Alive – Hessonite. Gold.",
+  "tekst": "Dezelfde armband, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 1, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen advertenties van CeCe Atelier. Wie jullie nog niet kent, komt jullie dus niet tegen tijdens het scrollen. Jullie sterkste punten (handgemaakt in Nederland, kleine oplages zonder restock, echte edelsteentjes en voor 16:00 besteld, dezelfde dag verstuurd) verdienen elk een eigen advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N05",
+   "titel": "De zoekopdracht en het antwoord",
+   "invalshoek": "zoekvraag → antwoord",
+   "vraag": "Wat geef ik haar, iets kleins dat ze echt draagt?",
+   "waarom": "In december typen mensen precies deze vraag. De zoekbalk laat herkenning zien en jullie foto van Alive op de steen geeft meteen het antwoord, met de echte prijs erbij."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-geenrestock",
+   "titel": "Kleine oplage. Geen restocks.",
+   "invalshoek": "het gevoel",
+   "vraag": "Draagt straks niet iedereen precies hetzelfde?",
+   "waarom": "Jullie eigen 'Limited Editions. No Restocks.' maakt van een armband iets wat niet iedereen heeft. Met jullie strandfoto voelt het meteen als een merk, niet als een webshop."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-stapel",
+   "titel": "Stapel ze. Of draag er één.",
+   "invalshoek": "hoe je het draagt",
+   "vraag": "Past dit bij wat ik al heb?",
+   "waarom": "Wie twijfelt, wil zien hoe het om de pols staat. Jullie foto met een stapel armbanden plus drie bestsellers met prijs laat zien dat je klein kunt beginnen en later kunt aanvullen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N12",
+   "titel": "Ze was in de wolken",
+   "invalshoek": "bewijs",
+   "vraag": "Valt het in het echt wel mee, als cadeau?",
+   "waarom": "Een echte review van een klant die een cadeau kocht voor zijn vrouw zegt meer dan elke productbeschrijving. Met jullie polsfoto van Afterglow ziet het er ook nog eens precies zo uit."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N-bonnetje",
+   "titel": "Wat je erbij krijgt",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als het niet bevalt, en is het op tijd binnen?",
+   "waarom": "Wie bijna koopt, wil zekerheid. Een bonnetje met de echte prijzen, gratis verzending vanaf €75, voor 16:00 dezelfde dag weg, 14 dagen retour en 1 jaar garantie neemt de laatste twijfel weg, zonder verzonnen korting."
+  }
+ ],
+ "waarom": {
+  "niche": "sieraden",
+  "kop": "Zo groeien sieradenmerken op Instagram.",
+  "tekst": "De meeste mensen ontdekken een nieuw sieradenmerk niet via Google, maar tijdens het scrollen. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op het moment dat iemand een cadeau zoekt. Een vaste nieuwsbrief zorgt dat kopers terugkomen voor de volgende armband.",
+  "stats": [
+   {"getal": "25–35%", "label": "van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},
+   {"getal": "50+", "label": "advertenties heeft Lucardi nu tegelijk live"},
+   {"getal": "1× per week", "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij CeCe Atelier: 10% op je eerste sieraad",
+   "kop": "Welkom bij CeCe Atelier",
+   "tekst": "Op de homepage staat al 'Get 10% Off, only for your first order', maar na het inschrijven komt er nog geen mail. Deze welkomstmail geeft die 10%, laat drie bestsellers zien en vertelt het verhaal van kleine oplages zonder restock.",
+   "punten": ["De 10% voor de eerste bestelling, die jullie al aanbieden", "Alive, Afterglow en Happy met echte prijzen", "Voor 16:00 zelfde dag weg, 14 dagen retour, 1 jaar garantie"]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeaus onder €75",
+   "kop": "Cadeaus onder €75",
+   "tekst": "Een cadeaumail voor december met jullie stapelfoto als opening, vier armbanden van €50 tot €70 met elk één zin uitleg, en een echte review van een klant die een armband gaf voor de verjaardag van zijn moeder.",
+   "punten": ["Vier armbanden onder €75, elk met eigen knop", "Echte review van Benjamin H.", "Gratis verzending vanaf €75 in de footer"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
