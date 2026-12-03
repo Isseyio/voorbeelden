@@ -1,0 +1,112 @@
+{
+ "v": 7,
+ "slug": "stygr-5jyjz",
+ "merk": "STYGR",
+ "domein": "stygr.com",
+ "lead_id": "2026-12-03-stygr.com",
+ "accent": "#FF6300",
+ "kop": "Vijf manieren om een handgemaakte bomber te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team STYGR, wat me meteen opviel: jullie willen stukken maken waarvan mensen vragen 'waar heb je die vandaan?'. Dat is precies de vraag waar een goede advertentie op draait. In de advertentiebibliotheek van Meta zag ik nu één advertentie van jullie, een carrousel met bombers, dus ik heb vijf advertenties met andere invalshoeken en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde bomber",
+ "product": {
+  "naam": "Handgemaakte bomberjacks",
+  "tekst": "Dezelfde bomber, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [
+  1,
+  2,
+  4
+ ],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat op dit moment één advertentie van STYGR live, een carrousel met bombers en hun namen. Die laat zien wat er te koop is, maar nog niet waarom iemand die jullie niet kent zou stoppen met scrollen. Jullie sterkste verhalen (de naaimachine van oma, het eigen atelier in Haarlem, de lila voering) staan nog niet in een advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N-waarheb",
+   "titel": "Waar heb je díé jas vandaan?",
+   "invalshoek": "het gevoel",
+   "vraag": "Wil ik ook een jas waar mensen naar vragen?",
+   "waarom": "Jullie schrijven zelf dat jullie stukken maken waarvan mensen vragen waar je ze vandaan hebt. Een chatgesprek met precies die vraag, over een foto van jullie bomber, voelt als een berichtje van een vriendin en laat mensen stoppen met scrollen."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-naaimachine",
+   "titel": "Begonnen met de naaimachine van oma",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie maakt deze jassen eigenlijk?",
+   "waarom": "Mensen kopen graag van mensen. Jullie eigen foto van Florine en Paulette, met de naaimachine erbij, en de echte feiten (sinds 2019, zo'n 90% zelf gemaakt in Haarlem) maken van een jas van €250 een verhaal dat je wilt steunen."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Herken je aan vier dingen",
+   "invalshoek": "kenmerken",
+   "vraag": "Waarom is deze bomber zijn geld waard?",
+   "waarom": "Wie twijfelt, wil weten waarom deze jas anders is dan een bomber van een grote keten. Vier vinkjes uit jullie eigen productinformatie (ballonmouwen, opgestikte zakken, lila voering, YKK-rits) met de packshot van Mocha Muse beantwoorden dat in een paar seconden."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke wordt de jouwe?",
+   "invalshoek": "keuze",
+   "vraag": "Welke print past bij mij?",
+   "waarom": "Drie echte bombers naast elkaar met naam en prijs maken van twijfel een keuze. En omdat jullie in kleine oplages werken, is het eerlijk om te zeggen dat een print op kan raken."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N-ruilen",
+   "titel": "Twijfel je over je maat? Ruilen is gratis",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als hij niet goed zit?",
+   "waarom": "De laatste drempel bij een jas online is de maat. Jullie maatadvies, 14 dagen om te ruilen, gratis verzending vanaf €100 en de 4,9 uit 500+ reviews halen die drempel weg, zonder dat er korting nodig is. Met een echte klantfoto van jullie site."
+  }
+ ],
+ "waarom": {
+  "niche": "mode",
+  "kop": "Zo groeien modemerken op Instagram.",
+  "tekst": "De meeste mensen ontdekken een nieuw modemerk niet via Google, maar tijdens het scrollen op Instagram. Grotere modemerken laten daar tientallen advertenties tegelijk draaien en testen elke week nieuwe. Een vaste nieuwsbrief zorgt dat kopers terugkomen voor de volgende bomber, een sjaal of een sieraad.",
+  "stats": [
+   {
+    "getal": "25–35%",
+    "label": "van de online omzet komt bij modemerken vaak via Instagram en Facebook"
+   },
+   {
+    "getal": "50+",
+    "label": "advertenties heeft Colourful Rebel nu tegelijk live"
+   },
+   {
+    "getal": "1× per week",
+    "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"
+   }
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij de STYGR-familie",
+   "kop": "Welkom bij de STYGR-familie.",
+   "tekst": "Een welkomstmail voor wie zich inschrijft via 'Join the STYGR family'. Hij stelt Florine en Paulette voor, legt in drie blokjes uit wat STYGR anders maakt en nodigt uit in de winkel en het atelier in de Zijlstraat.",
+   "punten": [
+    "De zussen en de naaimachine van oma",
+    "Zo'n 90% zelf gemaakt, kleine oplages, gratis verzending vanaf €100",
+    "Winkel en atelier samen in Haarlem"
+   ]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Cadeautips van €14,95 tot een bomber",
+   "kop": "Sparkle season: cadeautips van €14,95 tot een bomber.",
+   "tekst": "Een assortimentsmail voor de feestdagen, met vier keuzes in verschillende prijsklassen en een echte review van jullie homepage. Zo verkoopt dezelfde lijst ook de kleinere cadeaus.",
+   "punten": [
+    "Mini Scarf €14,95 en armbanden vanaf €29",
+    "Bomber Grandpa's Fave €255",
+    "Of kom langs in de Zijlstraat 93"
+   ]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
