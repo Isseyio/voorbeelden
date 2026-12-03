@@ -1,0 +1,91 @@
+{
+ "v": 7,
+ "slug": "saiddone-fhz4b",
+ "merk": "Said & Done",
+ "domein": "saidanddone.nl",
+ "lead_id": "2026-12-03-saidanddone.nl",
+ "accent": "#8A5F42",
+ "kop": "Vijf manieren om een herenarmband te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team Said & Done, wat me opviel: prachtige eigen foto's, armbanden die met de hand in Nederland worden gemaakt en een 4,6 uit ruim 750 reviews. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, terwijl december juist het moment is voor een cadeau met een gravure. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde armband",
+ "product": {
+  "naam": "Fibonacci Earth",
+  "tekst": "Dezelfde armband, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [2, 1, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen advertenties van Said & Done. Wie jullie nog niet kent, komt jullie dus niet tegen tijdens het scrollen. Jullie sterkste punten (handgemaakt in Nederland, de gravure op de sluiting, maten van XS tot XL en de 4,6 uit ruim 750 reviews) verdienen elk een eigen advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N02",
+   "titel": "Eén armband. Sprekend jou.",
+   "invalshoek": "het gevoel",
+   "vraag": "Kan ik zo'n armband ook gewoon op kantoor dragen?",
+   "waarom": "Twee echte momenten boven elkaar, op kantoor en in de stad, laten in één blik zien dat de armband bij elk moment past. Jullie eigen 'Sprekend jou' maakt het af."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N-gravure",
+   "titel": "Zeg het zonder iets te zeggen",
+   "invalshoek": "seizoen en cadeau",
+   "vraag": "Wat geef ik hem dit jaar, iets persoonlijks?",
+   "waarom": "In december zoeken mensen een cadeau met betekenis. Jullie eigen foto met 'TROTS!' en een datum op de sluiting maakt meteen duidelijk wat een gravure doet, met de echte prijs erbij."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N14",
+   "titel": "Gemaakt om elke dag te dragen",
+   "invalshoek": "kenmerken",
+   "vraag": "Is dit echt leer, en blijft die sluiting wel dicht?",
+   "waarom": "Wie twijfelt, wil weten waar hij voor betaalt. Drie vinkjes met echt leer, een roestvrijstalen magneetsluiting en handgemaakt in Nederland beantwoorden die vraag zonder lange tekst."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-maatgids",
+   "titel": "Welke maat past jou?",
+   "invalshoek": "zekerheid",
+   "vraag": "Wat als hij te groot of te klein is?",
+   "waarom": "Twijfel over de maat is de grootste reden om een armband niet te bestellen. De maattabel van XS tot XL plus 30 dagen bedenktijd neemt die twijfel weg."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N16",
+   "titel": "Samen €99,90",
+   "invalshoek": "een goede deal",
+   "vraag": "Is het het geld waard, en kan ik er meteen twee nemen?",
+   "waarom": "Wie bijna koopt, heeft een laatste duwtje nodig. Jullie echte setaanbieding, de 4,6 uit ruim 750 reviews en gratis verzending vanaf €75 geven dat, zonder verzonnen korting."
+  }
+ ],
+ "waarom": {
+  "niche": "sieraden en accessoires",
+  "kop": "Zo groeien sieradenmerken op Instagram.",
+  "tekst": "De meeste mensen ontdekken een nieuw armbandenmerk niet via Google, maar tijdens het scrollen. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op het moment dat iemand een cadeau zoekt. Een vaste nieuwsbrief zorgt dat kopers terugkomen voor de volgende armband.",
+  "stats": [
+   {"getal": "25–35%", "label": "van de online omzet komt bij sieraden- en accessoiremerken vaak via Instagram en Facebook"},
+   {"getal": "50+", "label": "advertenties heeft Lucardi nu tegelijk live"},
+   {"getal": "1× per week", "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE05",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij SAID&DONE",
+   "kop": "Welkom bij SAID&DONE",
+   "tekst": "Nu schrijf je je alleen in via de footer en krijg je daarna niets. Deze welkomstmail vertelt in jullie eigen woorden waar het merk voor staat, met de Fibonacci Earth, drie redenen om te kopen en een tweede blok met een echte polsfoto.",
+   "punten": ["Jullie eigen tekst: een armband vertelt wie je bent", "Handgemaakt in Nederland, gravure en 30 dagen bedenktijd", "Polsfoto met 'Jij deelt je verhaal, wij zorgen voor de armband'"]
+  },
+  {
+   "ref": "RE06",
+   "type": "Cadeaumail",
+   "onderwerp": "Het cadeau dat hij elke dag draagt",
+   "kop": "Het cadeau dat hij elke dag draagt",
+   "tekst": "Een mail voor de feestdagen rond jullie echte setaanbieding: Fibonacci Earth en Vinci Vintage Brown samen voor €99,90. Daaronder drie kaarten met gravure, gratis verzending en bedenktijd, en jullie foto van gegraveerde sluitingen.",
+   "punten": ["De echte set van €99,90 in plaats van €109,90", "Gravure voor €14,95 als persoonlijk extraatje", "4,6 uit ruim 750 reviews op Trusted Shops"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
