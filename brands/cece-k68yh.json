@@ -13,7 +13,11 @@
   "naam": "Alive – Hessonite. Gold.",
   "tekst": "Dezelfde armband, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
  },
- "fan": [2, 1, 5],
+ "fan": [
+  2,
+  1,
+  5
+ ],
  "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen advertenties van CeCe Atelier. Wie jullie nog niet kent, komt jullie dus niet tegen tijdens het scrollen. Jullie sterkste punten (handgemaakt in Nederland, kleine oplages zonder restock, echte edelsteentjes en voor 16:00 besteld, dezelfde dag verstuurd) verdienen elk een eigen advertentie.",
  "advertenties": [
   {
@@ -62,9 +66,18 @@
   "kop": "Zo groeien sieradenmerken op Instagram.",
   "tekst": "De meeste mensen ontdekken een nieuw sieradenmerk niet via Google, maar tijdens het scrollen. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op het moment dat iemand een cadeau zoekt. Een vaste nieuwsbrief zorgt dat kopers terugkomen voor de volgende armband.",
   "stats": [
-   {"getal": "25–35%", "label": "van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"},
-   {"getal": "50+", "label": "advertenties heeft Lucardi nu tegelijk live"},
-   {"getal": "1× per week", "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"}
+   {
+    "getal": "25–35%",
+    "label": "van de online omzet komt bij sieradenmerken vaak via Instagram en Facebook"
+   },
+   {
+    "getal": "50+",
+    "label": "advertenties heeft Lucardi nu tegelijk live"
+   },
+   {
+    "getal": "1× per week",
+    "label": "nieuwe advertenties testen houdt de kosten per aankoop laag"
+   }
   ],
   "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
  },
@@ -74,8 +87,12 @@
    "type": "Welkomstmail",
    "onderwerp": "Welkom bij CeCe Atelier: 10% op je eerste sieraad",
    "kop": "Welkom bij CeCe Atelier",
-   "tekst": "Op de homepage staat al 'Get 10% Off, only for your first order', maar na het inschrijven komt er nog geen mail. Deze welkomstmail geeft die 10%, laat drie bestsellers zien en vertelt het verhaal van kleine oplages zonder restock.",
-   "punten": ["De 10% voor de eerste bestelling, die jullie al aanbieden", "Alive, Afterglow en Happy met echte prijzen", "Voor 16:00 zelfde dag weg, 14 dagen retour, 1 jaar garantie"]
+   "tekst": "Op de homepage staat al 'Get 10% Off, only for your first order'. Deze welkomstmail geeft die 10% meteen na het inschrijven, laat drie bestsellers zien en vertelt het verhaal van kleine oplages zonder restock.",
+   "punten": [
+    "De 10% voor de eerste bestelling, die jullie al aanbieden",
+    "Alive, Afterglow en Happy met echte prijzen",
+    "Voor 16:00 zelfde dag weg, 14 dagen retour, 1 jaar garantie"
+   ]
   },
   {
    "ref": "RE04",
@@ -83,7 +100,11 @@
    "onderwerp": "Cadeaus onder €75",
    "kop": "Cadeaus onder €75",
    "tekst": "Een cadeaumail voor december met jullie stapelfoto als opening, vier armbanden van €50 tot €70 met elk één zin uitleg, en een echte review van een klant die een armband gaf voor de verjaardag van zijn moeder.",
-   "punten": ["Vier armbanden onder €75, elk met eigen knop", "Echte review van Benjamin H.", "Gratis verzending vanaf €75 in de footer"]
+   "punten": [
+    "Vier armbanden onder €75, elk met eigen knop",
+    "Echte review van Benjamin H.",
+    "Gratis verzending vanaf €75 in de footer"
+   ]
   }
  ],
  "ai_sfeer": false,
