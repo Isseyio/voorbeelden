@@ -1,0 +1,91 @@
+{
+ "v": 7,
+ "slug": "dixdix-env3m",
+ "merk": "DIX DIX collection",
+ "domein": "dixdixcollection.com",
+ "lead_id": "2026-12-03-dixdixcollection.com",
+ "accent": "#22180F",
+ "kop": "Vijf manieren om een geurkaars te verkopen.",
+ "intro": "Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+ "noot": "Hoi team DIX DIX, wat me opviel: prachtige foto's van de kaarsen in huis, een mooi verhaal achter de naam en vier geuren met elk een eigen karakter. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie, terwijl december het moment is waarop mensen een luxe cadeau zoeken. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+ "product_zin": "Dezelfde geurkaars",
+ "product": {
+  "naam": "Geurkaars FORT",
+  "tekst": "Dezelfde geurkaars, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."
+ },
+ "fan": [3, 1, 5],
+ "funnel_obs": "Wat ik zag: in de advertentiebibliotheek van Meta staat geen enkele advertentie van DIX DIX collection, terwijl Baobab Collection er meer dan 30 tegelijk live heeft. Mensen die jullie nog niet kennen, komen jullie dus niet tegen tijdens het scrollen, juist nu in de cadeautijd. Jullie sterkste punten (het verhaal van 10 oktober, de koolzaadwas zonder paraffine, tot 100 branduren en de verzending op dezelfde dag) staan nog in geen enkele advertentie.",
+ "advertenties": [
+  {
+   "fase": "TOF",
+   "ref": "N-tienoktober",
+   "titel": "DIX DIX staat voor 10 oktober",
+   "invalshoek": "het verhaal",
+   "vraag": "Wie zit er eigenlijk achter dit merk?",
+   "waarom": "Een merk met een gezicht en een verhaal blijft beter hangen dan een kaars alleen. Ellemijn en de betekenis van de naam maken van een onbekend merk meteen iets persoonlijks."
+  },
+  {
+   "fase": "TOF",
+   "ref": "N03",
+   "titel": "Luxe geur. Zonder paraffine.",
+   "invalshoek": "probleem → oplossing",
+   "vraag": "Is een geurkaars eigenlijk wel goed voor in huis?",
+   "waarom": "Steeds meer mensen letten op wat ze in huis branden. Jullie eigen feiten (100% koolzaadwas, loodvrije katoenen lont, vegan) geven daar in één oogopslag antwoord op, met de koperen FORT groot in beeld."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N07",
+   "titel": "Welke geur ben jij?",
+   "invalshoek": "kiezen uit varianten",
+   "vraag": "Welke geur past bij mij, ik kan hem niet ruiken?",
+   "waarom": "Online kun je niet ruiken, dus twijfelen mensen. Vier potten naast elkaar met in een paar woorden het karakter van elke geur maken de keuze makkelijk."
+  },
+  {
+   "fase": "MOF",
+   "ref": "N-branduren",
+   "titel": "Drie maten. Tot 100 branduren.",
+   "invalshoek": "hoe het werkt",
+   "vraag": "Hoe lang doe ik met zo'n kaars?",
+   "waarom": "Bij een luxe kaars wil je weten wat je ervoor terugkrijgt. De echte branduren per maat (35, 50 en 100 uur) laten zien dat de prijs ergens voor staat."
+  },
+  {
+   "fase": "BOF",
+   "ref": "N-cadeauklaar",
+   "titel": "Klaar om cadeau te geven",
+   "invalshoek": "seizoen en zekerheid",
+   "vraag": "Is hij op tijd binnen en ziet hij er mooi uit als cadeau?",
+   "waarom": "Wie bijna koopt, wil zekerheid. Een echte review van Monique, verzending op dezelfde dag bij bestellen vóór 16:00, gratis verzending vanaf €50 en de cadeauverpakking geven het laatste duwtje, zonder verzonnen korting."
+  }
+ ],
+ "waarom": {
+  "niche": "geur en kaarsen",
+  "kop": "Zo groeien kaarsenmerken op Instagram.",
+  "tekst": "Een geurkaars koop je met je ogen: mensen ontdekken nieuwe merken vooral tijdens het scrollen, en zeker in de cadeautijd. Merken die daar met de hele funnel adverteren, van kennismaken tot het laatste duwtje, zijn er precies op het moment dat iemand een cadeau zoekt. Een vaste nieuwsbrief zorgt dat die kopers terugkomen voor een navulling of een tweede geur.",
+  "stats": [
+   {"getal": "20–30%", "label": "van de online omzet komt bij kaarsenmerken vaak via Instagram en Facebook"},
+   {"getal": "20–30%", "label": "van de online omzet komt bij kaarsenmerken vaak uit e-mail"},
+   {"getal": "30+", "label": "advertenties heeft Baobab Collection nu tegelijk live"}
+  ],
+  "bron": "Aantal advertenties: Meta Advertentiebibliotheek, 03-12-2026."
+ },
+ "nieuwsbrieven": [
+  {
+   "ref": "RE07",
+   "type": "Welkomstmail",
+   "onderwerp": "Welkom bij DIX DIX",
+   "kop": "Fijn dat je er bent. Ik ben Ellemijn.",
+   "tekst": "Een welkomstmail voor wie zich inschrijft via het veld onderaan de site. Ellemijn vertelt kort het verhaal achter de naam, daarna volgen de vier bestsellers met hun geurnoten en prijs.",
+   "punten": ["Het verhaal van 10 oktober, in de woorden van Ellemijn", "Vier bestsellers met geurnoten en vanaf-prijs", "Koolzaadwas, verzending op dezelfde dag en cadeauverpakking"]
+  },
+  {
+   "ref": "RE04",
+   "type": "Cadeaugids",
+   "onderwerp": "Welke geur geef je cadeau?",
+   "kop": "Cadeaugids: vier geuren, vier karakters",
+   "tekst": "Een decembermail die helpt kiezen: per geur voor wie hij past, met de echte geurnoten en de kleur van de pot. Een echte review van Floris over het ingepakte cadeau geeft vertrouwen.",
+   "punten": ["Per geur een karakter: warm, romantisch, rustig of kruidig", "Echte geurnoten van jullie productpagina's", "Review van Floris over het mooi ingepakte cadeau"]
+  }
+ ],
+ "ai_sfeer": false,
+ "gemaakt": "2026-12-03"
+}
