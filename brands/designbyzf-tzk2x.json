@@ -1,0 +1,21 @@
+{"v":7,"slug":"designbyzf-tzk2x","merk":"Design by Z&F","domein":"designbyzf.nl","lead_id":"2026-12-04-designbyzf.nl","accent":"#6B4A32",
+"kop":"Vijf manieren om handgemaakte hijabs te verkopen.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Design by Z&F, wat me opviel: elke hijab is handgemaakt en Fadoua ontwerpt voor iedere vrouw, van politica tot caissière. In de advertentiebibliotheek van Meta zag ik geen advertenties van jullie. Daarom heb ik vijf advertenties en twee nieuwsbrieven gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde handgemaakte collectie",
+"product":{"naam":"SS26 Signature","tekst":"Dezelfde handgemaakte collectie, vijf verschillende redenen om te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[2,1,5],
+"funnel_obs":"Wat ik zag: in de advertentiebibliotheek van Meta staan nu geen advertenties van Design by Z&F. Merrachi heeft er op dit moment meer dan 100 live, Modanisa meer dan 40. Jullie sterke punten (alles handgemaakt, de nieuwe SS26 Signature van bamboe, de Enchant Abaya van linnen en de Z&F Box die je zelf samenstelt) verdienen elk een eigen advertentie.",
+"advertenties":[
+{"fase":"TOF","ref":"N01","titel":"Waar heb je die vandaan?","invalshoek":"iemand zoals ik","vraag":"Draagt iemand zoals ik dit ook?","waarom":"Mensen kopen wat ze bij iemand zoals zij zien. Een herkenbare vriendin met de SS26 Signature maakt nieuwsgierig zonder dat het als reclame voelt."},
+{"fase":"TOF","ref":"N02","titel":"Linnen & steentjes","invalshoek":"het gevoel","vraag":"Hoe voelt het om dit te dragen?","waarom":"Een abaya koop je op gevoel. Twee echte foto's met linnen en handgenaaide steentjes laten zien hoe rustig en verfijnd de Enchant Abaya is."},
+{"fase":"MOF","ref":"N15","titel":"Zo werkt jouw hijab mee","invalshoek":"hoe het werkt","vraag":"Blijft deze hijab mooi zitten?","waarom":"Wie twijfelt, wil weten wat hij koopt. Bamboe, extra lengte met een band en twee rijen knoopjes achter beantwoorden die vraag in één beeld."},
+{"fase":"MOF","ref":"N-materiaal","titel":"Waar is het van gemaakt?","invalshoek":"transparantie","vraag":"Waarom kost dit meer dan een hijab van de markt?","waarom":"Eerlijk laten zien van welk materiaal elk stuk is, maakt de prijs logisch: bamboe, linnen met handgenaaide steentjes en sjaals van 175 bij 75 cm."},
+{"fase":"BOF","ref":"N-zelfsamenstellen","titel":"Stel je eigen box samen","invalshoek":"seizoen/cadeau","vraag":"Is dit een goed cadeau?","waarom":"Een box met vijf sjaals naar keuze, 10% korting en een cadeaudoos geeft een echte reden om nu te bestellen, voor jezelf of als cadeau."}],
+"waarom":{"niche":"modest fashion","kop":"Zo groeien modemerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuw modemerk niet via Google, maar tijdens het scrollen op Instagram. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een vaste nieuwsbrief zorgt dat die kopers terugkomen.",
+"stats":[{"getal":"25–35%","label":"van de online omzet komt bij modemerken vaak via Instagram en Facebook"},{"getal":"100+","label":"advertenties heeft Merrachi nu tegelijk live"},{"getal":"1× per week","label":"nieuwe advertenties testen houdt de kosten per aankoop laag"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 4 december 2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Design by Z&F","kop":"Welkom bij Design by Z&F","tekst":"Een warme welkomstmail voor nieuwe inschrijvers: het verhaal van Fadoua uit Rotterdam en de belofte dat er voor iedere vrouw een eigen design is.","punten":["Al onze hijabs zijn handgemaakt","Nieuw: de SS26 Signature van bamboe, €25","Vóór 16:00 besteld, dezelfde dag verzonden"]},
+{"ref":"RE01","type":"Productspotlight","onderwerp":"De Enchant Abaya: linnen met steentjes","kop":"Enchant Abaya: linnen met steentjes","tekst":"Eén product groot in beeld, met de details die twijfel wegnemen: materiaal, maten en hoe het valt bij het model.","punten":["Linnen met handgenaaide steentjes","Vijf maten, van XS/S tot XL/XXL","Model is 170 cm en draagt XS/S"]}],
+"ai_sfeer":false,"gemaakt":"2026-12-04"}
