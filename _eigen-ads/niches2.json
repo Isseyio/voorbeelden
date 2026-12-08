@@ -250,5 +250,47 @@
    "ma_review": "Nog mooier dan op de foto.",
    "ma_static": "Nieuwe serie: Zand"
   }
+ },
+ "tassen": {
+  "label": "tassenmerk",
+  "shop": "tassenwebshop",
+  "pill": "Voor tassen- en lederwarenmerken",
+  "mock": {
+   "brand": "VELLANO",
+   "product": "Crossbody Cognac",
+   "price": 149,
+   "color": "#8A4B2A",
+   "img": "tassen",
+   "em_welkom": "direct, met het verhaal van het atelier",
+   "em_naaankoop": "dag 5: zo verzorg je je leer",
+   "em_winback": "dag 90: de nieuwe kleur is er",
+   "em_subject": "Welkom bij VELLANO. Je 10% staat klaar",
+   "em_kop": "Welkom bij VELLANO",
+   "em_tekst": "Vakmanschap in leer, gemaakt om lang mee te gaan. Hier is 10% op je eerste bestelling.",
+   "ma_hook": "Eén tas, vijf outfits.",
+   "ma_review": "Het leer wordt alleen maar mooier.",
+   "ma_static": "Nieuw: Cognac"
+  }
+ },
+ "haaraccessoires": {
+  "label": "haaraccessoiremerk",
+  "shop": "webshop vol haaraccessoires",
+  "pill": "Voor merken in haaraccessoires",
+  "mock": {
+   "brand": "LULÉ",
+   "product": "Oversized Scrunchie Blush",
+   "price": 19,
+   "color": "#C9707E",
+   "img": "haaraccessoires",
+   "em_welkom": "direct, met de nieuwste drop",
+   "em_naaankoop": "dag 3: zo draag je je klem",
+   "em_winback": "dag 45: de nieuwe drop staat online",
+   "em_subject": "Welkom bij LULÉ. Je 10% staat klaar",
+   "em_kop": "Welkom bij LULÉ",
+   "em_tekst": "Scrunchies, klemmen en strikken in kleine drops. Hier is 10% op je eerste bestelling.",
+   "ma_hook": "Mijn haar in één klem.",
+   "ma_review": "Eindelijk een klem die blijft zitten.",
+   "ma_static": "Nieuwe drop: Blush"
+  }
  }
 }
