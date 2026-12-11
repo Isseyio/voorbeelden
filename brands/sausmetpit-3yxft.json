@@ -1,0 +1,21 @@
+{"v":7,"slug":"sausmetpit-3yxft","merk":"Saus Met Pit","domein":"sausmetpit.nl","lead_id":"2026-12-11-sausmetpit.nl","accent":"#E26B07",
+"kop":"Vijf invalshoeken voor de heetste fles in jullie shop.",
+"intro":"Vijf advertenties en twee nieuwsbrieven, gemaakt met jullie eigen foto's en productinformatie.",
+"noot":"Hoi team Saus Met Pit, ik zag dat Brandalarm 4,9 sterren heeft uit 164 reviews, terwijl ik in de advertentiebibliotheek van Meta nog geen advertenties van jullie vond. Daarom heb ik er vijf advertenties en twee nieuwsbrieven omheen gemaakt, met jullie eigen foto's. Niets is gepubliceerd. Past het niet, zeg het gerust.",
+"product_zin":"Dezelfde fles hot sauce",
+"product":{"naam":"Brandalarm Carolina Reaper Hot Sauce","tekst":"Dezelfde fles, vijf verschillende redenen om hem te kopen. Elke reden wordt een eigen advertentie."},
+"fan":[1,4,5],
+"funnel_obs":"Wat ik zag: in de advertentiebibliotheek van Meta vond ik geen advertenties van Saus Met Pit. Er staat dus nog geen enkele stap van de funnel aan. Met deze vijf heb je voor elke stap een begin.",
+"advertenties":[
+{"fase":"TOF","ref":"N-uitdaging","titel":"Durf jij één druppel?","invalshoek":"uitdaging","vraag":"Hoe heet kan een saus eigenlijk zijn?","waarom":"Een uitdaging laat mensen stoppen met scrollen: iedereen wil weten of hij het zelf zou durven. Jullie eigen splash-foto doet de rest."},
+{"fase":"TOF","ref":"N05","titel":"De heetste hot sauce","invalshoek":"zoekvraag → antwoord","vraag":"Wat is de heetste hot sauce die ik in Nederland kan kopen?","waarom":"Chililiefhebbers zoeken letterlijk naar de heetste saus. Deze advertentie stelt hun eigen vraag en geeft meteen het antwoord, met de vier feiten van het etiket."},
+{"fase":"MOF","ref":"N-etiket","titel":"Draai de fles maar om","invalshoek":"transparantie","vraag":"Wat zit er eigenlijk in zo'n extreem hete saus?","waarom":"Wie twijfelt, wil weten wat hij eet. Zeven ingrediënten op een rij, met het echte achteretiket ernaast, maken de saus eerlijk en concreet."},
+{"fase":"MOF","ref":"N12","titel":"4,9 uit 164 reviews","invalshoek":"bewijs","vraag":"Is hij niet gewoon heet, maar ook lekker?","waarom":"Een groot cijfer van echte kopers overtuigt sneller dan elke belofte. 4,9 sterren uit 164 reviews zegt genoeg."},
+{"fase":"BOF","ref":"N18","titel":"Nu voor €11,99","invalshoek":"een goede deal","vraag":"Is dit het moment om hem te bestellen?","waarom":"De echte aanbiedingsprijs uit de shop, met de kenmerken op een rij. Voor wie al overtuigd is, is dat het laatste duwtje."}],
+"waarom":{"niche":"food & drinks","kop":"Zo groeien foodmerken op Instagram.","tekst":"De meeste mensen ontdekken een nieuwe saus niet via Google, maar tijdens het scrollen. Merken die daar elke week nieuwe advertenties testen, vinden steeds nieuwe kopers en houden hun kosten per aankoop laag. Een welkomstmail en een vaste nieuwsbrief zorgen dat die kopers terugkomen als de fles leeg is.",
+"stats":[{"getal":"15–25%","label":"van de online omzet komt bij foodmerken vaak via Instagram en Facebook"},{"getal":"30+","label":"advertenties heeft Oliehoorn nu tegelijk live"},{"getal":"20+","label":"advertenties heeft Heatsupply nu tegelijk live"}],
+"bron":"Aantal advertenties: Meta Advertentiebibliotheek, 11-12-2026."},
+"nieuwsbrieven":[
+{"ref":"RE05","type":"Welkomstmail","onderwerp":"Welkom bij Saus Met Pit","kop":"Welkom bij Saus Met Pit","tekst":"Ik zag op de site nog geen inschrijfformulier en geen welkomstmail. Dit is de eerste mail die nieuwe inschrijvers dan krijgen: Brandalarm als kennismaking, de drie feiten van het etiket en meteen een eerlijke waarschuwing.","punten":["Brandalarm als eerste kennismaking","50% Carolina Reaper, 2,2 miljoen Scoville, vegan en glutenvrij","Begin met één druppel: niet voor beginners"]},
+{"ref":"NE-druppelgids","type":"How-to","onderwerp":"Zo gebruik je Brandalarm","kop":"Zo gebruik je Brandalarm","tekst":"Een korte gebruiksgids voor kopers, in drie stappen uit jullie eigen etiket. Handig na de eerste bestelling, zodat de fles goed gebruikt wordt en mensen terugkomen voor een nieuwe.","punten":["Schudden, één druppel, daarna in de koelkast","De aanbiedingsprijs van €11,99 met een knop","Waarschuwing: zeer heet, niet geschikt voor kinderen"]}],
+"ai_sfeer":false,"gemaakt":"2026-12-11"}
