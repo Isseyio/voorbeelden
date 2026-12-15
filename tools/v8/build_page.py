@@ -2,7 +2,8 @@
 """v8-voorbeeldpagina (12-2026) in de huisstijl van Soulful Agency (soulfulagency.com).
 
 Kort en beeld-eerst: een hand met telefoon met hun eigen advertentie bovenaan, de advertenties,
-een persoonlijke noot van Issey, waarom deze advertenties, de nieuwsbrieven, hoe we starten en één afspraak-knop.
+een persoonlijke noot van Issey, de nieuwsbrieven in een nagebouwde Gmail-inbox (met de enveloppen van soulfulagency.com als intro),
+hoe we starten en één afspraak-knop.
 Stijl: Care Sans-achtig schreefloos (Figtree als webfont), inkt/wit, gele en blauwe knoppen,
 geen schreefletters, geen hoofdletters, geen badges.
 
@@ -10,7 +11,7 @@ Gebruik:  python3 tools/v8/build_page.py <slug> [--preview]
 Invoer:   brands/<slug>.json in het v7-formaat (zie tools/v7/README.md). Optioneel extra: "kop_kort".
           Beelden: <slug>/src/*.png (zoals v7) of, als die er niet zijn, de bestaande <slug>/img/*.jpg.
 Uitvoer:  <slug>/index.html (of <slug>/v8.html met --preview, niet committen) en <slug>/img/
-          (o.a. hand.webp en hand-mail.jpg: hand met telefoon, gemaakt met tools/v8/phone.py).
+          (o.a. hand.webp: hand met telefoon en advertentie 1, gemaakt met tools/v8/phone.py).
 """
 import html, json, sys
 from pathlib import Path
@@ -21,7 +22,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "v7"))
 sys.path.insert(0, str(ROOT / "tools" / "v8"))
-from phone import compose, restore_dark  # noqa: E402
+from phone import compose  # noqa: E402
 
 BASE = "https://voorbeelden.digitalessence.io"
 WA = "31643003935"
@@ -40,21 +41,13 @@ cap = lambda s: (s or "")[:1].upper() + (s or "")[1:]
 SA = ROOT / "assets" / "sa"
 
 
-def phones(slug, mail_file):
-    """Hand met telefoon: advertentie 1 (licht, transparant) en de eerste nieuwsbrief (donker)."""
+def phones(slug):
+    """Hand met telefoon (Issey's eigen beeld van soulfulagency.com) met advertentie 1 erin."""
     img = ROOT / slug / "img"
     tmp = img / "_hand.png"
     compose(str(SA / "hand-light.png"), str(img / "ad1.jpg"), (249, 29, 718, 1030), 64, island=(410, 41, 556, 84), out=str(tmp))
     Image.open(tmp).save(img / "hand.webp", "WEBP", quality=84, method=6)
     tmp.unlink()
-    if mail_file and (img / mail_file).exists():
-        tmp = img / "_hand-mail.png"
-        compose(str(SA / "hand-dark.png"), str(img / mail_file), (288, 322, 751, 1363), 52, out=str(tmp), top_pad=44)
-        restore_dark(str(tmp), str(SA / "hand-dark.png"), (370, 318, 670, 364))
-        Image.open(tmp).convert("RGB").resize((768, 1152), Image.LANCZOS).save(img / "hand-mail.jpg", quality=84, optimize=True, progressive=True)
-        tmp.unlink()
-        return True
-    return False
 
 
 def build(slug, preview=False):
@@ -67,7 +60,7 @@ def build(slug, preview=False):
         from build_page import imgs  # tools/v7/build_page.py: zelfde beeldformaten
         imgs(slug, d)
     assert (ROOT / slug / "img" / "ad1.jpg").exists(), f"geen beelden in {slug}/img/"
-    has_mail_phone = phones(slug, "mail.jpg")
+    phones(slug)
 
     merk, url, accent = d["merk"], f"{BASE}/{slug}/", d.get("accent", "#0B0B0C")
     n = len(ads)
@@ -93,30 +86,34 @@ def build(slug, preview=False):
             f'<p class="ph-cap"><span>{lab}</span>{e(a["titel"])}</p></li>'
         )
 
-    rows = ""
-    for i, a in enumerate(ads, 1):
-        _, lab, _ = FASE[a["fase"]]
-        rows += (
-            f'<li><button class="why-thumb ph-btn" data-i="{i-1}" aria-label="Bekijk advertentie {i} groot"><img src="img/ad{i}-s.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"></button>'
-            f'<div><p class="why-q">{e(a["vraag"])}</p><p class="why-meta">{lab} · {e(a["titel"])}</p>'
-            f'<p class="why-txt">{e(a["waarom"])}</p></div></li>'
-        )
-
-    mail_html = ""
+    gm_rows, gm_msgs = "", ""
+    tijden = ["09:41", "08:12"]
     for k, m in enumerate(mails):
         f = "mail.jpg" if k == 0 else "mail2.jpg"
         if not (ROOT / slug / "img" / f).exists():
             continue
-        mail_html += (
-            f'<article class="mail"><div class="mail-row"><span class="ph-av" style="background:{e(accent)}">{ini}</span>'
-            f'<div><strong>{e(merk)}</strong><span class="subj">{e(m["onderwerp"])}</span></div><span class="mail-type">{e(m.get("type", ""))}</span></div>'
-            f'<div class="mail-view"><img src="img/{f}" width="1200" alt="Voorbeeldnieuwsbrief voor {e(merk)}: {e(m["onderwerp"])}" loading="lazy" decoding="async"></div>'
-            f'<p class="mail-txt">{e(m["tekst"])}</p><button class="mail-more" type="button">Lees de hele nieuwsbrief</button></article>'
+        snip = " · ".join(m.get("punten", [])[:2]) or m.get("kop", "")
+        av = f'<span class="gm-av" style="background:{e(accent)}">{ini}</span>'
+        gm_rows += (
+            f'<li><button class="gm-row" type="button" data-m="{k}">{av}<span class="gm-from">{e(merk)}</span>'
+            f'<span class="gm-line"><b>{e(m["onderwerp"])}</b><span> – {e(snip)}</span></span><span class="gm-time">{tijden[k % 2]}</span></button></li>'
         )
+        gm_msgs += (
+            f'<article class="gm-msg" data-m="{k}" hidden><div class="gm-msg-head"><button class="gm-back" type="button" aria-label="Terug naar inbox">'
+            f'<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg></button>'
+            f'<h3>{e(m["onderwerp"])}</h3></div>'
+            f'<div class="gm-sender">{av}<div><b>{e(merk)}</b><span>aan mij</span></div><span class="gm-time">{tijden[k % 2]}</span></div>'
+            f'<div class="gm-mail"><img src="img/{f}" width="1200" alt="Voorbeeldnieuwsbrief voor {e(merk)}: {e(m["onderwerp"])}" loading="lazy" decoding="async"></div></article>'
+        )
+    n_mail = gm_rows.count('class="gm-row"')
+    gm_side = "".join(
+        f'<li class="{c}"><span>{t}</span>{f"<b>{n_mail}</b>" if c == "on" else ""}</li>'
+        for c, t in (("on", "Inbox"), ("", "Met ster"), ("", "Gesnoozed"), ("", "Verzonden"), ("", "Concepten"))
+    )
 
     slides = "".join(
         f'<figure class="lb-slide"><img src="img/ad{i}.jpg" width="1080" height="1920" alt="Advertentie {i}: {e(a["titel"])}" loading="lazy" decoding="async">'
-        f'<figcaption>{i} van {n} · {FASE[a["fase"]][1]} · {e(a["titel"])}</figcaption></figure>'
+        f'<figcaption><span>{i} van {n} · {FASE[a["fase"]][1]} · {e(a["titel"])}</span>{e(a.get("waarom", ""))}</figcaption></figure>'
         for i, a in enumerate(ads, 1)
     )
     obs = d.get("funnel_obs", "")
@@ -125,9 +122,6 @@ def build(slug, preview=False):
     obs_html = f'<p class="seen"><b>Wat me opviel.</b> {e(cap(obs))}</p>' if obs else ""
     ai = (" Sommige sfeerbeelden zijn deels met AI gemaakt; de producten zijn jullie eigen productfoto's." if d.get("ai_sfeer") else "")
     avatar = '<span class="me-photo me-mono" aria-hidden="true">IK</span>'
-    end_img = (f'<img class="end-phone" src="img/hand-mail.jpg" width="768" height="1152" alt="De nieuwsbrief voor {e(merk)} op een telefoon" loading="lazy" decoding="async">'
-               if has_mail_phone else "")
-
     page = f'''<!doctype html>
 <html lang="nl">
 <head>
@@ -146,7 +140,7 @@ def build(slug, preview=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v8.css?v=2">
+<link rel="stylesheet" href="../assets/v8.css?v=3">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -159,7 +153,7 @@ def build(slug, preview=False):
 <p class="for">Voor {e(merk)}, van Issey Kooijmans</p>
 <h1>{e(kop)}</h1>
 <p class="lead">{e(intro)}</p>
-<div class="cta-row"><a class="btn btn-yellow" href="{MEET}">Plan 15 minuten</a><a class="btn btn-glass" href="#advertenties">Bekijk de advertenties</a></div>
+<div class="cta-row"><a class="btn btn-white" href="{MEET}">Plan 15 minuten</a><a class="btn btn-glass" href="#advertenties">Bekijk de advertenties</a></div>
 </div>
 <button class="hero-phone ph-btn" data-i="0" aria-label="Bekijk advertentie 1 groot"><img src="img/hand.webp" width="850" height="1236" alt="Advertentie 1 voor {e(merk)} op een telefoon" decoding="async" fetchpriority="high"></button>
 </div></section>
@@ -177,17 +171,17 @@ def build(slug, preview=False):
 {obs_html}
 </div></section>
 
-<section class="sec" id="waarom"><div class="wrap">
-<h2 class="center">Elke advertentie beantwoordt een andere vraag.</h2>
-<p class="lead center">Niet iedereen koopt om dezelfde reden, en niet iedereen is meteen klaar om te kopen. Daarom testen we verschillende invalshoeken naast elkaar, van eerste blik tot bestelling. Wat het meest verkoopt, krijgt meer budget.</p>
-<ol class="why" role="list">{rows}</ol>
-</div></section>
-{f"""
-<section class="sec mails-sec" id="nieuwsbrief"><div class="wrap">
-<h2 class="center">En zo ziet het eruit in de inbox.</h2>
-<p class="lead center">Met jullie eigen lettertypes, kleuren en foto's, zodat het voelt als {e(merk)}.</p>
-<div class="mails">{mail_html}</div>
-</div></section>""" if mail_html else ""}
+{f"""<section class="sec mails-sec" id="nieuwsbrief"><div class="wrap center">
+<img class="envelopes" src="../assets/sa/envelopes.webp" width="900" height="531" alt="" loading="lazy" decoding="async">
+<h2>En dit komt binnen bij jullie klanten.</h2>
+<p class="lead">{TELWOORD.get(n_mail, str(n_mail))} {"nieuwsbrief" if n_mail == 1 else "nieuwsbrieven"} in de stijl van {e(merk)}. Tik op een mail om hem te openen.</p>
+</div>
+<div class="wrap"><div class="gm" aria-label="Voorbeeld van een inbox">
+<div class="gm-top"><span class="gm-burger" aria-hidden="true"></span><div class="gm-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5Zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>Zoeken in e-mail</div><span class="gm-me" aria-hidden="true">{ini}</span></div>
+<div class="gm-body"><ul class="gm-side" role="list"><li class="gm-compose">Opstellen</li>{gm_side}</ul>
+<div class="gm-main"><div class="gm-inbox"><div class="gm-tabs"><span class="on">Primair</span><span>Promoties</span><span>Sociaal</span></div><ul class="gm-list" role="list">{gm_rows}</ul></div>{gm_msgs}</div></div>
+</div></div>
+</section>""" if gm_rows else ""}
 
 <section class="sec start-sec"><div class="wrap">
 <h2 class="center">Van dit voorbeeld naar live, zonder gedoe.</h2>
@@ -199,24 +193,23 @@ def build(slug, preview=False):
 <div class="calc-slot"></div>
 </div></section>
 
-<section class="end-sec" id="contact"><div class="end"><div class="end-in">
+<section class="end-sec" id="contact"><div class="end">
 <h2>Zullen we 15 minuten bellen over {e(merk)}?</h2>
 <p class="lead">Kies zelf een moment. Liever eerst appen of mailen kan ook.</p>
 <div class="cta-row center"><a class="btn btn-white" href="{MEET}">Plan een gesprek</a><a class="btn btn-glass" href="{wa}">WhatsApp</a></div>
 <p class="small"><a href="{mailto}">{MAIL}</a> · <a href="tel:+31643003935">+31 6 43003935</a></p>
-{end_img}
 </div>
 <footer class="foot"><p>Deze voorbeelden zijn gemaakt door {AGENCY}, niet door of in opdracht van {e(merk)}. Foto's, namen, reviews en productinformatie zijn van {e(merk)} ({e(d["domein"])}) en alleen gebruikt om te laten zien wat er kan.{ai} Liever dat deze pagina verdwijnt? Mail <a href="mailto:{MAIL}">{MAIL}</a>, dan haal ik hem dezelfde dag offline.</p>
 <p>{AGENCY}. Onderdeel van Digital Essence · KVK 86724363</p></footer>
-</div></section>
+</section>
 </main>
 
-<div class="dock" aria-hidden="true"><a class="btn btn-yellow" href="{MEET}" tabindex="-1">Plan 15 minuten met Issey</a><a class="btn btn-wa btn-icon" href="{wa}" tabindex="-1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a></div>
+<div class="dock" aria-hidden="true"><a class="btn btn-white" href="{MEET}" tabindex="-1">Plan 15 minuten met Issey</a><a class="btn btn-wa btn-icon" href="{wa}" tabindex="-1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a></div>
 
 <dialog class="lb" aria-label="Advertenties groot"><div class="lb-track">{slides}</div>
 <div class="lb-bar"><button class="lb-prev" aria-label="Vorige">‹</button><span class="lb-count"></span><button class="lb-next" aria-label="Volgende">›</button></div>
 <button class="lb-close" aria-label="Sluiten">✕</button></dialog>
-<script src="../assets/v8.js?v=2" defer></script>
+<script src="../assets/v8.js?v=3" defer></script>
 </body>
 </html>
 '''

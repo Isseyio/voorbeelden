@@ -1,4 +1,34 @@
-// v8-voorbeeldpagina's: foto van Issey, lightbox, nieuwsbrief openklappen, vaste knop onderin, rekenvoorbeeld.
+// v8-voorbeeldpagina's: foto van Issey, lightbox, Gmail-inbox met nieuwsbrieven, vaste knop onderin, rekenvoorbeeld.
+document.documentElement.classList.add('js');
+
+(() => {
+  // Nieuwsbrieven: enveloppen en inbox komen binnen zodra de sectie in beeld is; tik op een mail om hem te openen.
+  const sec = document.querySelector('.mails-sec'), gm = document.querySelector('.gm');
+  if (!sec || !gm) return;
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sec.classList.add('in'); io.disconnect(); } }, { threshold: .2 });
+    io.observe(sec);
+  } else sec.classList.add('in');
+  const rows = [...gm.querySelectorAll('.gm-row')], msgs = [...gm.querySelectorAll('.gm-msg')];
+  const wide = window.matchMedia('(min-width: 1000px)');
+  const open = (k, scroll) => {
+    msgs.forEach(m => { m.hidden = m.dataset.m !== String(k); });
+    rows.forEach(r => r.classList.toggle('sel', r.dataset.m === String(k)));
+    gm.classList.add('reading');
+    if (scroll && !wide.matches) gm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  const back = () => {
+    if (wide.matches) return;
+    msgs.forEach(m => { m.hidden = true; });
+    rows.forEach(r => r.classList.remove('sel'));
+    gm.classList.remove('reading');
+  };
+  rows.forEach(r => r.addEventListener('click', () => open(r.dataset.m, true)));
+  gm.querySelectorAll('.gm-back').forEach(b => b.addEventListener('click', back));
+  const init = () => { if (wide.matches) open(gm.querySelector('.gm-row.sel')?.dataset.m ?? rows[0]?.dataset.m ?? 0, false); };
+  init();
+  wide.addEventListener?.('change', () => { if (wide.matches) init(); else back(); });
+})();
 (() => {
   // Foto van Issey vervangt het monogram zodra assets/issey.jpg bestaat.
   const monos = document.querySelectorAll('.me-mono');
@@ -15,8 +45,6 @@
 })();
 
 (() => {
-  document.querySelectorAll('.mail-more').forEach(b => b.addEventListener('click', () => b.closest('.mail').classList.add('open')));
-
   // Header-lijn en vaste knop onderin zodra de bezoeker voorbij de advertenties scrolt.
   const top = document.querySelector('.top'), dock = document.querySelector('.dock');
   const phones = document.querySelector('.phones'), end = document.querySelector('.end-sec');
