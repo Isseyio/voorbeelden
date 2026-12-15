@@ -20,6 +20,9 @@ BASE = "https://voorbeelden.digitalessence.io"
 WA = "31643003935"
 MEET = "https://calendar.app.google/CyLvHxXww7ogm8699"
 MAIL = "issey@digitalessence.io"
+AGENCY = "Soulful Agency"
+SITE = "https://digitalessence.io"  # TODO: Soulful Agency-site zodra bekend
+SITE_LABEL = SITE.split("//")[1]
 FASE = {
     "TOF": ("tof", "Kennismaken", "voor wie {merk} nog niet kent"),
     "MOF": ("mof", "Overtuigen", "voor wie twijfelt"),
@@ -69,7 +72,7 @@ def build(slug, preview=False):
         cls, lab, _ = FASE[a["fase"]]
         rows += (
             f'<li><button class="why-thumb ph-btn" data-i="{i-1}" aria-label="Bekijk advertentie {i} groot"><img src="img/ad{i}-s.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"></button>'
-            f'<div><p class="q">“{e(a["vraag"])}”</p><p class="why-meta"><span class="chip {cls}"><i></i>{lab}</span> {i:02d} · {e(a["titel"])} · invalshoek: {e(a["invalshoek"])}</p>'
+            f'<div><p class="q">{e(a["vraag"])}</p><p class="why-meta"><span class="chip {cls}"><i></i>{lab}</span> {i:02d} · {e(a["titel"])} · invalshoek: {e(a["invalshoek"])}</p>'
             f'<p class="why-txt">{e(a["waarom"])}</p></div></li>'
         )
     stage_legend = "".join(
@@ -108,7 +111,7 @@ def build(slug, preview=False):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>Voorbeelden voor {e(merk)} · Digital Essence</title>
+<title>Voorbeelden voor {e(merk)} · {AGENCY}</title>
 <meta name="description" content="{e(intro)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Voorbeelden voor {e(merk)}">
@@ -119,13 +122,13 @@ def build(slug, preview=False):
 <meta name="theme-color" content="#F7F4EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/v8.css?v=1">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <style>:root{{--brand:{e(accent)}}}</style>
 </head>
 <body>
-<header class="top"><div class="wrap top-in"><a class="logo" href="https://digitalessence.io" aria-label="Digital Essence">digital essence</a>
+<header class="top"><div class="wrap top-in"><a class="logo" href="{SITE}">{AGENCY}</a>
 <a class="btn btn-sm btn-dark" href="{MEET}">Plan 15 minuten</a></div></header>
 <main>
 
@@ -139,7 +142,7 @@ def build(slug, preview=False):
 </section>
 
 <section class="sec note-sec"><div class="wrap"><div class="note">
-<div class="me">{avatar}<div><strong>Issey Kooijmans</strong><span>Digital Essence · Utrecht</span></div></div>
+<div class="me">{avatar}<div><strong>Issey Kooijmans</strong><span>{AGENCY} · Utrecht</span></div></div>
 <p class="note-txt">{e(d["noot"])}</p>
 {obs_html}
 <div class="cta-row"><a class="btn btn-dark" href="{MEET}">Plan 15 minuten met Issey</a><a class="btn btn-ghost" href="{wa}">Stuur een WhatsApp</a></div>
@@ -147,20 +150,20 @@ def build(slug, preview=False):
 
 <section class="sec" id="waarom"><div class="wrap">
 <p class="eyebrow">Waarom deze {tw.lower()}</p>
-<h2>Elke advertentie beantwoordt een <em>andere vraag</em> van een klant.</h2>
+<h2>Elke advertentie beantwoordt een andere vraag van een klant.</h2>
 <p class="lead">Niet iedereen koopt om dezelfde reden, en niet iedereen is meteen klaar om te kopen. Daarom testen we verschillende invalshoeken naast elkaar, van eerste blik tot bestelling. Wat het meest verkoopt, krijgt meer budget.</p>
 <ol class="why" role="list">{rows}</ol>
 </div></section>
 {f"""
 <section class="sec mails-sec" id="nieuwsbrief"><div class="wrap">
 <p class="eyebrow">Nieuwsbrieven</p>
-<h2>En zo ziet het eruit <em>in de inbox</em>.</h2>
+<h2>En zo ziet het eruit in de inbox.</h2>
 <div class="mails">{mail_html}</div>
 </div></section>""" if mail_html else ""}
 
 <section class="sec start-sec"><div class="wrap">
 <p class="eyebrow">Hoe we starten</p>
-<h2>Van dit voorbeeld naar <em>live</em>, zonder gedoe.</h2>
+<h2>Van dit voorbeeld naar live, zonder gedoe.</h2>
 <ol class="steps" role="list">
 <li><span>1</span><strong>15 minuten bellen</strong><p>We kijken samen of het past bij {e(merk)}. Geen verplichtingen.</p></li>
 <li><span>2</span><strong>Eerste ronde live</strong><p>Deze advertenties, bijgeschaafd met jullie feedback, en de eerste nieuwsbrief.</p></li>
@@ -170,14 +173,14 @@ def build(slug, preview=False):
 </div></section>
 
 <section class="sec end-sec" id="contact"><div class="wrap"><div class="end">
-<div class="me">{avatar}<div><strong>Issey Kooijmans</strong><span>Founder Digital Essence · Utrecht</span></div></div>
+<div class="me">{avatar}<div><strong>Issey Kooijmans</strong><span>Founder {AGENCY} · Utrecht</span></div></div>
 <h2>Zullen we 15 minuten bellen over {e(merk)}?</h2>
 <p class="lead">Kies zelf een moment. Liever eerst even appen of mailen kan natuurlijk ook.</p>
-<div class="cta-row"><a class="btn btn-yellow" href="{MEET}">Plan een videogesprek</a><a class="btn btn-wa" href="{wa}">WhatsApp</a><a class="btn btn-line" href="{mailto}">{MAIL}</a></div>
-<p class="small"><a href="tel:+31643003935">+31 6 43003935</a> · <a href="https://www.linkedin.com/in/isseyk">LinkedIn</a> · <a href="https://digitalessence.io">digitalessence.io</a></p>
+<div class="cta-row"><a class="btn btn-light" href="{MEET}">Plan een videogesprek</a><a class="btn btn-wa" href="{wa}">WhatsApp</a><a class="btn btn-line" href="{mailto}">{MAIL}</a></div>
+<p class="small"><a href="tel:+31643003935">+31 6 43003935</a> · <a href="https://www.linkedin.com/in/isseyk">LinkedIn</a> · <a href="{SITE}">{SITE_LABEL}</a></p>
 </div></div></section>
 </main>
-<footer class="foot"><div class="wrap"><p>Deze voorbeelden zijn gemaakt door Digital Essence, niet door of in opdracht van {e(merk)}. Foto's, namen, reviews en productinformatie zijn van {e(merk)} ({e(d["domein"])}) en alleen gebruikt om te laten zien wat er kan.{ai} Liever dat deze pagina verdwijnt? Mail <a href="mailto:{MAIL}">{MAIL}</a>, dan haal ik hem dezelfde dag offline.</p></div></footer>
+<footer class="foot"><div class="wrap"><p>Deze voorbeelden zijn gemaakt door {AGENCY}, niet door of in opdracht van {e(merk)}. Foto's, namen, reviews en productinformatie zijn van {e(merk)} ({e(d["domein"])}) en alleen gebruikt om te laten zien wat er kan.{ai} Liever dat deze pagina verdwijnt? Mail <a href="mailto:{MAIL}">{MAIL}</a>, dan haal ik hem dezelfde dag offline.</p></div></footer>
 
 <div class="dock" aria-hidden="true"><a class="btn btn-dark" href="{MEET}" tabindex="-1">Plan 15 minuten met Issey</a><a class="btn btn-wa btn-icon" href="{wa}" tabindex="-1" aria-label="WhatsApp">WA</a></div>
 
