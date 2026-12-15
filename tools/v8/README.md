@@ -8,7 +8,7 @@ Huisstijl: Soulful Agency (soulfulagency.com), zoals Issey vroeg op 15-12-2026. 
 
 In de hero staat een hand met telefoon (Issey's eigen beeld van de site, `assets/sa/hand-light.png`); `tools/v8/phone.py` plakt daar automatisch advertentie 1 in → `img/hand.webp`. Logo in inkt, knoppen wit of inkt (geen geel).
 
-Volgorde: hero, de advertenties (Instagram-kader; in de lightbox staat per advertentie de reden erbij), persoonlijke noot, de nieuwsbrieven in een nagebouwde Gmail-inbox met de enveloppen van soulfulagency.com (`assets/sa/envelopes.webp`) als intro, drie stappen met rekenvoorbeeld, afsluiter. De losse sectie "waarom deze advertenties" is weg (15-12, Issey: wordt niet gelezen).
+Volgorde: hero, de advertenties (één telefoon met Instagram-story-kader die blijft staan tijdens het scrollen; de advertenties schuiven erdoor, vorige en volgende half erachter, fase/titel/reden wisselen mee; zonder JavaScript de gewone rij kaarten), persoonlijke noot, de nieuwsbrieven in een nagebouwde Gmail-inbox met de enveloppen van soulfulagency.com (`assets/sa/envelopes.webp`) als intro, drie stappen met rekenvoorbeeld, afsluiter. De losse sectie "waarom deze advertenties" is weg (15-12, Issey: wordt niet gelezen).
 
 Werkwijze:
 1. Maak de advertenties, nieuwsbrieven en `brands/<slug>.json` precies zoals in `tools/v7/README.md` (stap 1 t/m 4, zelfde JSON-velden, `"v":7` of `"v":8`).

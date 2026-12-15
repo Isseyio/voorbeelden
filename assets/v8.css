@@ -76,6 +76,45 @@ h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
 .ph-cap{margin:12px 4px 0;font-size:15px;line-height:1.35}
 .ph-cap span{display:block;color:var(--muted);font-size:13.5px;margin-bottom:2px}
 
+/* meescrollende telefoon: één telefoon blijft staan, de advertenties schuiven erdoor; vorige en volgende half erachter */
+.js .phones,.js .nojs-hint,html:not(.js) .sc,html:not(.js) .sc-hint{display:none}
+.sc{--top:68px;--pw:min(56vw,calc((100svh - var(--top) - 230px) / 2.02),280px);position:relative;height:calc(100svh - var(--top) + (var(--n) - 1) * 62svh);margin-top:8px}
+.sc-stick{position:sticky;top:var(--top);height:calc(100svh - var(--top));display:flex;align-items:center;overflow:hidden}
+.sc-stage{width:100%;max-width:1160px;margin:0 auto;padding:0 var(--gut);display:grid;gap:18px;justify-items:center}
+.sc-stack{position:relative;order:-1;display:grid;place-items:center}
+.sc-card{position:absolute;top:50%;left:50%;width:calc(var(--pw) * .8);aspect-ratio:9/16;object-fit:cover;border-radius:16px;box-shadow:0 20px 40px -20px rgba(10,14,23,.45);opacity:0;transform:translate(-50%,-50%) scale(.6);transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s;z-index:1;pointer-events:none}
+.sc-card.prev{opacity:.42;transform:translate(calc(-50% - var(--pw) * .56),-50%) scale(.86) rotate(-5deg)}
+.sc-card.next{opacity:.42;transform:translate(calc(-50% + var(--pw) * .56),-50%) scale(.86) rotate(5deg)}
+.sc-phone{position:relative;z-index:2;display:block;width:var(--pw);padding:7px;border-radius:calc(var(--pw) * .16);background:#0B0B0C;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 40px 70px -30px rgba(10,14,23,.55);cursor:zoom-in}
+.sc-screen{display:flex;flex-direction:column;overflow:hidden;border-radius:calc(var(--pw) * .16 - 7px);background:#000;color:#fff;text-align:left}
+.sc-bars{display:flex;gap:3px;padding:10px 10px 0}
+.sc-bars i{flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+.sc-bars b{display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(var(--f,0))}
+.sc-ig{display:flex;align-items:center;gap:8px;padding:8px 10px 9px}
+.sc-ig .ph-av{width:26px;height:26px;font-size:11px;background:#fff;color:#0B0B0C;box-shadow:0 0 0 1.5px #000,0 0 0 3px #E1306C}
+.sc-ig .ph-name{font-size:12.5px;color:#fff}.sc-ig .ph-name small{color:rgba(255,255,255,.7);font-size:11px}
+.sc-view{display:block;aspect-ratio:9/16;overflow:hidden}
+.sc-strip{display:block;transform:translateY(calc(var(--p,0) * -100% / var(--n)));will-change:transform}
+.sc-strip img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.sc-cta{display:flex;justify-content:space-between;align-items:center;margin:8px;padding:9px 12px;border-radius:10px;background:#fff;color:#0B0B0C;font-size:13px;font-weight:500}
+.sc-copy{display:grid;width:100%;max-width:440px;text-align:center}
+.sc-cap{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .5s;pointer-events:none}
+.sc-cap.on{opacity:1;transform:none;pointer-events:auto}
+.sc-cap span{display:block;font-size:14px;color:var(--muted)}
+.sc-cap h3{margin-top:4px;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.035em;line-height:1.1}
+.sc-cap p{margin:8px 0 0;font-size:15.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sc-dots{grid-area:2/1;list-style:none;margin:14px 0 0;padding:0;display:flex;gap:6px;justify-content:center}
+.sc-dots button{display:block;width:8px;height:8px;border-radius:999px;background:rgba(11,11,12,.18);transition:width .3s,background .3s}
+.sc-dots .on button{width:24px;background:var(--ink)}
+@media (min-width:900px){
+  .sc{--pw:min(300px,calc((100svh - var(--top) - 60px) / 2.02))}
+  .sc-stage{grid-template-columns:minmax(0,420px) auto;justify-content:center;align-items:center;justify-items:start;gap:24px}
+  .sc-stack{order:0;padding:0 calc(var(--pw) * .62)}
+  .sc-copy{text-align:left;max-width:420px}
+  .sc-cap p{-webkit-line-clamp:5;font-size:17px}
+  .sc-dots{justify-content:flex-start;margin-top:22px}
+}
+
 /* persoonlijke noot */
 .me{display:inline-flex;align-items:center;gap:12px;text-align:left}
 .me strong{display:block;font-weight:500;font-size:15.5px}

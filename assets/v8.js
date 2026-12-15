@@ -2,6 +2,47 @@
 document.documentElement.classList.add('js');
 
 (() => {
+  // Advertenties: één telefoon blijft staan tijdens het scrollen; de advertenties schuiven erdoor (met even rust per advertentie),
+  // de vorige en volgende staan half erachter, en fase, titel en reden wisselen mee.
+  const sc = document.querySelector('.sc');
+  if (!sc) return;
+  const stick = sc.querySelector('.sc-stick'), phone = sc.querySelector('.sc-phone');
+  const cards = [...sc.querySelectorAll('.sc-card')], caps = [...sc.querySelectorAll('.sc-cap')];
+  const dots = [...sc.querySelectorAll('.sc-dots li')], bars = [...sc.querySelectorAll('.sc-bars b')];
+  const n = caps.length;
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  const top = () => parseFloat(getComputedStyle(stick).top) || 0;
+  let cur = -1;
+  const set = i => {
+    if (i === cur) return;
+    cur = i;
+    cards.forEach((c, k) => { c.classList.toggle('prev', k === i - 1); c.classList.toggle('next', k === i + 1); });
+    caps.forEach((c, k) => c.classList.toggle('on', k === i));
+    dots.forEach((d, k) => d.classList.toggle('on', k === i));
+    phone.dataset.i = i;
+  };
+  const update = () => {
+    const range = sc.offsetHeight - stick.offsetHeight;
+    const t = range > 0 ? clamp((top() - sc.getBoundingClientRect().top) / range, 0, 1) : 0;
+    const raw = t * (n - 1), i = Math.floor(raw), f = raw - i;
+    const p = raw >= n - 1 ? n - 1 : i + ease(clamp((f - .3) / .4, 0, 1));
+    sc.style.setProperty('--p', p.toFixed(4));
+    const s = t * n;
+    bars.forEach((b, k) => b.style.setProperty('--f', clamp(s - k, 0, 1).toFixed(3)));
+    set(Math.round(p));
+  };
+  dots.forEach((d, k) => d.querySelector('button').addEventListener('click', () => {
+    const range = sc.offsetHeight - stick.offsetHeight;
+    const y = sc.getBoundingClientRect().top + window.scrollY - top() + range * (k / Math.max(1, n - 1));
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }));
+  window.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+
+(() => {
   // Nieuwsbrieven: enveloppen en inbox komen binnen zodra de sectie in beeld is; tik op een mail om hem te openen.
   const sec = document.querySelector('.mails-sec'), gm = document.querySelector('.gm');
   if (!sec || !gm) return;
@@ -47,7 +88,7 @@ document.documentElement.classList.add('js');
 (() => {
   // Header-lijn en vaste knop onderin zodra de bezoeker voorbij de advertenties scrolt.
   const top = document.querySelector('.top'), dock = document.querySelector('.dock');
-  const phones = document.querySelector('.phones'), end = document.querySelector('.end-sec');
+  const phones = document.querySelector('#advertenties'), end = document.querySelector('.end-sec');
   let endVisible = false;
   if (end && 'IntersectionObserver' in window) {
     new IntersectionObserver(([en]) => { endVisible = en.isIntersecting; onScroll(); }).observe(end);

@@ -86,6 +86,22 @@ def build(slug, preview=False):
             f'<p class="ph-cap"><span>{lab}</span>{e(a["titel"])}</p></li>'
         )
 
+    sc_caps = "".join(
+        f'<div class="sc-cap" data-i="{i-1}"><span>{FASE[a["fase"]][1]} · {i} van {n}</span><h3>{e(a["titel"])}</h3><p>{e(a.get("waarom", ""))}</p></div>'
+        for i, a in enumerate(ads, 1)
+    )
+    sc_dots = "".join(f'<li><button type="button" data-i="{i}" aria-label="Advertentie {i+1}"></button></li>' for i in range(n))
+    sc_cards = "".join(
+        f'<img class="sc-card" data-i="{i-1}" src="img/ad{i}-s.jpg" width="540" height="960" alt="" loading="lazy" decoding="async">'
+        for i in range(1, n + 1)
+    )
+    sc_bars = "".join('<i><b></b></i>' for _ in range(n))
+    sc_imgs = "".join(
+        f'<img src="img/ad{i}-s.jpg" srcset="img/ad{i}-s.jpg 540w, img/ad{i}.jpg 1080w" sizes="300px" width="540" height="960" '
+        f'alt="Advertentie {i} voor {e(merk)}: {e(a.get("alt") or a["titel"])}" loading="{"eager" if i <= 2 else "lazy"}" decoding="async">'
+        for i, a in enumerate(ads, 1)
+    )
+
     gm_rows, gm_msgs = "", ""
     tijden = ["09:41", "08:12"]
     for k, m in enumerate(mails):
@@ -160,7 +176,21 @@ def build(slug, preview=False):
 
 <section class="sec" id="advertenties"><div class="wrap center">
 <h2>{tw} advertenties, elk met een eigen reden om te kopen.</h2>
-<p class="lead">Tik op een advertentie om hem groot te bekijken.</p>
+<p class="lead sc-hint">Scroll door de advertenties. Tik op de telefoon om hem groot te bekijken.</p>
+<p class="lead nojs-hint">Tik op een advertentie om hem groot te bekijken.</p>
+</div>
+<div class="sc" style="--n:{n}" aria-label="Advertenties voor {e(merk)}">
+<div class="sc-stick"><div class="sc-stage">
+<div class="sc-copy">{sc_caps}<ol class="sc-dots" role="list">{sc_dots}</ol></div>
+<div class="sc-stack">{sc_cards}
+<button class="sc-phone ph-btn" data-i="0" aria-label="Bekijk deze advertentie groot"><span class="sc-screen">
+<span class="sc-bars">{sc_bars}</span>
+<span class="sc-ig"><span class="ph-av">{ini}</span><span class="ph-name">{e(merk)}<small>Gesponsord</small></span></span>
+<span class="sc-view"><span class="sc-strip">{sc_imgs}</span></span>
+<span class="sc-cta">Meer informatie<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="m9 6 6 6-6 6-1.4-1.4 4.6-4.6-4.6-4.6z"/></svg></span>
+</span></button>
+</div>
+</div></div>
 </div>
 <ul class="phones" role="list" style="--n:{n}">{cards}</ul>
 </section>
