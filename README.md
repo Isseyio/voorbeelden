@@ -1,7 +1,7 @@
-# voorbeelden.digitalessence.io
+# voorbeelden.soulfulagency.com
 
 Per merk één statische voorbeeldpagina voor de cold outreach van Digital Essence (Issey Kooijmans).
-Gehost via GitHub Pages op voorbeelden.digitalessence.io (CNAME bij Hostnet → isseyio.github.io).
+Gehost via GitHub Pages op voorbeelden.soulfulagency.com (CNAME-record voorbeelden → isseyio.github.io; eerder voorbeelden.digitalessence.io via Hostnet, die oude links blijven doorsturen).
 
 ## Wie publiceert
 - Normaal publiceert de Outreach-app (Google Apps Script, v5+) de pagina's zelf: de productierun zet in de Leads-tab kolom "Pagina-data" (JSON met slug, teksten en Figma-nodes) en "Pagina-status" = "Wacht op publicatie"; de app haalt elke 5 minuten de beelden uit Figma (jpg) en zet ze met de GitHub-API in deze repo. Productieruns kunnen zelf niet pushen.
@@ -13,7 +13,7 @@ Gehost via GitHub Pages op voorbeelden.digitalessence.io (CNAME bij Hostnet → 
 3. Schrijf `brands/<slug>.json` (zie `brands/_voorbeeld.json`): accent = primaire merkkleur, per ad een titel + één zin waarom; `ai_sfeer: true` als er AI-sfeerbeelden in zitten (zet een regel in de footer).
 4. `python3 tools/build.py <slug>` → `<slug>/index.html`, `<slug>/img/*.webp`, `og.jpg`.
 5. Controleer de pagina (bv. Playwright-screenshot op iPhone-formaat via `python3 -m http.server`).
-6. `git fetch origin main && git rebase origin/main`, commit + push naar `main`. Link: `https://voorbeelden.digitalessence.io/<slug>/` → in de Sheet (kolom Deelbestand) en achter de zwarte knop "Bekijk de voorbeelden" in de mail.
+6. `git fetch origin main && git rebase origin/main`, commit + push naar `main`. Link: `https://voorbeelden.soulfulagency.com/<slug>/` → in de Sheet (kolom Deelbestand) en achter de zwarte knop "Bekijk de voorbeelden" in de mail.
 
 ## Regels
 - Pagina's zijn noindex en robots.txt blokkeert alles; de root toont geen merken.
