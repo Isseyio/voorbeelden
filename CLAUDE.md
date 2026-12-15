@@ -8,6 +8,8 @@ Gehost via GitHub Pages op voorbeelden.digitalessence.io (CNAME bij Hostnet → 
 - Handmatig (een sessie met push-rechten) kan ook, met het build-script hieronder.
 
 ## Nieuwe pagina handmatig toevoegen
+Huidige werkwijze: `tools/v8/README.md` (v8-pagina, vanaf 15-12-2026; advertenties en JSON zoals in `tools/v7/README.md`). De stappen hieronder zijn de oude v3-werkwijze. Al verstuurde pagina's niet opnieuw bouwen.
+
 1. Slug = `<merk-kort>-<5 willekeurige tekens>` (a-z, 2-9, geen 0/1/i/l/o), bv. `sevensocks-msrs6`. Niet te raden; nooit een lijst van merken publiceren.
 2. Exporteer uit Figma (download_assets, png, scale 2) de ads en de nieuwsbrief naar `<slug>/src/ad1.png … adN.png` en `<slug>/src/mail.png`. `src/` wordt niet gecommit.
 3. Schrijf `brands/<slug>.json` (zie `brands/_voorbeeld.json`): accent = primaire merkkleur, per ad een titel + één zin waarom; `ai_sfeer: true` als er AI-sfeerbeelden in zitten (zet een regel in de footer).
