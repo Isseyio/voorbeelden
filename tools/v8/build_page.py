@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "tools" / "v7"))
 sys.path.insert(0, str(ROOT / "tools" / "v8"))
 from phone import compose  # noqa: E402
 
-BASE = "https://voorbeelden.digitalessence.io"
+BASE = "https://" + (ROOT / "CNAME").read_text().strip()  # volgt het domein van de repo (CNAME)
 WA = "31643003935"
 MEET = "https://calendar.app.google/8tEMigygbhJpxmRa7"
 MAIL = "issey@soulfulagency.com"
