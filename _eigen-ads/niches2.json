@@ -292,5 +292,47 @@
    "ma_review": "Eindelijk een klem die blijft zitten.",
    "ma_static": "Nieuwe drop: Blush"
   }
+ },
+ "sportvoeding": {
+  "label": "sportvoedingmerk",
+  "shop": "sportvoedingwebshop",
+  "pill": "Voor sportvoeding- en eiwitmerken",
+  "mock": {
+   "brand": "KORVA",
+   "product": "Whey Isolaat Vanille 1 kg",
+   "price": 34,
+   "color": "#2F4A8A",
+   "img": "sportvoeding",
+   "em_welkom": "direct, met welke whey bij je doel past",
+   "em_naaankoop": "dag 5: zo haal je meer uit je shake",
+   "em_winback": "dag 28: je zak is bijna leeg",
+   "em_subject": "Welkom bij KORVA. Je 10% staat klaar",
+   "em_kop": "Welkom bij KORVA",
+   "em_tekst": "Eiwit zonder poespas, met een eerlijk etiket. Hier is 10% op je eerste bestelling.",
+   "ma_hook": "Mijn shake na elke training.",
+   "ma_review": "Lost goed op en smaakt niet chemisch.",
+   "ma_static": "Nieuw: Vanille Isolaat"
+  }
+ },
+ "posters": {
+  "label": "postermerk",
+  "shop": "posterwebshop",
+  "pill": "Voor merken in posters en prints",
+  "mock": {
+   "brand": "VELDE PRINTS",
+   "product": "Poster Grachtenpand 50×70",
+   "price": 29,
+   "color": "#B5563A",
+   "img": "posters",
+   "em_welkom": "direct, met de bestsellers per kamer",
+   "em_naaankoop": "dag 6: zo hang je je poster op",
+   "em_winback": "dag 60: nieuwe prints voor je muur",
+   "em_subject": "Welkom bij VELDE PRINTS. Je 10% staat klaar",
+   "em_kop": "Welkom bij VELDE PRINTS",
+   "em_tekst": "Prints van steden en architectuur, gedrukt op dik papier. Hier is 10% op je eerste bestelling.",
+   "ma_hook": "Mijn muur in één poster.",
+   "ma_review": "Het papier voelt echt dik en mooi.",
+   "ma_static": "Nieuwe print: Grachtenpand"
+  }
  }
 }

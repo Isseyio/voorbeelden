@@ -10,7 +10,7 @@
  "leadgen_tos_accepted": true,
  "figma_file_key": "o0quqGHg7GDxCZva57AMrO",
  "hosting_base": "https://voorbeelden.digitalessence.io/ma-k7w3q/",
- "laatste_ronde": 4,
+ "laatste_ronde": 5,
  "ads": [
   {
    "naam": "DE-R1-sieraden-EM",
@@ -186,7 +186,7 @@
    "image_hash": "",
    "ronde": 4,
    "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r4/DE-R4-tassen-EM.jpg",
-   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08)"
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08 en 2026-12-15)"
   },
   {
    "naam": "DE-R4-tassen-MA",
@@ -194,7 +194,7 @@
    "image_hash": "",
    "ronde": 4,
    "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r4/DE-R4-tassen-MA.jpg",
-   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08)"
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08 en 2026-12-15)"
   },
   {
    "naam": "DE-R4-tassen-AU",
@@ -202,7 +202,7 @@
    "image_hash": "",
    "ronde": 4,
    "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r4/DE-R4-tassen-AU.jpg",
-   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08)"
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08 en 2026-12-15)"
   },
   {
    "naam": "DE-R4-haaraccessoires-EM",
@@ -210,7 +210,7 @@
    "image_hash": "",
    "ronde": 4,
    "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r4/DE-R4-haaraccessoires-EM.jpg",
-   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08)"
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08 en 2026-12-15)"
   },
   {
    "naam": "DE-R4-haaraccessoires-MA",
@@ -218,7 +218,7 @@
    "image_hash": "",
    "ronde": 4,
    "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r4/DE-R4-haaraccessoires-MA.jpg",
-   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08)"
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08 en 2026-12-15)"
   },
   {
    "naam": "DE-R4-haaraccessoires-AU",
@@ -226,7 +226,55 @@
    "image_hash": "",
    "ronde": 4,
    "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r4/DE-R4-haaraccessoires-AU.jpg",
-   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08)"
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-08 en 2026-12-15)"
+  },
+  {
+   "naam": "DE-R5-sportvoeding-EM",
+   "ad_id": "",
+   "image_hash": "",
+   "ronde": 5,
+   "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r5/DE-R5-sportvoeding-EM.jpg",
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-15)"
+  },
+  {
+   "naam": "DE-R5-sportvoeding-MA",
+   "ad_id": "",
+   "image_hash": "",
+   "ronde": 5,
+   "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r5/DE-R5-sportvoeding-MA.jpg",
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-15)"
+  },
+  {
+   "naam": "DE-R5-sportvoeding-AU",
+   "ad_id": "",
+   "image_hash": "",
+   "ronde": 5,
+   "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r5/DE-R5-sportvoeding-AU.jpg",
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-15)"
+  },
+  {
+   "naam": "DE-R5-posters-EM",
+   "ad_id": "",
+   "image_hash": "",
+   "ronde": 5,
+   "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r5/DE-R5-posters-EM.jpg",
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-15)"
+  },
+  {
+   "naam": "DE-R5-posters-MA",
+   "ad_id": "",
+   "image_hash": "",
+   "ronde": 5,
+   "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r5/DE-R5-posters-MA.jpg",
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-15)"
+  },
+  {
+   "naam": "DE-R5-posters-AU",
+   "ad_id": "",
+   "image_hash": "",
+   "ronde": 5,
+   "image_url": "https://voorbeelden.digitalessence.io/ma-k7w3q/r5/DE-R5-posters-AU.jpg",
+   "status": "beeld in Figma + gehost; nog niet in Meta (geen toegang tot advertentieaccount op 2026-12-15)"
   }
  ],
  "privacy_url": "https://voorbeelden.digitalessence.io/privacy/",
@@ -273,6 +321,15 @@
     "haaraccessoires"
    ],
    "opmerking": "Meta-connector had geen toegang tot account 2478139192679405; beelden gehost, niet geüpload en geen ads aangemaakt."
+  },
+  "5": {
+   "datum": "2026-12-15",
+   "figma_page": "84:4",
+   "niches": [
+    "sportvoeding",
+    "posters"
+   ],
+   "opmerking": "Meta-connector had opnieuw geen toegang tot account 2478139192679405 (alleen 1266422126553435 en St. Luca zichtbaar); beelden gehost, niet geüpload, geen ads aangemaakt, geen optimalisatie mogelijk."
   }
  },
  "meta_achterstand": [
@@ -281,6 +338,12 @@
   "DE-R4-tassen-AU",
   "DE-R4-haaraccessoires-EM",
   "DE-R4-haaraccessoires-MA",
-  "DE-R4-haaraccessoires-AU"
+  "DE-R4-haaraccessoires-AU",
+  "DE-R5-sportvoeding-EM",
+  "DE-R5-sportvoeding-MA",
+  "DE-R5-sportvoeding-AU",
+  "DE-R5-posters-EM",
+  "DE-R5-posters-MA",
+  "DE-R5-posters-AU"
  ]
 }
