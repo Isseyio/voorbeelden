@@ -75,6 +75,16 @@ def build(slug, preview=False):
     intro = f"{tw} advertenties{extra}, gemaakt met jullie eigen foto's en productinformatie. Niets hiervan is gepubliceerd."
     ini = e(merk[:1].upper())
 
+    # Waarom advertenties (uit v7-JSON "waarom"): kop, tekst, drie cijfers en bron
+    w = d.get("waarom") or {}
+    why_html = ""
+    if w.get("stats"):
+        stats = "".join(f'<li><strong>{e(st["getal"])}</strong><span>{e(st["label"])}</span></li>' for st in w["stats"][:3])
+        bron = f'<p class="why-bron">{e(w["bron"])}</p>' if w.get("bron") else ""
+        why_html = (f'<section class="sec why-sec" id="waarom"><div class="wrap center">'
+                    f'<h2>{e(w["kop"])}</h2><p class="lead">{e(w["tekst"])}</p>'
+                    f'<ul class="why-stats" role="list">{stats}</ul>{bron}</div></section>')
+
     cards = ""
     for i, a in enumerate(ads, 1):
         _, lab, _ = FASE[a["fase"]]
@@ -153,7 +163,7 @@ def build(slug, preview=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v8.css?v=5">
+<link rel="stylesheet" href="../assets/v8.css?v=6">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -181,6 +191,8 @@ def build(slug, preview=False):
 <ul class="phones" role="list" style="--n:{n}">{cards}</ul>
 <div class="ph-nav"><button class="ph-prev" type="button" aria-label="Vorige advertentie"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m15 6-6 6 6 6 1.4-1.4-4.6-4.6 4.6-4.6z"/></svg></button><button class="ph-next" type="button" aria-label="Volgende advertentie"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="m9 6 6 6-6 6-1.4-1.4 4.6-4.6-4.6-4.6z"/></svg></button></div>
 </section>
+
+{why_html}
 
 <section class="sec wa-sec" id="bericht"><div class="wrap center">
 <p class="sv-kicker">Een berichtje van Issey</p>
@@ -210,6 +222,19 @@ def build(slug, preview=False):
 <li><span>2</span><strong>Eerste ronde live</strong><p>Deze advertenties, bijgeschaafd met jullie feedback, en de eerste nieuwsbrief.</p></li>
 <li><span>3</span><strong>Elke week beter</strong><p>Nieuwe invalshoeken testen, budget naar wat werkt en een korte update van wat we zien.</p></li>
 </ol>
+</div></section>
+
+<section class="sec week-sec" id="ritme"><div class="wrap center">
+<h2>Zo kan een week eruitzien.</h2>
+<p class="lead">Een voorbeeld, geen vast pakket. De kracht zit in het ritme: steeds nieuwe advertenties testen en de nieuwsbrief op een vast moment. Wat werkt, doen we vaker.</p>
+<ol class="wk" role="list">
+<li><span class="wk-day">Ma</span><strong>Nieuwe advertenties live</strong><p>Verschillende invalshoeken tegelijk testen.</p></li>
+<li><span class="wk-day">Di</span><strong>Meekijken</strong><p>Wat pakt de doelgroep op, wat niet?</p></li>
+<li><span class="wk-day">Wo</span><strong>Bijsturen</strong><p>Budget naar wat werkt, de rest eruit.</p></li>
+<li><span class="wk-day">Do</span><strong>Nieuwsbrief verstuurd</strong><p>Vast moment, zodat lezers erop gaan rekenen.</p></li>
+<li><span class="wk-day">Vr</span><strong>Korte update</strong><p>Wat werkte en wat we volgende week doen.</p></li>
+</ol>
+<ul class="wk-facts" role="list"><li><b>Advertenties</b> zoveel als bij jullie past</li><li><b>Nieuwsbrief</b> per week, of vaker als dat beter werkt</li><li><b>Flexibel</b> per week, per maand of per campagne</li></ul>
 </div></section>
 
 <section class="calc-sec"><div class="calc-slot"></div></section>
@@ -242,7 +267,7 @@ def build(slug, preview=False):
 <dialog class="lb" aria-label="Advertenties groot"><div class="lb-track">{slides}</div>
 <div class="lb-bar"><button class="lb-prev" aria-label="Vorige">‹</button><span class="lb-count"></span><button class="lb-next" aria-label="Volgende">›</button></div>
 <button class="lb-close" aria-label="Sluiten">✕</button></dialog>
-<script src="../assets/v8.js?v=5" defer></script>
+<script src="../assets/v8.js?v=6" defer></script>
 </body>
 </html>
 '''

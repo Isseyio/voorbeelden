@@ -205,3 +205,15 @@ document.documentElement.classList.add('js');
   const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { io.disconnect(); next(); } }, { threshold: .35 });
   io.observe(sec.querySelector('.wa') || sec);
 })();
+
+(() => {
+  // Waarom-cijfers en de week-tijdlijn komen binnen zodra ze in beeld zijn.
+  const wk = document.querySelector('.wk');
+  const fit = () => { if (wk && wk.lastElementChild) wk.style.setProperty('--wkb', (wk.lastElementChild.offsetHeight - 10) + 'px'); };
+  fit(); window.addEventListener('resize', fit);
+  const secs = document.querySelectorAll('.why-sec, .week-sec');
+  if (!secs.length) return;
+  if (!('IntersectionObserver' in window)) { secs.forEach(s => s.classList.add('in')); return; }
+  const io = new IntersectionObserver(ens => ens.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .35 });
+  secs.forEach(s => io.observe(s));
+})();

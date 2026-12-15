@@ -73,6 +73,45 @@ html:not(.js) .ph-nav{display:none}
 .me-photo{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
 .me-mono{display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:500;font-size:16px}
 
+/* waarom advertenties: drie cijfers, rustig met haarlijnen */
+.why-stats{list-style:none;margin:clamp(40px,5vw,64px) auto 0;padding:0;max-width:1080px;display:grid;text-align:left}
+.why-stats li{padding:22px 0;border-top:1px solid var(--line)}
+.why-stats li:last-child{border-bottom:1px solid var(--line)}
+.why-stats strong{display:block;white-space:nowrap;font-weight:400;font-size:clamp(38px,4.4vw,56px);line-height:1;letter-spacing:-.05em;color:var(--ink)}
+.why-stats span{display:block;margin-top:10px;font-size:15.5px;color:var(--muted);max-width:30ch}
+@media (min-width:800px){
+  .why-stats{grid-template-columns:repeat(3,1fr)}
+  .why-stats li,.why-stats li:last-child{border:0;padding:6px clamp(20px,3vw,40px)}
+  .why-stats li+li,.why-stats li+li:last-child{border-left:1px solid var(--line)}
+}
+.why-bron{margin:22px auto 0;font-size:12.5px;color:var(--muted)}
+.js .why-sec:not(.in) .why-stats li{opacity:0;transform:translateY(14px)}
+.why-stats li{transition:opacity .6s ease,transform .6s ease}
+.why-stats li:nth-child(2){transition-delay:.12s}.why-stats li:nth-child(3){transition-delay:.24s}
+
+/* ritme: een week als tijdlijn die zich vult */
+.wk{list-style:none;margin:clamp(40px,5vw,64px) auto 0;padding:0;max-width:1080px;display:grid;gap:26px;position:relative;text-align:left}
+.wk::before,.wk::after{content:"";position:absolute;left:5px;top:8px;bottom:var(--wkb,8px);width:2px;background:var(--line);border-radius:2px}
+.wk::after{background:var(--ink);transform-origin:top;transform:scaleY(var(--wf,1));transition:transform 1.8s cubic-bezier(.4,0,.2,1)}
+.wk li{position:relative;padding-left:34px}
+.wk li::before{content:"";position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--ink);z-index:1;transition:background .3s ease}
+.wk-day{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
+.wk strong{display:block;font-weight:500;font-size:18px;letter-spacing:-.025em}
+.wk p{margin:4px 0 0;font-size:15px;color:var(--muted);max-width:26ch}
+.js .week-sec:not(.in) .wk{--wf:0}
+.js .week-sec:not(.in) .wk li::before{background:#fff;box-shadow:0 0 0 2px #D5D7DE}
+.wk li::before{background:var(--ink);transition:background .3s ease,box-shadow .3s ease}
+.wk li:nth-child(2)::before{transition-delay:.35s}.wk li:nth-child(3)::before{transition-delay:.7s}.wk li:nth-child(4)::before{transition-delay:1.05s}.wk li:nth-child(5)::before{transition-delay:1.4s}
+@media (min-width:800px){
+  .wk{grid-template-columns:repeat(5,1fr);gap:20px}
+  .wk::before,.wk::after{left:6px;right:6px;top:5px;bottom:auto;width:auto;height:2px}
+  .wk::after{transform-origin:left;transform:scaleX(var(--wf,1))}
+  .wk li{padding:34px 0 0}
+  .wk li::before{top:0}
+}
+.wk-facts{list-style:none;margin:clamp(36px,4vw,52px) auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font-size:15px;color:var(--muted)}
+.wk-facts b{font-weight:500;color:var(--text);margin-right:4px}
+
 /* berichtje van Issey als nagebouwde WhatsApp-chat */
 .wa{max-width:420px;margin:22px auto 0;border-radius:28px;overflow:hidden;text-align:left;background:#EFEAE2;
   background-image:radial-gradient(rgba(0,0,0,.045) 1px,transparent 1.4px);background-size:16px 16px;
