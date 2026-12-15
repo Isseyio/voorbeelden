@@ -43,6 +43,43 @@ document.documentElement.classList.add('js');
 })();
 
 (() => {
+  // Afsluiter: kleine kaart (hand met telefoon) tussen "Zullen we" en "30 minuten bellen?", die bij het scrollen uitgroeit tot de hele kaart.
+  const zm = document.querySelector('.zm');
+  if (!zm) return;
+  const stick = zm.querySelector('.zm-stick'), card = zm.querySelector('.end'), hand = zm.querySelector('.end-hand');
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const ease = t => 1 - Math.pow(1 - t, 3);
+  const update = () => {
+    const range = zm.offsetHeight - stick.offsetHeight;
+    const top = parseFloat(getComputedStyle(stick).top) || 0;
+    const t = range > 0 ? clamp((top - zm.getBoundingClientRect().top) / range, 0, 1) : 1;
+    const e = ease(clamp(t / .7, 0, 1)), k = 1 - e;
+    const W = card.offsetWidth, H = card.offsetHeight, cardTop = card.offsetTop, S = stick.offsetHeight;
+    const pad = Math.min(32, W * .06);
+    const wl = Math.max(0, hand.offsetLeft - pad), wr = Math.min(W, hand.offsetLeft + hand.offsetWidth + pad);
+    const wt = Math.max(0, hand.offsetTop - pad * 1.6), wb = H;
+    const dy = (S / 2 - (cardTop + (wt + wb) / 2)) * k;
+    const dx = (W / 2 - (wl + wr) / 2) * k;
+    const st = card.style;
+    st.setProperty('--dx', dx.toFixed(1) + 'px');
+    st.setProperty('--ct', (wt * k).toFixed(1) + 'px');
+    st.setProperty('--cr', ((W - wr) * k).toFixed(1) + 'px');
+    st.setProperty('--cb', '0px');
+    st.setProperty('--cl', (wl * k).toFixed(1) + 'px');
+    st.setProperty('--dy', dy.toFixed(1) + 'px');
+    st.setProperty('--c', clamp((t - .6) / .3, 0, 1).toFixed(3));
+    const winTop = cardTop + dy + wt * k, winBot = cardTop + dy + H;
+    zm.style.setProperty('--wt', (winTop - 14) + 'px');
+    zm.style.setProperty('--wb', (winBot + 14) + 'px');
+    zm.style.setProperty('--w', clamp(1 - e * 2.2, 0, 1).toFixed(3));
+  };
+  window.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  update();
+})();
+
+(() => {
   // Nieuwsbrieven: enveloppen en inbox komen binnen zodra de sectie in beeld is; tik op een mail om hem te openen.
   const sec = document.querySelector('.mails-sec'), gm = document.querySelector('.gm');
   if (!sec || !gm) return;

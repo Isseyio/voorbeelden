@@ -119,7 +119,7 @@ def build(slug, preview=False):
             f'<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg></button>'
             f'<h3>{e(m["onderwerp"])}</h3></div>'
             f'<div class="gm-sender">{av}<div><b>{e(merk)}</b><span>aan mij</span></div><span class="gm-time">{tijden[k % 2]}</span></div>'
-            f'<div class="gm-mail"><img src="img/{f}" width="1200" alt="Voorbeeldnieuwsbrief voor {e(merk)}: {e(m["onderwerp"])}" loading="lazy" decoding="async"></div></article>'
+            f'<div class="gm-mail"><img src="img/{f}" width="{Image.open(ROOT / slug / "img" / f).width}" height="{Image.open(ROOT / slug / "img" / f).height}" alt="Voorbeeldnieuwsbrief voor {e(merk)}: {e(m["onderwerp"])}" loading="lazy" decoding="async"></div></article>'
         )
     n_mail = gm_rows.count('class="gm-row"')
     gm_side = "".join(
@@ -169,7 +169,7 @@ def build(slug, preview=False):
 <p class="for">Voor {e(merk)}, van Issey Kooijmans</p>
 <h1>{e(kop)}</h1>
 <p class="lead">{e(intro)}</p>
-<div class="cta-row"><a class="btn btn-white" href="{MEET}">Plan 15 minuten</a><a class="btn btn-glass" href="#advertenties">Bekijk de advertenties</a></div>
+<div class="cta-row"><a class="btn btn-white" href="{MEET}">Plan 30 minuten</a><a class="btn btn-glass" href="#advertenties">Bekijk de advertenties</a></div>
 </div>
 <button class="hero-phone ph-btn" data-i="0" aria-label="Bekijk advertentie 1 groot"><img src="img/hand.webp" width="850" height="1236" alt="Advertentie 1 voor {e(merk)} op een telefoon" decoding="async" fetchpriority="high"></button>
 </div></section>
@@ -216,25 +216,33 @@ def build(slug, preview=False):
 <section class="sec start-sec"><div class="wrap">
 <h2 class="center">Van dit voorbeeld naar live, zonder gedoe.</h2>
 <ol class="steps" role="list">
-<li><span>1</span><strong>15 minuten bellen</strong><p>We kijken samen of het past bij {e(merk)}. Geen verplichtingen.</p></li>
+<li><span>1</span><strong>30 minuten bellen</strong><p>We kijken samen of het past bij {e(merk)}. Geen verplichtingen.</p></li>
 <li><span>2</span><strong>Eerste ronde live</strong><p>Deze advertenties, bijgeschaafd met jullie feedback, en de eerste nieuwsbrief.</p></li>
 <li><span>3</span><strong>Elke week beter</strong><p>Nieuwe invalshoeken testen, budget naar wat werkt en een korte update van wat we zien.</p></li>
 </ol>
 <div class="calc-slot"></div>
 </div></section>
 
-<section class="end-sec" id="contact"><div class="end">
-<h2>Zullen we 15 minuten bellen over {e(merk)}?</h2>
+<section class="end-sec" id="contact"><div class="zm"><div class="zm-stick">
+<p class="zm-word zm-top" aria-hidden="true">Zullen we</p>
+<div class="end">
+<div class="end-copy">
+<p class="for">Voor {e(merk)}, van Issey Kooijmans</p>
+<h2>Zullen we 30 minuten bellen over {e(merk)}?</h2>
 <p class="lead">Kies zelf een moment. Liever eerst appen of mailen kan ook.</p>
-<div class="cta-row center"><a class="btn btn-white" href="{MEET}">Plan een gesprek</a><a class="btn btn-glass" href="{wa}">WhatsApp</a></div>
+<div class="cta-row"><a class="btn btn-white" href="{MEET}">Plan een gesprek</a><a class="btn btn-glass" href="{wa}">WhatsApp</a></div>
 <p class="small"><a href="{mailto}">{MAIL}</a> · <a href="tel:+31643003935">+31 6 43003935</a></p>
 </div>
+<img class="end-hand" src="img/hand.webp" width="850" height="1236" alt="" loading="lazy" decoding="async">
+</div>
+<p class="zm-word zm-bot" aria-hidden="true">30 minuten bellen?</p>
+</div></div>
 <footer class="foot"><p>Deze voorbeelden zijn gemaakt door {AGENCY}, niet door of in opdracht van {e(merk)}. Foto's, namen, reviews en productinformatie zijn van {e(merk)} ({e(d["domein"])}) en alleen gebruikt om te laten zien wat er kan.{ai} Liever dat deze pagina verdwijnt? Mail <a href="mailto:{MAIL}">{MAIL}</a>, dan haal ik hem dezelfde dag offline.</p>
 <p>{AGENCY}. Onderdeel van Digital Essence · KVK 86724363</p></footer>
 </section>
 </main>
 
-<div class="dock" aria-hidden="true"><a class="btn btn-white" href="{MEET}" tabindex="-1">Plan 15 minuten met Issey</a><a class="btn btn-wa btn-icon" href="{wa}" tabindex="-1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a></div>
+<div class="dock" aria-hidden="true"><a class="btn btn-white" href="{MEET}" tabindex="-1">Plan 30 minuten met Issey</a><a class="btn btn-wa btn-icon" href="{wa}" tabindex="-1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a></div>
 
 <dialog class="lb" aria-label="Advertenties groot"><div class="lb-track">{slides}</div>
 <div class="lb-bar"><button class="lb-prev" aria-label="Vorige">‹</button><span class="lb-count"></span><button class="lb-next" aria-label="Volgende">›</button></div>
