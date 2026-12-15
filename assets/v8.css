@@ -44,21 +44,7 @@ h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
 .top-in{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{font-size:27px;font-weight:500;letter-spacing:-.05em;text-decoration:none;color:var(--ink)}
 
-/* hero: donkere kaart met hand en telefoon */
-.hero{padding:8px var(--gut) 0;max-width:1240px;margin:0 auto}
-.hero-card{position:relative;overflow:hidden;border-radius:var(--r);color:#fff;
-  background:radial-gradient(120% 90% at 85% 100%,#1D2A55 0%,rgba(29,42,85,0) 60%),radial-gradient(80% 60% at 0% 0%,#151B33 0%,rgba(21,27,51,0) 70%),var(--night);
-  padding:clamp(36px,6vw,72px) clamp(22px,5vw,64px) 0;display:grid;gap:8px}
 .for{margin:0 0 18px;color:var(--muted-d);font-size:15px}
-.hero h1{color:#fff}
-.hero .lead{color:var(--muted-d)}
-.hero-phone{display:block;width:min(78%,360px);margin:28px auto -2px;cursor:zoom-in}
-.hero-phone img{width:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
-@media (min-width:900px){
-  .hero-card{grid-template-columns:1.15fr .85fr;align-items:end;min-height:620px}
-  .hero-copy{align-self:center;padding-bottom:clamp(36px,6vw,72px)}
-  .hero-phone{width:100%;max-width:400px;margin:0 0 -2px auto}
-}
 
 /* advertenties in Instagram-kader */
 .phones{list-style:none;margin:clamp(36px,4vw,56px) 0 0;padding:6px var(--gut) 12px;display:grid;grid-auto-flow:column;grid-auto-columns:min(64vw,260px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--gut);scrollbar-width:none}
@@ -121,9 +107,34 @@ h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
 .me div span{display:block;font-size:14px;color:var(--muted)}
 .me-photo{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
 .me-mono{display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:500;font-size:16px}
-.note-txt{margin:28px auto 0;font-size:clamp(23px,3vw,34px);line-height:1.22;letter-spacing:-.035em;max-width:30ch}
-.seen{margin:26px auto 0;max-width:56ch;color:var(--muted);font-size:17px}
-.seen b{color:var(--text);font-weight:500}
+
+/* berichtje van Issey als nagebouwde WhatsApp-chat */
+.wa{max-width:420px;margin:22px auto 0;border-radius:28px;overflow:hidden;text-align:left;background:#EFEAE2;
+  background-image:radial-gradient(rgba(0,0,0,.045) 1px,transparent 1.4px);background-size:16px 16px;
+  box-shadow:0 30px 60px -30px rgba(10,14,23,.35),0 0 0 1px rgba(10,14,23,.06);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Figtree,sans-serif}
+.wa-top{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#F6F6F6;border-bottom:1px solid rgba(0,0,0,.06)}
+.wa-top svg{width:20px;height:20px;color:#54656F;flex:none}
+.wa-av{width:38px;height:38px;font-size:13px}
+.wa-top b{display:block;font-weight:600;font-size:16px;color:#111B21;line-height:1.2}
+.wa-status{display:block;font-size:13px;color:#667781}
+.wa-body{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 12px 16px;min-height:120px}
+.wa-day{display:none}
+.wa-msg{position:relative;margin:0;max-width:86%;background:#fff;border-radius:10px;padding:7px 10px 8px;font-size:15.5px;line-height:1.38;color:#111B21;
+  box-shadow:0 1px .5px rgba(11,20,26,.13);animation:wa-in .32s cubic-bezier(.2,.8,.2,1) both}
+.wa-first{border-top-left-radius:2px;margin-top:4px}
+.wa-msg time{float:right;margin:8px 0 -4px 12px;font-size:11px;color:#667781;line-height:1}
+.wa-typing{display:none;gap:4px;background:#fff;border-radius:10px;padding:12px 14px;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.wa-typing i{width:7px;height:7px;border-radius:50%;background:#8696A0;animation:wa-dot 1.2s infinite}
+.wa-typing i:nth-child(2){animation-delay:.15s}.wa-typing i:nth-child(3){animation-delay:.3s}
+.wa-sec.typing .wa-typing{display:flex}
+.js .wa-sec .wa-msg:not(.show){display:none}
+.wa-input{display:flex;align-items:center;gap:8px;padding:8px 10px 10px;background:#F0F2F5;text-decoration:none}
+.wa-input span:first-child{flex:1;background:#fff;border-radius:22px;padding:11px 16px;font-size:15px;color:#667781}
+.wa-send{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#00A884;color:#fff;flex:none}
+.wa-send svg{width:20px;height:20px}
+@keyframes wa-in{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes wa-dot{0%,60%,100%{opacity:.35;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.wa-msg{animation:none}}
 
 /* nieuwsbrieven: enveloppen als intro, daarna een nagebouwde Gmail-inbox */
 .mails-sec .wrap.center{position:relative}
@@ -222,7 +233,7 @@ h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
 .js .zm{position:relative;height:calc(100svh - 68px + 130svh)}
 .js .zm-stick{position:sticky;top:68px;height:calc(100svh - 68px);overflow:hidden}
 .js .end{--H:calc(100svh - 68px - 24px);position:absolute;left:0;right:0;top:12px;height:var(--H);
-  clip-path:inset(var(--ct,0) var(--cr,0) var(--cb,0) var(--cl,0) round var(--r));transform:translate(var(--dx,0),var(--dy,0));will-change:clip-path,transform}
+  clip-path:inset(var(--ct,0) var(--cr,0) var(--cb,0) var(--cl,0) round var(--zr,var(--r)));transform:translate(var(--dx,0),var(--dy,0));will-change:clip-path,transform}
 .js .end-copy{opacity:var(--c,1);transform:translateY(calc((1 - var(--c,1)) * 24px))}
 .js .end-hand{position:absolute;bottom:-2px;left:50%;width:calc(var(--H) * .31);margin:0 0 0 calc(var(--H) * -.155)}
 .js .zm-word{display:block;position:absolute;left:0;right:0;z-index:3;margin:0;text-align:center;font-size:clamp(34px,9vw,88px);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--ink);opacity:var(--w,1);pointer-events:none}
@@ -232,6 +243,11 @@ h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
   .js .end-hand{left:auto;right:7%;width:calc(var(--H) * .4);margin:0}
   .js .end-copy{padding-top:0;position:absolute;top:50%;transform:translateY(calc(-50% + (1 - var(--c,1)) * 24px))}
 }
+/* hero: dezelfde inzoom als de afsluiter, maar over de volle breedte */
+.hero-sec .end{margin-top:8px}
+.hero-card h1{color:#fff}
+.js .zm-hero{height:calc(100svh - 68px + 110svh)}
+.js .zm-hero .end{--H:calc(100svh - 68px);width:100%;max-width:none;top:0;border-radius:0}
 .foot{padding:28px clamp(8px,2vw,24px) calc(28px + env(safe-area-inset-bottom));font-size:13px;line-height:1.55;color:var(--muted)}
 .foot p{margin:0 0 10px;max-width:90ch}
 @media (max-width:799px){.foot{padding-bottom:110px}}

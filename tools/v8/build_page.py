@@ -2,7 +2,7 @@
 """v8-voorbeeldpagina (12-2026) in de huisstijl van Soulful Agency (soulfulagency.com).
 
 Kort en beeld-eerst: een hand met telefoon met hun eigen advertentie bovenaan, de advertenties,
-een persoonlijke noot van Issey, de nieuwsbrieven in een nagebouwde Gmail-inbox (met de enveloppen van soulfulagency.com als intro),
+een persoonlijke noot van Issey als WhatsApp-chat, de nieuwsbrieven in een nagebouwde Gmail-inbox (met de enveloppen van soulfulagency.com als intro),
 hoe we starten en één afspraak-knop.
 Stijl: Care Sans-achtig schreefloos (Figtree als webfont), inkt/wit, gele en blauwe knoppen,
 geen schreefletters, geen hoofdletters, geen badges.
@@ -13,7 +13,7 @@ Invoer:   brands/<slug>.json in het v7-formaat (zie tools/v7/README.md). Optione
 Uitvoer:  <slug>/index.html (of <slug>/v8.html met --preview, niet committen) en <slug>/img/
           (o.a. hand.webp: hand met telefoon en advertentie 1, gemaakt met tools/v8/phone.py).
 """
-import html, json, sys
+import html, json, re, sys
 from pathlib import Path
 from urllib.parse import quote
 
@@ -135,9 +135,22 @@ def build(slug, preview=False):
     obs = d.get("funnel_obs", "")
     if obs.lower().startswith("wat ik zag:"):
         obs = obs[11:].strip()
-    obs_html = f'<p class="seen"><b>Wat me opviel.</b> {e(cap(obs))}</p>' if obs else ""
+    def chunks(text, maxlen=150):
+        out, cur = [], ""
+        for zin in re.split(r"(?<=[.!?])\s+", text.strip()):
+            if cur and len(cur) + len(zin) + 1 > maxlen:
+                out.append(cur)
+                cur = zin
+            else:
+                cur = f"{cur} {zin}".strip()
+        return out + ([cur] if cur else [])
+    berichten = chunks(d["noot"]) + (chunks("Wat me opviel: " + obs[:1].lower() + obs[1:]) if obs else [])
+    tijden_wa = ["09:38", "09:38", "09:39", "09:39", "09:40", "09:40", "09:41", "09:41"]
+    wa_bubbles = "".join(
+        f'<p class="wa-msg{" wa-first" if k == 0 else ""}">{e(t)}<time>{tijden_wa[min(k, 7)]}</time></p>' for k, t in enumerate(berichten)
+    )
     ai = (" Sommige sfeerbeelden zijn deels met AI gemaakt; de producten zijn jullie eigen productfoto's." if d.get("ai_sfeer") else "")
-    avatar = '<span class="me-photo me-mono" aria-hidden="true">IK</span>'
+    avatar = '<span class="me-photo me-mono wa-av" aria-hidden="true">IK</span>'
     page = f'''<!doctype html>
 <html lang="nl">
 <head>
@@ -156,7 +169,7 @@ def build(slug, preview=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v8.css?v=3">
+<link rel="stylesheet" href="../assets/v8.css?v=4">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -164,15 +177,18 @@ def build(slug, preview=False):
 <a class="btn btn-sm btn-ink" href="{MEET}">Plan een gesprek</a></div></header>
 <main>
 
-<section class="hero"><div class="hero-card">
-<div class="hero-copy">
+<section class="hero-sec"><div class="zm zm-hero" data-full="1"><div class="zm-stick">
+<p class="zm-word zm-top" aria-hidden="true">{tw} advertenties</p>
+<div class="end hero-card">
+<div class="end-copy">
 <p class="for">Voor {e(merk)}, van Issey Kooijmans</p>
 <h1>{e(kop)}</h1>
 <p class="lead">{e(intro)}</p>
-<div class="cta-row"><a class="btn btn-white" href="{MEET}">Plan 30 minuten</a><a class="btn btn-glass" href="#advertenties">Bekijk de advertenties</a></div>
 </div>
-<button class="hero-phone ph-btn" data-i="0" aria-label="Bekijk advertentie 1 groot"><img src="img/hand.webp" width="850" height="1236" alt="Advertentie 1 voor {e(merk)} op een telefoon" decoding="async" fetchpriority="high"></button>
-</div></section>
+<img class="end-hand" src="img/hand.webp" width="850" height="1236" alt="Advertentie 1 voor {e(merk)} op een telefoon" decoding="async" fetchpriority="high">
+</div>
+<p class="zm-word zm-bot" aria-hidden="true">voor {e(merk)}.</p>
+</div></div></section>
 
 <section class="sec" id="advertenties"><div class="wrap center">
 <h2>{tw} advertenties, elk met een eigen reden om te kopen.</h2>
@@ -195,10 +211,13 @@ def build(slug, preview=False):
 <ul class="phones" role="list" style="--n:{n}">{cards}</ul>
 </section>
 
-<section class="sec note-sec"><div class="wrap narrow center">
-<div class="me">{avatar}<div><strong>Issey Kooijmans</strong><span>{AGENCY} · Utrecht</span></div></div>
-<p class="note-txt">{e(d["noot"])}</p>
-{obs_html}
+<section class="sec wa-sec" id="bericht"><div class="wrap center">
+<p class="sv-kicker">Een berichtje van Issey</p>
+<div class="wa" aria-label="Bericht van Issey Kooijmans">
+<div class="wa-top"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg>{avatar}<div><b>Issey Kooijmans</b><span class="wa-status">online</span></div></div>
+<div class="wa-body"><p class="wa-day">Vandaag</p>{wa_bubbles}<div class="wa-typing" aria-hidden="true"><i></i><i></i><i></i></div></div>
+<a class="wa-input" href="{wa}"><span>Stuur Issey een bericht</span><span class="wa-send"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg></span></a>
+</div>
 </div></section>
 
 {f"""<section class="sec mails-sec" id="nieuwsbrief"><div class="wrap center">
@@ -254,7 +273,7 @@ def build(slug, preview=False):
 <dialog class="lb" aria-label="Advertenties groot"><div class="lb-track">{slides}</div>
 <div class="lb-bar"><button class="lb-prev" aria-label="Vorige">‹</button><span class="lb-count"></span><button class="lb-next" aria-label="Volgende">›</button></div>
 <button class="lb-close" aria-label="Sluiten">✕</button></dialog>
-<script src="../assets/v8.js?v=3" defer></script>
+<script src="../assets/v8.js?v=4" defer></script>
 </body>
 </html>
 '''

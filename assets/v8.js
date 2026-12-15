@@ -53,8 +53,9 @@ document.documentElement.classList.add('js');
 
 (() => {
   // Afsluiter: kleine kaart (hand met telefoon) tussen "Zullen we" en "30 minuten bellen?", die bij het scrollen uitgroeit tot de hele kaart.
-  const zm = document.querySelector('.zm');
-  if (!zm) return;
+  // De hero (data-full) doet hetzelfde, maar groeit uit tot de volle breedte zonder ronde hoeken.
+  document.querySelectorAll('.zm').forEach(zm => {
+  const full = zm.dataset.full === '1';
   const stick = zm.querySelector('.zm-stick'), card = zm.querySelector('.end'), hand = zm.querySelector('.end-hand');
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const ease = t => 1 - Math.pow(1 - t, 3);
@@ -77,6 +78,7 @@ document.documentElement.classList.add('js');
     st.setProperty('--cl', (wl * k).toFixed(1) + 'px');
     st.setProperty('--dy', dy.toFixed(1) + 'px');
     st.setProperty('--c', clamp((t - .6) / .3, 0, 1).toFixed(3));
+    if (full) st.setProperty('--zr', (28 * k).toFixed(1) + 'px');
     const winTop = cardTop + dy + wt * k, winBot = cardTop + dy + H;
     zm.style.setProperty('--wt', (winTop - 14) + 'px');
     zm.style.setProperty('--wb', (winBot + 14) + 'px');
@@ -86,6 +88,7 @@ document.documentElement.classList.add('js');
   window.addEventListener('resize', update);
   window.addEventListener('load', update);
   update();
+  });
 })();
 
 (() => {
@@ -209,4 +212,23 @@ document.documentElement.classList.add('js');
   };
   $('calc-budget').addEventListener('input', update);
   update();
+})();
+
+(() => {
+  // WhatsApp-berichtjes van Issey komen een voor een binnen, met "typt..." ertussen.
+  const sec = document.querySelector('.wa-sec');
+  if (!sec) return;
+  const msgs = [...sec.querySelectorAll('.wa-msg')], status = sec.querySelector('.wa-status');
+  const all = () => { msgs.forEach(m => m.classList.add('show')); sec.classList.remove('typing'); if (status) status.textContent = 'online'; };
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { all(); return; }
+  let i = 0;
+  const next = () => {
+    if (i >= msgs.length) { sec.classList.remove('typing'); if (status) status.textContent = 'online'; return; }
+    sec.classList.add('typing'); if (status) status.textContent = 'typt...';
+    const m = msgs[i];
+    setTimeout(() => { sec.classList.remove('typing'); if (status) status.textContent = 'online'; m.classList.add('show'); i++; setTimeout(next, 250); },
+      700 + Math.min(m.textContent.length * 8, 900));
+  };
+  const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { io.disconnect(); next(); } }, { threshold: .35 });
+  io.observe(sec.querySelector('.wa') || sec);
 })();
