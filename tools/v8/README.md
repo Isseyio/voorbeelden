@@ -4,11 +4,15 @@ Standaard voor elke nieuwe voorbeeldpagina. Pagina's die al verstuurd zijn (v3, 
 
 Wat anders is dan v7: de advertenties staan meteen bovenaan (als gesponsorde Instagram-posts in telefoonframes), daarna de persoonlijke noot van Issey met "Wat me opviel", één lijst "waarom deze vijf" (de vraag van de klant per advertentie, in plaats van de aparte uitleg over invalshoeken en funnel), de nieuwsbrieven als inbox, drie stappen "Hoe we starten" met een klein rekenvoorbeeld, en een afspraak-knop in de header en vast onderin op mobiel. Op mobiel ongeveer half zo lang als v7.
 
+Huisstijl: Soulful Agency (soulfulagency.com), zoals Issey vroeg op 15-12-2026. Schreefloos (Care Sans VF als die geladen is, anders Figtree van Google Fonts), donkere kaarten met een binnenpaneel, pilknoppen in geel, wit en inkt, zachte blauwe vlakken. Geen schreefletters, geen tekst in hoofdletters, geen badges of labels met achtergrond. Logo "Soulful", afspraaklink https://calendar.app.google/8tEMigygbhJpxmRa7, mail issey@soulfulagency.com.
+
+Bovenaan en onderaan staat een hand met telefoon (Issey's eigen beelden van de site, `assets/sa/hand-light.png` en `hand-dark.png`). `tools/v8/phone.py` plakt daar automatisch advertentie 1 en de eerste nieuwsbrief in → `img/hand.webp` en `img/hand-mail.jpg`.
+
 Werkwijze:
 1. Maak de advertenties, nieuwsbrieven en `brands/<slug>.json` precies zoals in `tools/v7/README.md` (stap 1 t/m 4, zelfde JSON-velden, `"v":7` of `"v":8`).
 2. Optioneel in de JSON: `"kop_kort"`, een korte kop bovenaan (max. ±8 woorden). Zonder kop_kort: "Vijf advertenties voor <merk>, klaar om te testen."
    `funnel_obs` wordt het blok "Wat me opviel" (een begin "Wat ik zag:" valt weg). Het veld `waarom` (stats) gebruikt v8 niet.
-3. `python3 tools/v8/build_page.py <slug>` → `<slug>/index.html` en `<slug>/img/`. Met `--preview` schrijft hij `<slug>/v8.html` om te bekijken (staat in .gitignore).
+3. `python3 tools/v8/build_page.py <slug>` → `<slug>/index.html` en `<slug>/img/`. Met `--preview` schrijft hij `<slug>/v8.html` om te bekijken (staat in .gitignore). Let op: --preview maakt ook `img/hand.webp` en `img/hand-mail.jpg`; bij een al verstuurde pagina die twee weer weggooien.
 4. Controleer op iPhone-formaat (Playwright via `python3 -m http.server`), dan committen en pushen naar main zoals in v7.
 
 v8-pagina's laden alleen `assets/v8.css` en `assets/v8.js` (los van site.css/site.js, zodat oudere pagina's niet veranderen).
