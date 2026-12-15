@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /ma-k7w3q/
 Disallow: /
