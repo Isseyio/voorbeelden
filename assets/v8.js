@@ -1,45 +1,20 @@
-// v8-voorbeeldpagina's: foto van Issey, lightbox, Gmail-inbox met nieuwsbrieven, vaste knop onderin, rekenvoorbeeld.
+// v8-voorbeeldpagina's: foto van Issey, lightbox, Gmail-inbox met nieuwsbrieven, rekenvoorbeeld.
 document.documentElement.classList.add('js');
 
 (() => {
-  // Advertenties: één telefoon blijft staan tijdens het scrollen; de advertenties schuiven erdoor (met even rust per advertentie),
-  // de vorige en volgende staan half erachter, en fase, titel en reden wisselen mee.
-  const sc = document.querySelector('.sc');
-  if (!sc) return;
-  const stick = sc.querySelector('.sc-stick'), phone = sc.querySelector('.sc-phone');
-  const cards = [...sc.querySelectorAll('.sc-card')], caps = [...sc.querySelectorAll('.sc-cap')];
-  const dots = [...sc.querySelectorAll('.sc-dots li')], bars = [...sc.querySelectorAll('.sc-bars b')];
-  const n = caps.length;
-  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-  const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-  const top = () => parseFloat(getComputedStyle(stick).top) || 0;
-  let cur = -1;
-  const set = i => {
-    if (i === cur) return;
-    cur = i;
-    cards.forEach((c, k) => { c.classList.toggle('prev', k === i - 1); c.classList.toggle('next', k === i + 1); });
-    caps.forEach((c, k) => c.classList.toggle('on', k === i));
-    dots.forEach((d, k) => d.classList.toggle('on', k === i));
-    phone.dataset.i = i;
+  // Advertenties: horizontale rij om doorheen te swipen; pijltjes schuiven een advertentie verder.
+  const row = document.querySelector('.phones'), prev = document.querySelector('.ph-prev'), next = document.querySelector('.ph-next');
+  if (!row || !prev || !next) return;
+  const step = () => { const li = row.querySelector('.ph'); return li ? li.offsetWidth + parseFloat(getComputedStyle(row).columnGap || 18) : 300; };
+  const state = () => {
+    prev.disabled = row.scrollLeft < 4;
+    next.disabled = row.scrollLeft + row.clientWidth > row.scrollWidth - 4;
   };
-  const update = () => {
-    const range = sc.offsetHeight - stick.offsetHeight;
-    const t = range > 0 ? clamp((top() - sc.getBoundingClientRect().top) / range, 0, 1) : 0;
-    const raw = t * (n - 1), i = Math.floor(raw), f = raw - i;
-    const p = raw >= n - 1 ? n - 1 : i + ease(clamp((f - .3) / .4, 0, 1));
-    sc.style.setProperty('--p', p.toFixed(4));
-    const s = t * n;
-    bars.forEach((b, k) => b.style.setProperty('--f', clamp(s - k, 0, 1).toFixed(3)));
-    set(Math.round(p));
-  };
-  dots.forEach((d, k) => d.querySelector('button').addEventListener('click', () => {
-    const range = sc.offsetHeight - stick.offsetHeight;
-    const y = sc.getBoundingClientRect().top + window.scrollY - top() + range * (k / Math.max(1, n - 1));
-    window.scrollTo({ top: y, behavior: 'smooth' });
-  }));
-  window.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-  window.addEventListener('resize', update);
-  update();
+  prev.addEventListener('click', () => row.scrollBy({ left: -step(), behavior: 'smooth' }));
+  next.addEventListener('click', () => row.scrollBy({ left: step(), behavior: 'smooth' }));
+  row.addEventListener('scroll', () => requestAnimationFrame(state), { passive: true });
+  window.addEventListener('resize', state);
+  state();
 })();
 
 (() => {
@@ -56,7 +31,9 @@ document.documentElement.classList.add('js');
   // De hero (data-full) doet hetzelfde, maar groeit uit tot de volle breedte zonder ronde hoeken.
   document.querySelectorAll('.zm').forEach(zm => {
   const full = zm.dataset.full === '1';
-  const stick = zm.querySelector('.zm-stick'), card = zm.querySelector('.end'), hand = zm.querySelector('.end-hand');
+  const stick = zm.querySelector('.zm-stick'), card = zm.querySelector('.end');
+  const target = card.querySelector('[data-zm-target]'), hand = zm.querySelector('.end-hand');
+  if (!target && !hand) return;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const ease = t => 1 - Math.pow(1 - t, 3);
   const update = () => {
@@ -65,21 +42,29 @@ document.documentElement.classList.add('js');
     const t = range > 0 ? clamp((top - zm.getBoundingClientRect().top) / range, 0, 1) : 1;
     const e = ease(clamp(t / .7, 0, 1)), k = 1 - e;
     const W = card.offsetWidth, H = card.offsetHeight, cardTop = card.offsetTop, S = stick.offsetHeight;
-    const pad = Math.min(32, W * .06);
-    const wl = Math.max(0, hand.offsetLeft - pad), wr = Math.min(W, hand.offsetLeft + hand.offsetWidth + pad);
-    const wt = Math.max(0, hand.offsetTop - pad * 1.6), wb = H;
+    let wl, wr, wt, wb;
+    if (target) {
+      // Kleine kaart rond de knoppen (afsluiter zonder hand)
+      const cr = card.getBoundingClientRect(), r = target.getBoundingClientRect(), pad = Math.min(28, W * .06);
+      wl = Math.max(0, r.left - cr.left - pad); wr = Math.min(W, r.right - cr.left + pad);
+      wt = Math.max(0, r.top - cr.top - pad); wb = Math.min(H, r.bottom - cr.top + pad);
+    } else {
+      const pad = Math.min(32, W * .06);
+      wl = Math.max(0, hand.offsetLeft - pad); wr = Math.min(W, hand.offsetLeft + hand.offsetWidth + pad);
+      wt = Math.max(0, hand.offsetTop - pad * 1.6); wb = H;
+    }
     const dy = (S / 2 - (cardTop + (wt + wb) / 2)) * k;
     const dx = (W / 2 - (wl + wr) / 2) * k;
     const st = card.style;
     st.setProperty('--dx', dx.toFixed(1) + 'px');
     st.setProperty('--ct', (wt * k).toFixed(1) + 'px');
     st.setProperty('--cr', ((W - wr) * k).toFixed(1) + 'px');
-    st.setProperty('--cb', '0px');
+    st.setProperty('--cb', ((H - wb) * k).toFixed(1) + 'px');
     st.setProperty('--cl', (wl * k).toFixed(1) + 'px');
     st.setProperty('--dy', dy.toFixed(1) + 'px');
     st.setProperty('--c', clamp((t - .6) / .3, 0, 1).toFixed(3));
     if (full) st.setProperty('--zr', (28 * k).toFixed(1) + 'px');
-    const winTop = cardTop + dy + wt * k, winBot = cardTop + dy + H;
+    const winTop = cardTop + dy + wt * k, winBot = cardTop + dy + H - (H - wb) * k;
     zm.style.setProperty('--wt', (winTop - 14) + 'px');
     zm.style.setProperty('--wb', (winBot + 14) + 'px');
     zm.style.setProperty('--w', clamp(1 - e * 2.2, 0, 1).toFixed(3));
@@ -135,23 +120,11 @@ document.documentElement.classList.add('js');
 })();
 
 (() => {
-  // Header-lijn en vaste knop onderin zodra de bezoeker voorbij de advertenties scrolt.
-  const top = document.querySelector('.top'), dock = document.querySelector('.dock');
-  const phones = document.querySelector('#advertenties'), end = document.querySelector('.end-sec');
-  let endVisible = false;
-  if (end && 'IntersectionObserver' in window) {
-    new IntersectionObserver(([en]) => { endVisible = en.isIntersecting; onScroll(); }).observe(end);
-  }
+  // Header-lijn zodra de bezoeker scrolt.
+  const top = document.querySelector('.top');
   const onScroll = () => {
     const y = window.scrollY;
     top && top.classList.toggle('scrolled', y > 8);
-    if (dock && phones) {
-      const past = phones.getBoundingClientRect().bottom < 0;
-      const show = past && !endVisible;
-      dock.classList.toggle('show', show);
-      dock.setAttribute('aria-hidden', show ? 'false' : 'true');
-      dock.querySelectorAll('a').forEach(a => a.tabIndex = show ? 0 : -1);
-    }
   };
   window.addEventListener('scroll', () => requestAnimationFrame(onScroll), { passive: true });
   onScroll();
