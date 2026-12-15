@@ -10,7 +10,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.5 var(--sans);letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.5 var(--sans);letter-spacing:-.02em;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
@@ -18,7 +18,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .narrow{max-width:720px}
 .center{text-align:center}
 .center h2,.center .lead,h2.center,.lead.center{margin-left:auto;margin-right:auto}
-h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.045em;line-height:1.02}
+h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.055em;line-height:1.02}
 h1{font-size:clamp(36px,6.2vw,72px);max-width:14ch}
 h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
 .lead{color:var(--muted);font-size:clamp(17px,1.5vw,19px);max-width:52ch;margin:18px 0 0}

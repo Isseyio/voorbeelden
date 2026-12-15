@@ -162,8 +162,8 @@ def build(slug, preview=False):
 <meta name="theme-color" content="#0A0E17">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v8.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/v8.css?v=8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -267,7 +267,7 @@ def build(slug, preview=False):
 <dialog class="lb" aria-label="Advertenties groot"><div class="lb-track">{slides}</div>
 <div class="lb-bar"><button class="lb-prev" aria-label="Vorige">‹</button><span class="lb-count"></span><button class="lb-next" aria-label="Volgende">›</button></div>
 <button class="lb-close" aria-label="Sluiten">✕</button></dialog>
-<script src="../assets/v8.js?v=7" defer></script>
+<script src="../assets/v8.js?v=8" defer></script>
 </body>
 </html>
 '''
