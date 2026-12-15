@@ -200,13 +200,7 @@ html:not(.js) .ph-nav{display:none}
 .steps span{display:block;font-size:15px;color:var(--muted);margin-bottom:14px}
 .steps strong{display:block;font-weight:500;font-size:20px;letter-spacing:-.03em}
 .steps p{margin:8px 0 0;font-size:15.5px;color:var(--muted)}
-.calc-sec{margin-top:clamp(56px,8vw,96px);padding:clamp(64px,9vw,120px) var(--gut);color:#fff;
-  background:radial-gradient(90% 80% at 80% 110%,#1D2A55 0%,rgba(29,42,85,0) 65%),var(--night)}
-.calc-sec .calc{max-width:1100px;background:none;padding:0;border-radius:0;gap:clamp(32px,5vw,72px)}
-.calc-sec .calc h3{font-size:clamp(34px,4.6vw,58px);line-height:1.05;letter-spacing:-.045em;font-weight:500}
-.calc-sec .calc label{margin-top:28px;font-size:16px}
-.calc-sec .calc-out strong{font-size:clamp(60px,8.5vw,112px)}
-.calc-sec .calc-out span{font-size:17px}
+.calc-sec{padding-top:clamp(40px,5vw,64px)}
 .calc{max-width:1000px;margin:0 auto;background:var(--night);color:#fff;border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;gap:22px}
 @media (min-width:800px){.calc{grid-template-columns:1.1fr 1fr;align-items:center}}
 .calc h3{font-size:24px;letter-spacing:-.035em}
@@ -223,16 +217,19 @@ html:not(.js) .ph-nav{display:none}
 .sv-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;font-size:15px;color:var(--text)}
 .sv-kicker svg{color:var(--blue)}
 .sv-pills{list-style:none;margin:36px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.sv-pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px 0 18px;border-radius:999px;background:#fff;color:var(--text);font-size:16.5px;font-weight:500;box-shadow:0 0 0 1px var(--line),0 6px 18px -10px rgba(10,14,23,.18);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s}
+.sv-pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px 0 18px;border-radius:999px;background:#fff;color:var(--text);font-size:16.5px;font-weight:500;box-shadow:0 0 0 1px var(--line),0 6px 18px -10px rgba(10,14,23,.18);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s,background .2s,color .2s;cursor:pointer;font-family:inherit;letter-spacing:inherit;border:0}
 .sv-pill svg{color:var(--blue);flex:none}
 @media (max-width:599px){.sv-pills{gap:8px}.sv-pill{min-height:46px;padding:0 16px 0 14px;font-size:15px;gap:8px}}
-.sv-ink{background:var(--ink);color:#fff;box-shadow:0 8px 20px -10px rgba(10,14,23,.5)}
-.sv-ink svg{color:#fff}
+.sv-pills li{display:flex}
+.sv-pill:hover{transform:translateY(-1px)}
+.sv-pill:active{transform:scale(.97)}
+.sv-pill[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:0 8px 20px -10px rgba(10,14,23,.5)}
+.sv-pill[aria-pressed="true"] svg{color:#fff}
 .js .sv-sec:not(.in) .sv-pill{opacity:0;transform:translateY(14px) scale(.96)}
-.sv-pill:nth-child(2){transition-delay:.06s}.sv-pill:nth-child(3){transition-delay:.12s}.sv-pill:nth-child(4){transition-delay:.18s}.sv-pill:nth-child(5){transition-delay:.24s}.sv-pill:nth-child(6){transition-delay:.3s}
+.js .sv-sec:not(.done) li:nth-child(2) .sv-pill{transition-delay:.06s}.js .sv-sec:not(.done) li:nth-child(3) .sv-pill{transition-delay:.12s}.js .sv-sec:not(.done) li:nth-child(4) .sv-pill{transition-delay:.18s}.js .sv-sec:not(.done) li:nth-child(5) .sv-pill{transition-delay:.24s}.js .sv-sec:not(.done) li:nth-child(6) .sv-pill{transition-delay:.3s}
 
 /* afsluiter: een kleine kaart met de hand en telefoon tussen de kop, die bij het scrollen uitgroeit tot de hele afsluiter */
-.end-sec{padding-top:clamp(56px,8vw,96px)}
+.end-sec{padding-top:0}
 .end{position:relative;overflow:hidden;margin:0 auto;width:calc(100% - 2 * var(--gut));max-width:1200px;border-radius:var(--r);color:#fff;
   background:radial-gradient(90% 80% at 70% 110%,#1D2A55 0%,rgba(29,42,85,0) 65%),var(--night)}
 .end-copy{position:relative;z-index:2;padding:clamp(40px,7vw,88px) clamp(22px,5vw,72px) 0;max-width:620px}

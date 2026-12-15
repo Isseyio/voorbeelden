@@ -163,7 +163,7 @@ def build(slug, preview=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v8.css?v=6">
+<link rel="stylesheet" href="../assets/v8.css?v=7">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -237,12 +237,12 @@ def build(slug, preview=False):
 <ul class="wk-facts" role="list"><li><b>Advertenties</b> zoveel als bij jullie past</li><li><b>Nieuwsbrief</b> per week, of vaker als dat beter werkt</li><li><b>Flexibel</b> per week, per maand of per campagne</li></ul>
 </div></section>
 
-<section class="calc-sec"><div class="calc-slot"></div></section>
+<section class="calc-sec"><div class="wrap"><div class="calc-slot"></div></div></section>
 
 <section class="sec sv-sec" id="diensten"><div class="wrap center">
 <h2>Ook de rest van de winkel kan beter.</h2>
 <p class="lead">Advertenties brengen bezoekers. Daarna helpen we ook met wat ze laat kopen, en met meer per bestelling.</p>
-<ul class="sv-pills" role="list"><li class="sv-pill"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l5 4V6L7 10H4Z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>Advertenties op Meta</li><li class="sv-pill sv-ink"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 10 11l4 4 6-7"/><path d="M15 8h5v5"/></svg>Hogere orderwaarde</li><li class="sv-pill"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mailmarketing</li><li class="sv-pill sv-ink"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></svg>Conversie-optimalisatie</li><li class="sv-pill"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Webdesign</li><li class="sv-pill sv-ink"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>Branding</li></ul>
+<ul class="sv-pills" role="list"><li><button type="button" class="sv-pill" aria-pressed="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l5 4V6L7 10H4Z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>Advertenties op Meta</button></li><li><button type="button" class="sv-pill" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 10 11l4 4 6-7"/><path d="M15 8h5v5"/></svg>Hogere orderwaarde</button></li><li><button type="button" class="sv-pill" aria-pressed="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mailmarketing</button></li><li><button type="button" class="sv-pill" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></svg>Conversie-optimalisatie</button></li><li><button type="button" class="sv-pill" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Webdesign</button></li><li><button type="button" class="sv-pill" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>Branding</button></li></ul>
 </div></section>
 
 <section class="end-sec" id="contact"><div class="zm"><div class="zm-stick">
@@ -267,7 +267,7 @@ def build(slug, preview=False):
 <dialog class="lb" aria-label="Advertenties groot"><div class="lb-track">{slides}</div>
 <div class="lb-bar"><button class="lb-prev" aria-label="Vorige">‹</button><span class="lb-count"></span><button class="lb-next" aria-label="Volgende">›</button></div>
 <button class="lb-close" aria-label="Sluiten">✕</button></dialog>
-<script src="../assets/v8.js?v=6" defer></script>
+<script src="../assets/v8.js?v=7" defer></script>
 </body>
 </html>
 '''

@@ -22,7 +22,12 @@ document.documentElement.classList.add('js');
   const sv = document.querySelector('.sv-sec');
   if (!sv) return;
   if (!('IntersectionObserver' in window)) return sv.classList.add('in');
-  const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sv.classList.add('in'); io.disconnect(); } }, { threshold: .3 });
+  // Pillen aan- en uitzetten, puur voor het effect.
+  sv.querySelectorAll('.sv-pill').forEach(b => b.addEventListener('click', () => {
+    sv.classList.add('done');
+    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+  }));
+  const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sv.classList.add('in'); setTimeout(() => sv.classList.add('done'), 900); io.disconnect(); } }, { threshold: .3 });
   io.observe(sv);
 })();
 
@@ -53,7 +58,7 @@ document.documentElement.classList.add('js');
       wl = Math.max(0, hand.offsetLeft - pad); wr = Math.min(W, hand.offsetLeft + hand.offsetWidth + pad);
       wt = Math.max(0, hand.offsetTop - pad * 1.6); wb = H;
     }
-    const dy = (S / 2 - (cardTop + (wt + wb) / 2)) * k;
+    const dy = (S * (target ? .42 : .5) - (cardTop + (wt + wb) / 2)) * k;
     const dx = (W / 2 - (wl + wr) / 2) * k;
     const st = card.style;
     st.setProperty('--dx', dx.toFixed(1) + 'px');
