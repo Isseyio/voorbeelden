@@ -195,6 +195,19 @@ h2{font-size:clamp(30px,4.4vw,52px);max-width:19ch}
 .calc-out span{display:block;margin-top:8px;font-size:15px;color:var(--muted-d)}
 .calc-out em{display:block;margin-top:10px;font-style:normal;font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.45}
 
+/* andere diensten als pillen */
+.sv-sec .wrap{max-width:860px}
+.sv-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;font-size:15px;color:var(--text)}
+.sv-kicker svg{color:var(--blue)}
+.sv-pills{list-style:none;margin:36px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.sv-pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px 0 18px;border-radius:999px;background:#fff;color:var(--text);font-size:16.5px;font-weight:500;box-shadow:0 0 0 1px var(--line),0 6px 18px -10px rgba(10,14,23,.18);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s}
+.sv-pill svg{color:var(--blue);flex:none}
+@media (max-width:599px){.sv-pills{gap:8px}.sv-pill{min-height:46px;padding:0 16px 0 14px;font-size:15px;gap:8px}}
+.sv-ink{background:var(--ink);color:#fff;box-shadow:0 8px 20px -10px rgba(10,14,23,.5)}
+.sv-ink svg{color:#fff}
+.js .sv-sec:not(.in) .sv-pill{opacity:0;transform:translateY(14px) scale(.96)}
+.sv-pill:nth-child(2){transition-delay:.06s}.sv-pill:nth-child(3){transition-delay:.12s}.sv-pill:nth-child(4){transition-delay:.18s}.sv-pill:nth-child(5){transition-delay:.24s}.sv-pill:nth-child(6){transition-delay:.3s}
+
 /* afsluiter: een kleine kaart met de hand en telefoon tussen de kop, die bij het scrollen uitgroeit tot de hele afsluiter */
 .end-sec{padding-top:clamp(56px,8vw,96px)}
 .end{position:relative;overflow:hidden;margin:0 auto;width:calc(100% - 2 * var(--gut));max-width:1200px;border-radius:var(--r);color:#fff;

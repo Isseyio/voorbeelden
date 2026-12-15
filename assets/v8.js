@@ -43,6 +43,15 @@ document.documentElement.classList.add('js');
 })();
 
 (() => {
+  // Diensten: de pillen komen één voor één binnen.
+  const sv = document.querySelector('.sv-sec');
+  if (!sv) return;
+  if (!('IntersectionObserver' in window)) return sv.classList.add('in');
+  const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sv.classList.add('in'); io.disconnect(); } }, { threshold: .3 });
+  io.observe(sv);
+})();
+
+(() => {
   // Afsluiter: kleine kaart (hand met telefoon) tussen "Zullen we" en "30 minuten bellen?", die bij het scrollen uitgroeit tot de hele kaart.
   const zm = document.querySelector('.zm');
   if (!zm) return;

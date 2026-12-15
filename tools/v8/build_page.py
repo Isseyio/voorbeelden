@@ -223,6 +223,13 @@ def build(slug, preview=False):
 <div class="calc-slot"></div>
 </div></section>
 
+<section class="sec sv-sec" id="diensten"><div class="wrap center">
+<p class="sv-kicker"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2l2.4 7.6H22l-6.2 4.5 2.4 7.6L12 17.2l-6.2 4.5 2.4-7.6L2 9.6h7.6z"/></svg>Meer dan advertenties</p>
+<h2>Ook de rest van de winkel kan beter.</h2>
+<p class="lead">Advertenties brengen bezoekers. Daarna helpen we ook met wat ze laat kopen, en met meer per bestelling.</p>
+<ul class="sv-pills" role="list"><li class="sv-pill"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l5 4V6L7 10H4Z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>Advertenties op Meta</li><li class="sv-pill sv-ink"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 10 11l4 4 6-7"/><path d="M15 8h5v5"/></svg>Hogere orderwaarde</li><li class="sv-pill"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mailmarketing</li><li class="sv-pill sv-ink"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></svg>Conversie-optimalisatie</li><li class="sv-pill"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Webdesign</li><li class="sv-pill sv-ink"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>Branding</li></ul>
+</div></section>
+
 <section class="end-sec" id="contact"><div class="zm"><div class="zm-stick">
 <p class="zm-word zm-top" aria-hidden="true">Zullen we</p>
 <div class="end">
